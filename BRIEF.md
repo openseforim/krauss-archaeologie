@@ -171,3 +171,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Light (§ 44): אבוקה, לפיד "torch"; Gestellampe "lamp on a stand"; Tülle "nozzle"; Schnauze "spout"; פתילה "wick"; Leuchter, פמוט "lampstand"; Kandelaber "candelabrum"; Untersatz "stand"; עששית, פנס "lantern"; Pflock "peg". Kathedra "cathedra"; Schemel at a chair "footstool".
 - Sefaria's Tosefta Kelim has other numbers than Krauss's (Batra 1:11–12 = 1:3, 1:14 = 1:4, 7:12 = 7:4; Metzia 10:6 = 10:2). Midrash Tehillim: Buber's sections can differ (78:11 = 78:7).
 - "Grube" can be חריץ "trench": open the cited Mishnah. Schrägbalken = נגר, Querbalken = מנעול, outside § 26 too. Gloss an Aramaic phrase from its place in the Talmud, not from Krauss's sentence.
+- "Von Heiden gemietet" and the like: open the source to see who lets and who rents. If a gloss can carry the point, write no translator's note.
+- תיבה "box"; שידה "chest"; מגדל "cupboard"; מגורה "compartment"; ליזביז "molding". "I A. 409" is "I, note 409".
+- Before you call a form of the print a slip, search the cited source. Compare Arabic hamzas with the scan. An unclear "s. o.": search the earlier pieces for the word.
+- Fire (§ 51): קסם "splinter" or "chip"; תבן "straw"; קש "stubble"; עצה "stalks"; נעורת "tow"; גפת "pomace"; Ofen "oven"; Herd "stove"; Feuerstatt "fireplace"; כבשן "kiln"; גחלים "coals"; פחם "charcoal"; רמץ "glowing ash"; קטם "hot ash"; אפר "ash".

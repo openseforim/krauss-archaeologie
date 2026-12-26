@@ -75,6 +75,9 @@ def set_pages(group: list[dict], starts: list[dict], first: int) -> None:
         page = max([page, *map(int, re.findall(r"\[p\. (\d+)\]", x["text"]))])
 
 
+NOTE_NUMBERS = {(35, 15): "688"}                 # (section, place of the note in it): the number that the print should have (698 stands there twice)
+
+
 def source(key: str) -> dict:
     a, _, b = key.partition("-")
     secs, starts = itkin(), data("page-starts.json")
@@ -90,8 +93,12 @@ def source(key: str) -> dict:
     first = data("first-pages.json")[a]
     set_pages(main, [s for s in starts if s["in"] == "text"], first[0])
     set_pages(notes, [s for s in starts if s["in"] == "notes"], first[1])
+    seen: dict = {}
     for x in notes:
-        del x["sec"]
+        n = x.pop("sec")
+        seen[n] = seen.get(n, 0) + 1
+        if (n, seen[n]) in NOTE_NUMBERS:
+            x["marker"] = "^{" + NOTE_NUMBERS[n, seen[n]] + "})"
     return {"main": main, "notes": notes, "meta": {"sections": key}}
 
 
