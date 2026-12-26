@@ -1,0 +1,107 @@
+"""The pieces for the translating agents: the kit's `oskit.pieces` on Krauss's *Talmudische Archäologie* (commands: see the kit).
+
+  py -3.13 scripts/pieces.py plan 1 2 3-5         py -3.13 scripts/pieces.py split 1:s001 --auto
+
+A section is a numbered paragraph of the print, "2", or a run of them, "3-5"; its slug is s002, s003. The text comes from Itkin's
+edition (corpora/krauss-itkin/talmudische-archaeologie.json, CC BY 4.0). What stays of its marks:
+  <a r="Mishnah Sukkah 1:11">MSukka 1,11</a>    a reference and its address; a wrong address is corrected like any other text
+  <abbr t="...">ZDMG</abbr>                     an abbreviation with its explanation
+  ^{36})                                        the call of note 36; the notes follow the text, one row each
+  <sup>91</sup>                                 a second call of the same note (56 places in the work)
+  [p. 4]                                        a printed page begins here (data/page-starts.json)"""
+import json
+import re
+import sys
+from pathlib import Path
+
+from oskit.pieces import Work
+
+sys.stdout.reconfigure(encoding="utf-8")
+ROOT = Path(__file__).resolve().parents[1]
+JUDAICA = [ROOT.parent, Path("C:/Users/ezrab/Ezra Brandt/Claude/judaica")]
+SUP, NOTE = '<sup class="footnote-marker">', '<i class="footnote">'
+
+
+def itkin() -> dict:
+    path = next(p for p in (j / "corpora/krauss-itkin/talmudische-archaeologie.json" for j in JUDAICA) if p.exists())
+    return {s["section"]: s for s in json.loads(path.read_text("utf-8"))["sections"]}
+
+
+def data(name: str):
+    return json.loads((ROOT / "data" / name).read_text("utf-8"))
+
+
+def marks(t: str) -> str:
+    # a note inside a note (once, Löw's in note 249): in brackets at its place
+    t = re.sub(r'<sup class="footnote-marker">\*</sup><i class="footnote">(.*?)</i>', r"* [* \1]", t)
+    t = re.sub(r'<a class="aref" data-sref="([^"]*)"[^>]*>', r'<a r="\1">', t)
+    t = re.sub(r'<abbr class="gab kbib" data-t="([^"]*)">', r'<abbr t="\1">', t)
+    return re.sub(r"\s+", " ", t.replace("<br>", " ")).strip()
+
+
+def take_notes(t: str) -> tuple[str, list[dict]]:
+    """The notes stand in the text, behind their numbers, in an <i> that can hold others."""
+    out, notes, at = [], [], 0
+    for m in re.finditer(re.escape(SUP) + r"(\w+)</sup>", t):
+        again = not t.startswith(NOTE, m.end())
+        out.append(t[at:m.start()] + (f"<sup>{m[1]}</sup>" if again else f"^{{{m[1]}}})"))
+        at = m.end()
+        if again:
+            continue
+        depth = 0
+        for x in re.finditer(r"<i\b[^>]*>|</i>", t[at:]):
+            depth += -1 if x[0] == "</i>" else 1
+            if not depth:
+                notes.append({"marker": f"^{{{m[1]}}})", "text": marks(t[at + len(NOTE):at + x.start()])})
+                at += x.end()
+                break
+    return marks("".join(out) + t[at:]), notes
+
+
+def set_pages(group: list[dict], starts: list[dict], first: int) -> None:
+    """[p. N] before the first words of a printed page; a block that begins with a page has the page itself instead."""
+    page = first
+    for x in group:
+        for s in starts:
+            x["text"] = x["text"].replace(s["words"], f"[p. {s['page']}] {s['words']}", 1)
+        m = re.match(r"\[p\. (\d+)\] ", x["text"])
+        if m:
+            page, x["text"] = int(m[1]), x["text"][m.end():]
+        x["page"] = page
+        page = max([page, *map(int, re.findall(r"\[p\. (\d+)\]", x["text"]))])
+
+
+def source(key: str) -> dict:
+    a, _, b = key.partition("-")
+    secs, starts = itkin(), data("page-starts.json")
+    main, notes = [], []
+    for n in range(int(a), int(b or a) + 1):
+        for t in secs[n]["paragraphs"]:
+            text, own = take_notes(t)
+            main.append({"type": "heading" if re.fullmatch(r"<b>[^<]*</b>", text) else "body", "sec": n, "text": text})
+            notes += own
+    for i in reversed(range(1, len(main))):         # a paragraph that the end of a page cut in two
+        if any(s.get("join") and main[i]["text"].startswith(s["words"]) for s in starts):
+            main[i - 1]["text"] += " " + main.pop(i)["text"]
+    first = data("first-pages.json")[a]
+    set_pages(main, [s for s in starts if s["in"] == "text"], first[0])
+    set_pages(notes, [s for s in starts if s["in"] == "notes"], first[1])
+    return {"main": main, "notes": notes, "meta": {"sections": key}}
+
+
+class Arch(Work):
+    # a full stop behind these words ends no sentence
+    ABBR = frozenset("""Abh Abt Alt Altert Anf Anm Anz Arab Arch Archäol Aufl Ausg Barth Berl Bibl BRwb Comm Denkm Diss Erdk Freib Frankf frühchristl gaon Gesch
+        gew Gr Griech Handb Hebr Hist hist Hwb Jahrb Jerus Jerusal jüd klass Komm lat Lehrb Leipz Lex Lpz Mitt Mus Nachr Nat neuhebr orient Pal Pfl Pflanzenn phön
+        prähist prähistor Privatalt Realwb Rec Rez röm Rwb samarit Schr sem Semit Sitzungsber südd Syr talm Tos Übers urspr versch Wb Wörterb Ztschr Zschr z.B d.i u.z""".split())
+
+    def mark_faults(self, data):
+        """The notes stand at the end of the volume: their pages are not the pages of their calls."""
+        return super().mark_faults({**data, "main": [{**x, "page": None} for x in data["main"]],
+                                    "notes": [{k: v for k, v in x.items() if k != "page"} for x in data["notes"]]})
+
+
+WORK = Arch(ROOT, source, SRC="de", WORDS=4500, CHAPTER=6000, MARK=re.compile(r"\^\{\d{1,4}[a-z]?\}\)"))
+
+if __name__ == "__main__":
+    raise SystemExit(WORK.main())

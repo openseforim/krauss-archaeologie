@@ -1,0 +1,52 @@
+/* Rules of this reader only; the shared rules are in /assets/reader.css and /assets/os.css.
+   German at the left, English at the right; on a phone the German stands first. */
+main.arch .row{display:grid;grid-template-columns:2.4rem 1fr 1fr;column-gap:22px;align-items:start;padding:10px 0 4px}
+main.arch .row>*{min-width:0;overflow-wrap:anywhere}
+main.arch .row p.he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr!important;text-align:left!important;font-size:.96rem!important;line-height:1.65!important;color:var(--os-muted,var(--muted,#6b665d))}
+main.arch .row p.en{line-height:1.65;margin:0}
+main.arch bdi.heb{font-size:1.1em;unicode-bidi:isolate}
+main.arch a.sef{color:inherit;text-decoration:underline;text-decoration-color:var(--rule,#d8d2c4);text-underline-offset:.18em}
+main.arch a.sef:hover{text-decoration-color:currentColor}
+main.arch abbr[title]{text-decoration:none;cursor:help}
+main.arch .contents{font-size:.95rem;line-height:1.9}
+.anc{position:relative;top:-4rem;display:block;height:0}
+p.title-he.src{direction:ltr!important;text-align:left!important;font-size:1rem!important;font-style:italic;color:var(--os-muted,var(--muted,#6b665d));margin:.2em 0 0}
+.lede{color:var(--os-muted,var(--muted,#6b665d))}
+.source-attrib{font-size:.85rem;color:var(--os-muted,var(--muted,#6b665d));margin-top:2rem}
+.trans-notes{margin:1.6em 0 2em}
+.tn-list{list-style:none;padding:0;font-size:.92rem;line-height:1.58}
+.tn-list li{padding:.32em 0;scroll-margin-top:6rem}
+.tn-lbl,.warn-lbl{font:600 .8rem system-ui,sans-serif;color:var(--accent,#8a3b12);margin-right:.35em}
+main a.warn{font:600 .74rem/1 system-ui,sans-serif;color:var(--accent,#8a3b12);text-decoration:none;vertical-align:super;margin-left:2px}
+/* the call of a translator's note: the badge of the Flora and Zunz readers */
+main sup.tn{line-height:0;vertical-align:.45em;font-size:1em;scroll-margin-top:6rem}
+main sup.tn a{font:600 .82rem/1 system-ui,sans-serif!important;font-style:normal!important;color:var(--os-accent,#7a4b12)!important;background:color-mix(in srgb,var(--os-accent,#7a4b12) 13%,transparent);border-radius:.35em;padding:.12em .32em;margin:0 .1em;text-decoration:none!important}
+main sup.tn a:hover,main sup.tn a:focus-visible{background:color-mix(in srgb,var(--os-accent,#7a4b12) 28%,transparent)}
+.tn-list li:target{border-inline-start:3px solid var(--os-accent,#7a4b12);padding-inline-start:.65em}
+a.fnback{text-decoration:none}
+/* references in a sentence of the English */
+main.arch .cit{color:var(--os-muted,var(--muted,#6b665d));font-size:.86em}
+main bdi[lang^="syr"]{font-family:"Noto Sans Syriac",serif}
+main bdi[lang^="ar"]{font-family:"Noto Naskh Arabic",serif}
+@media (max-width:720px){
+main.arch .row{grid-template-columns:1fr;gap:.3rem}
+main.arch .row p.he.src{order:-1}
+/* a clear space between the German and its English */
+main.arch .row>p.en,main.arch .row .os-pair>p.en{margin-top:.7em!important}
+main.arch .row>p.he.src,main.arch .row .os-pair>p.he.src{margin-bottom:0!important}
+html.os-sent main.arch .row.segd .os-pair+.os-pair{margin-top:1.15em!important;padding-top:1.05em!important}}
+/* Rows: Sentences (os.js puts each pair in div.os-pair, English first): the German stays at the left */
+@media (min-width:721px){html.os-sent main.arch .row.segd{grid-auto-flow:row dense}
+html.os-sent main.arch .row.segd .os-pair>p.he.src{grid-column:2}
+html.os-sent main.arch .row.segd .os-pair>p.en{grid-column:3}}
+/* contents: a page that is not translated yet is a plain line */
+html:not(#os) .os-toc ol.ch .todo{display:flex;align-items:baseline;gap:12px;padding:5px 0;color:var(--os-muted,var(--muted,#6b665d))}
+html:not(#os) .os-toc ol.ch .todo .t{color:inherit;text-decoration:none}
+.os-toc .cnt{display:inline-block;margin-left:.6em;font:.8rem system-ui,sans-serif;color:var(--os-muted,var(--muted,#6b665d))}
+main.arch .row.par{border-top:1px solid var(--os-rule,var(--rule,#e4e0d6))}
+main.arch .row.head p{font-weight:600}
+main.arch .row.fnrow{border-top:1px solid var(--os-rule,var(--rule,#e4e0d6))}
+main.arch .row.fnrow p{font-size:.92rem!important;line-height:1.58!important}
+main.arch a.fn{font:600 .72rem/1 system-ui,sans-serif;vertical-align:super;text-decoration:none;padding:0 .12em;scroll-margin-top:6rem}
+main.arch a.fnback{font:600 .82rem system-ui,sans-serif;scroll-margin-top:6rem}
+main.arch .scans-top{font-size:.92rem;color:var(--os-muted,var(--muted,#6b665d))}

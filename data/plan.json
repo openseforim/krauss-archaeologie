@@ -1,0 +1,475 @@
+[
+ {
+  "vol": 1,
+  "n": "I",
+  "de": "Wohnung und Hausgerät",
+  "en": "Dwelling and household goods",
+  "parts": [
+   {
+    "key": "i-a",
+    "letter": "A",
+    "de": "Höhle, Hütte, Zelt",
+    "en": "Cave, hut, tent",
+    "from": 1,
+    "to": 5,
+    "words": 9067
+   },
+   {
+    "key": "i-b",
+    "letter": "B",
+    "de": "Haus und Hof; Baumaterial",
+    "en": "House and courtyard; building materials",
+    "from": 6,
+    "to": 11,
+    "words": 14268
+   },
+   {
+    "key": "i-c",
+    "letter": "C",
+    "de": "Der Bau",
+    "en": "The building",
+    "from": 12,
+    "to": 31,
+    "words": 42569
+   },
+   {
+    "key": "i-d",
+    "letter": "D",
+    "de": "Umgebung",
+    "en": "Surroundings",
+    "from": 32,
+    "to": 38,
+    "words": 11757
+   },
+   {
+    "key": "i-e",
+    "letter": "E",
+    "de": "Hausgerät",
+    "en": "Household goods",
+    "from": 39,
+    "to": 49,
+    "words": 29116
+   }
+  ]
+ },
+ {
+  "vol": 1,
+  "n": "II",
+  "de": "Nahrung und ihre Zubereitung",
+  "en": "Food and its preparation",
+  "parts": [
+   {
+    "key": "ii",
+    "letter": "",
+    "de": "Nahrung und ihre Zubereitung",
+    "en": "Food and its preparation",
+    "from": 50,
+    "to": 74,
+    "words": 72254
+   }
+  ]
+ },
+ {
+  "vol": 1,
+  "n": "III",
+  "de": "Kleidung und Schmuck",
+  "en": "Clothing and ornament",
+  "parts": [
+   {
+    "key": "iii",
+    "letter": "",
+    "de": "Kleidung und Schmuck",
+    "en": "Clothing and ornament",
+    "from": 75,
+    "to": 88,
+    "words": 111210
+   }
+  ]
+ },
+ {
+  "vol": 1,
+  "n": "IV",
+  "de": "Körperpflege",
+  "en": "Care of the body",
+  "parts": [
+   {
+    "key": "iv-a",
+    "letter": "A",
+    "de": "Waschungen und Badewesen",
+    "en": "Washing and bathing",
+    "from": 89,
+    "to": 95,
+    "words": 19093
+   },
+   {
+    "key": "iv-b",
+    "letter": "B",
+    "de": "Kosmetik",
+    "en": "Cosmetics",
+    "from": 96,
+    "to": 100,
+    "words": 10107
+   },
+   {
+    "key": "iv-c",
+    "letter": "C",
+    "de": "Anthropologisches",
+    "en": "The human body",
+    "from": 101,
+    "to": 103,
+    "words": 6685
+   },
+   {
+    "key": "iv-d",
+    "letter": "D",
+    "de": "Medizin",
+    "en": "Medicine",
+    "from": 104,
+    "to": 108,
+    "words": 13005
+   }
+  ]
+ },
+ {
+  "vol": 2,
+  "n": "V",
+  "de": "Das Familienleben",
+  "en": "Family life",
+  "parts": [
+   {
+    "key": "v-a",
+    "letter": "A",
+    "de": "Familie",
+    "en": "The family",
+    "from": 109,
+    "to": 125,
+    "words": 45876
+   },
+   {
+    "key": "v-b",
+    "letter": "B",
+    "de": "Trauerriten",
+    "en": "Mourning rites",
+    "from": 126,
+    "to": 133,
+    "words": 19533
+   },
+   {
+    "key": "v-c",
+    "letter": "C",
+    "de": "Sklaven und Lohnarbeiter",
+    "en": "Slaves and hired workers",
+    "from": 134,
+    "to": 140,
+    "words": 16538
+   },
+   {
+    "key": "v-d",
+    "letter": "D",
+    "de": "Haustiere, Hirten- und Jagdleben",
+    "en": "Domestic animals, herding and hunting",
+    "from": 141,
+    "to": 157,
+    "words": 28593
+   }
+  ]
+ },
+ {
+  "vol": 2,
+  "n": "VI",
+  "de": "Landwirtschaft",
+  "en": "Agriculture",
+  "parts": [
+   {
+    "key": "vi-a",
+    "letter": "A",
+    "de": "Zur Landeskunde",
+    "en": "The land",
+    "from": 158,
+    "to": 161,
+    "words": 11425
+   },
+   {
+    "key": "vi-b",
+    "letter": "B",
+    "de": "Ackerbau",
+    "en": "Farming",
+    "from": 162,
+    "to": 173,
+    "words": 37011
+   },
+   {
+    "key": "vi-c",
+    "letter": "C",
+    "de": "Wald- und Gartenbau",
+    "en": "Forestry and gardening",
+    "from": 174,
+    "to": 176,
+    "words": 10625
+   },
+   {
+    "key": "vi-d",
+    "letter": "D",
+    "de": "Öl- und Weinbau",
+    "en": "Oil and wine",
+    "from": 177,
+    "to": 188,
+    "words": 26160
+   }
+  ]
+ },
+ {
+  "vol": 2,
+  "n": "VII",
+  "de": "Gewerbe",
+  "en": "Crafts",
+  "parts": [
+   {
+    "key": "vii-a",
+    "letter": "A",
+    "de": "Allgemeines vom Gewerbe",
+    "en": "Crafts in general",
+    "from": 189,
+    "to": 191,
+    "words": 6754
+   },
+   {
+    "key": "vii-b",
+    "letter": "B",
+    "de": "Leder- und Holzarbeiten",
+    "en": "Leather and wood",
+    "from": 192,
+    "to": 197,
+    "words": 10104
+   },
+   {
+    "key": "vii-c",
+    "letter": "C",
+    "de": "Ton- und Steinarbeiten",
+    "en": "Clay and stone",
+    "from": 198,
+    "to": 204,
+    "words": 19519
+   },
+   {
+    "key": "vii-d",
+    "letter": "D",
+    "de": "Metallarbeiten",
+    "en": "Metal",
+    "from": 205,
+    "to": 208,
+    "words": 11831
+   }
+  ]
+ },
+ {
+  "vol": 2,
+  "n": "VIII",
+  "de": "Handel und Verkehr",
+  "en": "Trade and travel",
+  "parts": [
+   {
+    "key": "viii-a",
+    "letter": "A",
+    "de": "Reisemittel",
+    "en": "Means of travel",
+    "from": 209,
+    "to": 216,
+    "words": 22447
+   },
+   {
+    "key": "viii-b",
+    "letter": "B",
+    "de": "Handel",
+    "en": "Trade",
+    "from": 217,
+    "to": 223,
+    "words": 19572
+   },
+   {
+    "key": "viii-c",
+    "letter": "C",
+    "de": "Maße, Gewichte, Münzen",
+    "en": "Measures, weights, coins",
+    "from": 224,
+    "to": 232,
+    "words": 22319
+   },
+   {
+    "key": "viii-d",
+    "letter": "D",
+    "de": "Zeitrechnung",
+    "en": "Reckoning of time",
+    "from": 233,
+    "to": 234,
+    "words": 3837
+   }
+  ]
+ },
+ {
+  "vol": 3,
+  "n": "IX",
+  "de": "Geselligkeit",
+  "en": "Social life",
+  "parts": [
+   {
+    "key": "ix-a",
+    "letter": "A",
+    "de": "Umgangsformen",
+    "en": "Manners",
+    "from": 235,
+    "to": 240,
+    "words": 16415
+   },
+   {
+    "key": "ix-b",
+    "letter": "B",
+    "de": "Das Mahl",
+    "en": "The meal",
+    "from": 241,
+    "to": 243,
+    "words": 20859
+   },
+   {
+    "key": "ix-c",
+    "letter": "C",
+    "de": "Armenwesen",
+    "en": "Care of the poor",
+    "from": 244,
+    "to": 246,
+    "words": 6060
+   }
+  ]
+ },
+ {
+  "vol": 3,
+  "n": "X",
+  "de": "Unterhaltung",
+  "en": "Entertainment",
+  "parts": [
+   {
+    "key": "x-a",
+    "letter": "A",
+    "de": "Musik",
+    "en": "Music",
+    "from": 247,
+    "to": 250,
+    "words": 16323
+   },
+   {
+    "key": "x-b",
+    "letter": "B",
+    "de": "Spiele",
+    "en": "Games",
+    "from": 251,
+    "to": 256,
+    "words": 11433
+   },
+   {
+    "key": "x-c",
+    "letter": "C",
+    "de": "Feste",
+    "en": "Festivals",
+    "from": 257,
+    "to": 259,
+    "words": 5793
+   }
+  ]
+ },
+ {
+  "vol": 3,
+  "n": "XI",
+  "de": "Schrift- und Buchwesen",
+  "en": "Writing and books",
+  "parts": [
+   {
+    "key": "xi-a",
+    "letter": "A",
+    "de": "Schriftwesen",
+    "en": "Writing",
+    "from": 260,
+    "to": 266,
+    "words": 21654
+   },
+   {
+    "key": "xi-b",
+    "letter": "B",
+    "de": "Gewerbsmäßige Schrift",
+    "en": "Writing as a trade",
+    "from": 267,
+    "to": 270,
+    "words": 5226
+   },
+   {
+    "key": "xi-c",
+    "letter": "C",
+    "de": "Graphische Erzeugnisse",
+    "en": "Written works",
+    "from": 271,
+    "to": 276,
+    "words": 10940
+   },
+   {
+    "key": "xi-d",
+    "letter": "D",
+    "de": "Schriftenverwahrung",
+    "en": "The keeping of writings",
+    "from": 277,
+    "to": 281,
+    "words": 3281
+   }
+  ]
+ },
+ {
+  "vol": 3,
+  "n": "XII",
+  "de": "Schule",
+  "en": "School",
+  "parts": [
+   {
+    "key": "xii-a",
+    "letter": "A",
+    "de": "Schulen",
+    "en": "Schools",
+    "from": 282,
+    "to": 284,
+    "words": 3009
+   },
+   {
+    "key": "xii-b",
+    "letter": "B",
+    "de": "Lehrhaus",
+    "en": "The house of study",
+    "from": 285,
+    "to": 290,
+    "words": 6237
+   },
+   {
+    "key": "xii-c",
+    "letter": "C",
+    "de": "Schulbetrieb",
+    "en": "Teaching",
+    "from": 291,
+    "to": 300,
+    "words": 16271
+   }
+  ]
+ },
+ {
+  "vol": 3,
+  "n": "",
+  "de": "Nachträge und Berichtigungen",
+  "en": "Addenda and corrections",
+  "parts": [
+   {
+    "key": "addenda",
+    "letter": "",
+    "de": "Nachträge und Berichtigungen",
+    "en": "Addenda and corrections",
+    "from": 301,
+    "to": 301,
+    "words": 8086
+   }
+  ]
+ }
+]
