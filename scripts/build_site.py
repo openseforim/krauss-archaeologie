@@ -187,11 +187,12 @@ class Reader:
                 nonlocal shown
                 if not group:
                     return
-                a, b, before = [], [], ""
+                a, b, before, was, first_mark = [], [], "", shown, ""
                 for k, (x, y) in enumerate(group, 1):
                     mark = ""
                     if k == 1 and x["page"] > shown:
                         mark, shown = scan(vol, x["page"]) + " ", x["page"]
+                        first_mark = mark
                     a.append(f'<span class="s" data-s="{k}">{mark}{conv(x["text"], "de", vol)}</span>')
                     b.append(f'<span class="s" data-s="{k}">{conv(again(y["text"]), "en", vol, before)}</span>')
                     before += plain(y["text"]) + " "
@@ -201,9 +202,13 @@ class Reader:
                 if pic and not plain(FIGURE.sub("", first["text"])).strip():
                     for name, alt in dict(pic).items():
                         if (DOCS / "figures" / name).exists():
-                            rows.append(f'<figure class="fig"><img src="figures/{name}" alt="{alt}" loading="lazy"><figcaption>{alt}</figcaption></figure>\n')
+                            line = first_mark + ("" if alt in captions else alt)      # the printed caption is the next row; a page can begin with a picture
+                            first_mark = ""
+                            rows.append(f'<figure class="fig"><img src="figures/{name}" alt="{alt}" loading="lazy">' + (f"<figcaption>{line}</figcaption>" if line else "") + "</figure>\n")
                         else:
                             self.no_figure.append(f"{alt} (§ {first['sec']}, p. {first['page']}, {name})")
+                    if first_mark:                                     # no picture: the page number goes to the next row
+                        shown = was
                     group.clear()
                     return
                 m = re.match(r"<b>(\d+)\.</b>", first["text"])
@@ -214,6 +219,7 @@ class Reader:
                 rows.append(row(kind + (" par" if first is firsts.get(first["para"]) else ""), f"§ {first['sec']}, p. {first['page']}", " ".join(a), " ".join(b)))
                 group.clear()
             firsts = {}
+            captions = " ".join(plain(x["text"]) for x in de["main"] if not FIGURE.search(x["text"]))
             for x, y in zip(de["main"], en["main"]):
                 new = x["para"] not in firsts
                 firsts.setdefault(x["para"], x)
