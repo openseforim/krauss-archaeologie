@@ -9,11 +9,11 @@ A handbook of daily life in the time of the Mishnah and the Talmud, in running p
 
 ## Files
 
-- Piece: `W\data\pieces\sNNN.1.json`, rows with "de"; fill "en". A row is one or more sentences of the text, or one whole note. Never change "de".
+- Piece: `W\data\pieces\sNNN.K.json` (K = 1, 2, …: a long section has more than one piece; your prompt names yours), rows with "de"; fill "en". A row is one or more sentences of the text, or one whole note. Never change "de".
 - Corrections of the German: `sNNN.1.doubts.json` (form: top of `J\openseforim-kit\src\oskit\pieces.py`). A wrong link address is corrected there too, as text:
   `"fix": "r=\"Mishnah Kelim 1:1\"" -> …` as a list pair `[["r=\"old\"", "r=\"new\""]]`.
 - Translator's notes: `sNNN.1.tn.json`, call `{tn:a}` in the English. Few, one to three sentences.
-- Scans: `D:\Claude\judaica\krauss-arch-img\v1-pNNN.jpg` (NNN = printed page; full size). Enlarge: `py -3.13 -I -m oskit.pagework view <own folder> <image> --y 40-46 --zoom 2`.
+- Scans: `D:\Claude\judaica\krauss-arch-img\v1-pNNN.jpg` (volume I; v2-, v3- for the others; NNN = printed page; full size). The page of each row stands in it; notes are at the end of the volume. Enlarge: `py -3.13 -I -m oskit.pagework view <own folder> <image> --y 40-46 --zoom 2`.
 - Own folder for all that is temporary: `W\data\pieces\w\<sNNN>\` (reviewer: `<sNNN>-review`). Clean it at the end.
 
 ## The marks
@@ -29,6 +29,11 @@ A handbook of daily life in the time of the Mishnah and the Talmud, in running p
 | `<b>`, `<i>` | HTML tags too: `<b>`, `<i>`. No Markdown stars |
 
 The author's names in CAPITALS get normal letters (NÖLDEKE → Nöldeke).
+
+| `<img src="figures/...">` a figure of the print, a row of its own | the same row, copied as it is |
+| `<b>25.</b> <b>Die Türe.</b>` the number and the name of a § | the number and the name from `W\data\section-names.txt` (one list for all translators; a small change so that the name fits a running sentence is allowed). A cross-reference by name to another § uses the same name |
+
+Bold headings A., B. inside a chapter and the names of the chapters: `W\data\plan.json` ("de", "en"). References to pages of this work ("S. 257", "Bd. I, S. 24", "o. S. 66"): "p. 257", "vol. I, p. 24", "p. 66 above".
 
 ## References: the form of the English
 
@@ -77,6 +82,27 @@ Counts that differ from Sefaria's: the English keeps Krauss's number, and the ta
 - Measures as printed: "20 cubits (8.8 m)", "10 handbreadths (74 cm)".
 - "heute", "noch heute" of 1910: "today" stays, without a note.
 - "sc.", "scil." → "i.e."; "usw." → "etc."; "&" between two authors.
+- **Natural English prose** (owner, 26-Dec-2026, on the pilot: "The prose of the translation seems a bit odd"). Close means: the whole content, nothing left out, nothing added,
+  the same degree of certainty. It does not mean German idiom or German word order. Read each English sentence alone, without the German: would an English historian write it so?
+  If not, write it again. Translate the sense of an idiom and of a compound, not its parts:
+
+  | German | not | but |
+  |---|---|---|
+  | halachisch unter einen anderen Gesichtspunkt fallend | which in halakhah fall under a different point of view | which halakhah treats under a different heading |
+  | als eine stets bewährte Wohnstätte anzusehen | to be regarded as an ever-proven dwelling place | must be counted as a dwelling that has always served people well |
+  | wir stehen auf festem Boden | we stand on completely firm ground | we are on firm ground |
+  | bietet sich dem Landmann von selbst dar | offers itself readily to the simple countryman | comes naturally to the simple countryman |
+  | die Festigkeit muß derart sein, daß … | a firmness is required that holds out in … | it must be firm enough to withstand … |
+  | wird es nur solche gegeben haben | there will have been only such caves | these were presumably the only kind |
+  | kannte man schwerlich aus Autopsie | was hardly known from personal inspection | can hardly have been known at first hand |
+  | unterschied man den Eingang von … | one distinguished the entrance from … | a distinction was made between the entrance, the walls and … |
+  | verhinderte die größere Entfaltung | prevented a fuller development | prevented anything more elaborate |
+  | läßt dieses Bauwerk als „Jurte“ erscheinen | lets this structure appear as | suggests a kind of "yurt" |
+  | uneigentliche Wohnungen | dwellings in the improper sense | dwellings only in a loose sense |
+  | es gibt für jene Zelte kein Waschen | for those tents there is no washing | they are never washed |
+  | gerade, eben, ja, wohl, freilich, nämlich, bekanntlich | "it is precisely", "indeed", "namely" each time | often no word at all, or a change of the order |
+
+  Also: a noun phrase of the German often becomes a verb; "man" becomes "people" or a passive; a chain of clauses becomes two sentences; "one" and "it is … that" only seldom.
 - Plain, exact English sentences. A long German sentence may become two; nothing is left out and nothing is added outside square brackets.
 - Titles of modern books stay in their language, in italics, as short as in the print. German words round them (S., Bd., Aufl., Anm.) are English (p., vol., ed., note).
 

@@ -24,12 +24,22 @@ def test_every_note_has_its_call():
 
 
 def test_page_starts_are_found():
-    got = set()
-    for key in ("1", "2", "3-5"):
-        d = P.source(key)
-        for x in d["main"] + d["notes"]:
-            got |= {x["page"], *map(int, re.findall(r"\[p\. (\d+)\]", x["text"]))}
-    assert not [s["page"] for s in P.data("page-starts.json") if s["page"] not in got]
+    """Every page start stands one time in the pieces, in the right order, in the whole work."""
+    want = {"text": [], "notes": []}
+    for s in P.data("page-starts.json"):
+        want[s["in"]].append((s["vol"], s["page"]))
+    got = {"text": [], "notes": []}
+    for page in P.data("layout.json"):
+        for _, key, _ in page["sections"]:
+            d = P.source(key)
+            for name, rows in (("text", d["main"]), ("notes", d["notes"])):
+                for x in rows:
+                    for n in [x["page"], *map(int, re.findall(r"\[p\. (\d+)\]", x["text"]))]:
+                        if n is not None and (page["vol"], n) not in got[name][-1:]:
+                            got[name].append((page["vol"], n))
+    for name in want:
+        assert got[name] == sorted(set(got[name])), [x for x, y in zip(got[name], got[name][1:]) if x >= y][:5]
+        assert not set(want[name]) - set(got[name]), sorted(set(want[name]) - set(got[name]))[:9]
 
 
 def test_links():

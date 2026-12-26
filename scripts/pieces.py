@@ -9,6 +9,7 @@ edition (corpora/krauss-itkin/talmudische-archaeologie.json, CC BY 4.0). What st
   ^{36})                                        the call of note 36; the notes follow the text, one row each
   <sup>91</sup>                                 a second call of the same note (56 places in the work)
   [p. 4]                                        a printed page begins here (data/page-starts.json)"""
+import functools
 import json
 import re
 import sys
@@ -22,6 +23,7 @@ JUDAICA = [ROOT.parent, Path("C:/Users/ezrab/Ezra Brandt/Claude/judaica")]
 SUP, NOTE = '<sup class="footnote-marker">', '<i class="footnote">'
 
 
+@functools.cache
 def itkin() -> dict:
     path = next(p for p in (j / "corpora/krauss-itkin/talmudische-archaeologie.json" for j in JUDAICA) if p.exists())
     return {s["section"]: s for s in json.loads(path.read_text("utf-8"))["sections"]}
@@ -63,6 +65,8 @@ def set_pages(group: list[dict], starts: list[dict], first: int) -> None:
     page = first
     for x in group:
         for s in starts:
+            if s["sec"] != x["sec"] or s.get("note", x.get("marker", "")[2:-2]) != x.get("marker", "")[2:-2]:
+                continue
             x["text"] = x["text"].replace(s["words"], f"[p. {s['page']}] {s['words']}", 1)
         m = re.match(r"\[p\. (\d+)\] ", x["text"])
         if m:
@@ -79,13 +83,15 @@ def source(key: str) -> dict:
         for t in secs[n]["paragraphs"]:
             text, own = take_notes(t)
             main.append({"type": "heading" if re.fullmatch(r"<b>[^<]*</b>", text) else "body", "sec": n, "text": text})
-            notes += own
+            notes += [{**o, "sec": n} for o in own]
     for i in reversed(range(1, len(main))):         # a paragraph that the end of a page cut in two
-        if any(s.get("join") and main[i]["text"].startswith(s["words"]) for s in starts):
+        if any(s.get("join") and s["sec"] == main[i]["sec"] and main[i]["text"].startswith(s["words"]) for s in starts):
             main[i - 1]["text"] += " " + main.pop(i)["text"]
     first = data("first-pages.json")[a]
     set_pages(main, [s for s in starts if s["in"] == "text"], first[0])
     set_pages(notes, [s for s in starts if s["in"] == "notes"], first[1])
+    for x in notes:
+        del x["sec"]
     return {"main": main, "notes": notes, "meta": {"sections": key}}
 
 

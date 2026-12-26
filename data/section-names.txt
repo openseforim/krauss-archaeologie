@@ -1,0 +1,301 @@
+1 Caves
+2 The hut
+3 Wicker huts
+4 The tent
+5 Watchmen's huts
+6 The quarry
+7 Polishing
+8 Kinds of stone
+9 Bricks
+10 Timber
+11 Other building material
+12 The building site
+13 Building workers, master builders and their tools
+14 Scaffolding
+15 The foundation
+16 The wall
+17 The plaster
+18 The beams and the ceiling
+19 Vaulting
+20 The plaster floor and the upper room
+21 The story
+22 The roof
+23 Stairs and gallery
+24 Floor and pavement
+25 The door
+26 Locking
+27 Windows
+28 The house and its layout
+29 The courtyard and its outbuildings
+30 Drains
+31 The privy
+32 Location of the whole house plot
+33 The terrace on the city wall
+34 The house garden
+35 Luxury buildings and the decoration of houses
+36 Whitewashing and painting
+37 New and old houses
+38 Sale and rent
+39 Tables
+40 Chairs
+41 Beds
+42 Cupboards and chests
+43 Mirrors
+44 Lighting
+45 Braziers and basins
+46 Kitchen furniture
+47 General remarks
+48 Scouring and cleaning
+49 Sprinkling and sweeping the house
+50 Water
+51 Fuel
+52 Oven and stove
+53 Bread baked at home and by trade
+54 The mortar, the groats mill, groats and grits
+55 The mill
+56 Sieve and riddle
+57 The making of bread
+58 Baking
+59 Bread
+60 Fine bread and other baked goods
+61 Boiled flour dishes
+62 Meat
+63 Fish and fish brine
+64 Locusts
+65 Fruit
+66 Pulses
+67 Vegetables and salads
+68 Spices
+69 Salt
+70 Roasting
+71 Boiling
+72 Stewing or steaming
+73 Pickling
+74 The egg as a specimen of the art of cooking
+75 General remarks
+76 Raw materials
+77 Manufacture
+78 Tailoring
+79 Kinds of garments
+80 Undergarments
+81 Outer garments as a whole
+82 Outer garments
+83 The girdle
+84 Footwear
+85 Headgear
+86 Hair and the care of the hair
+87 Jewelry
+88 Sex, rank and age
+89 Washing
+90 Full baths, cold
+91 Medicinal springs
+92 The artificial warm bath
+93 Owners, attendants and visitors of the baths
+94 Bathing times and procedures
+95 The esteem for bathing
+96 Ointments
+97 Perfumes
+98 Paints for the face
+99 Other cosmetics
+100 Preparation and sale
+101 The constitution of the body
+102 The ideal of beauty
+103 Hygiene
+104 Diseases
+105 Remedies (materia medica)
+106 Applied therapy
+107 The physician
+108 Irrational cures
+109 Pregnancy
+110 Birth, midwifery and confinement
+111 The child
+112 Nursing
+113 Circumcision
+114 Naming
+115 Upbringing
+116 The ages of life
+117 Puberty
+118 Courtship
+119 Matters of rank
+120 Betrothal and marriage
+121 Wedding celebrations
+122 The bridal chamber
+123 The position of the wife
+124 Divorce
+125 Widow and inheritance
+126 The dying
+127 The corpse
+128 Coffin and bier
+129 Burial
+130 The funeral procession
+131 Mourning customs
+132 Burial places
+133 Tomb monuments
+134 The acquisition of slaves
+135 The treatment of slaves
+136 Manumission
+137 House servants
+138 Hired servants
+139 Wage labor
+140 Agricultural contractors and tenants
+141 Working animals and animals kept for pleasure
+142 The sheep
+143 The goat
+144 Cattle
+145 The donkey
+146 The horse
+147 The mule
+148 The camel
+149 The dog and others
+150 Harness
+151 Care and feed
+152 Stables
+153 Dairying and honey
+154 Poultry
+155 The herdsman
+156 Hunting
+157 Fishing
+158 The climate
+159 Rainfall
+160 Clouds and winds
+161 The soil
+162 The farmer
+163 Improvement of the soil
+164 Irrigation
+165 Manuring
+166 Plowing
+167 Sowing
+168 Kinds of grain and crop rotation
+169 The growth of the crops and damage to them
+170 The harvest
+171 Threshing and winnowing
+172 Storage
+173 Vegetable growing
+174 Reeds and forest
+175 Orchards (pomaria)
+176 Fruit trees
+177 Olive growing
+178 The olive
+179 The oil press
+180 The making of oil
+181 Oils
+182 Viticulture
+183 Grapes
+184 The winepress
+185 Storage of wine
+186 Wine
+187 Vinegar
+188 The use of fruit
+189 Work
+190 Trades
+191 Skill in the crafts
+192 Tanning
+193 Parchment
+194 Leather goods
+195 Carpentry
+196 Joinery
+197 Basket weavers and rope makers
+198 Pottery
+199 Typical forms of vessels
+200 Special products of clay
+201 Glasswork
+202 Stonework
+203 Wares of clay, glass and stone
+204 Painting and sculpture
+205 The smithy
+206 The goldsmith
+207 Kinds of metal goods
+208 Metal goods
+209 World trade
+210 Roads
+211 Bridges
+212 The litter
+213 Riding
+214 Camel drivers and donkey drivers
+215 The wagon
+216 The ship
+217 The beginnings of trade
+218 The spread of trade
+219 Markets
+220 Places of business
+221 Business practice
+222 Market authority, taxes and tolls
+223 Goods and prices
+224 Measures and weights in general
+225 Measures of length
+226 Measures of area
+227 Measures of capacity
+228 Weights
+229 Coins
+230 The minting of coins
+231 Money changing
+232 The keeping of money
+233 The reckoning of time
+234 The division of time
+235 Decorum
+236 Gestures
+237 Greeting
+238 Gifts
+239 Neighbors, friends and acquaintances
+240 Hospitality
+241 Meals
+242 Ritual and festive meals
+243 Banquets
+244 The poor, beggars and begging
+245 The administration of poor relief
+246 Support of the poor
+247 Singing
+248 Music
+249 Musical instruments
+250 Dance
+251 Jests
+252 Pranks
+253 Children's games
+254 Games of chance
+255 Athletic games
+256 Shows
+257 Private festivals
+258 Roman festivals
+259 Persian festivals
+260 The art of writing
+261 Kinds of script
+262 Writing materials
+263 Ink and other writing media
+264 Writing tools
+265 Graphic aids
+266 The writing
+267 Scribes for hire
+268 The position of the hired scribes
+269 Shorthand
+270 Secret writing
+271 The book
+272 Reading
+273 Private documents
+274 Political documents
+275 Deeds
+276 The form of deeds
+277 The seal
+278 Bundles of writings
+279 Containers for writings
+280 Archives
+281 The destruction of writings
+282 History of the school
+283 The spread of schools
+284 The upkeep of schools
+285 The building
+286 The furnishing
+287 School equipment
+288 Lighting
+289 The seating
+290 The pay of the teachers
+291 School attendance
+292 Holidays
+293 The teacher
+294 The pupil
+295 The treatment of teachers and pupils
+296 Reading aloud
+297 Habituation
+298 The subjects taught
+299 The course of instruction
+300 The level of education
+301 Addenda and corrections
