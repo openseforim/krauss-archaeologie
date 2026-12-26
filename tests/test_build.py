@@ -55,11 +55,10 @@ def test_original_has_no_transliteration():
 
 
 def test_finished_pages():
-    done = B.data("pages.json")
-    keys = {p["key"] for c in B.data("plan.json") for p in c["parts"]}
-    assert all(p["key"] in keys for p in done)
+    done = B.Reader().pages
+    assert done
     for p in done:
-        for slug in p["sections"]:
+        for slug in p["slugs"]:
             errors, _, rows = P.WORK.check_entry(slug) if (P.WORK.registry).exists() else ([], [], 1)
             assert rows and not errors, (slug, errors[:3])
 

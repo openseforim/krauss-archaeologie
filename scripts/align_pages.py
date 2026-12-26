@@ -26,7 +26,7 @@ ADDENDA = (3, 301)                                                  # they stand
 # set by eye: (volume, page) -> the note with which the page begins, or its first words in the text
 BY_EYE = {(1, 8): "hängen, wie es die Araber", (1, 272): "ואילנות מסככות על ראשי", (1, 276): "קשר binden und התיר", (1, 278): "עורות אהלים Sifra",
           (1, 281): "n112", (1, 389): "כפותין שתחת הרגלים", (1, 417): "n1", (1, 425): "n42", (1, 471): "n417", (1, 479): "n478", (1, 540): "כד מתלש",
-          (1, 555): "n235", (1, 677): "n118", (1, 688): "n254", (2, 90): "des hebräischen Sklaven", (2, 375): "autonomen Stadtzöllen",
+          (1, 555): "n235", (1, 677): "n118", (1, 688): "n254", (2, 90): "jeden Augenblick loskaufen", (2, 375): "autonomen Stadtzöllen",
           (2, 568): "(אפי׳ שופתא", (2, 634): "לווחין, טבלה", (2, 535): "", (3, 151): ""}
 RAISED = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉ᵃᵇᶜᵈ", "01234567890123456789    ")
 
