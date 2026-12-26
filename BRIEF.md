@@ -154,3 +154,8 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - פסיפס in walls "dressed stone" or "ashlar", in floors "mosaic". The lock (§ 26): מנעול "crossbar"; נגר "slanting bar"; פותחת "staple"; Klappe "clasp"; חפין "teeth" (of the staple), "pegs" (of the key).
 - Two of Krauss's Tosefta numbers can be one paragraph on Sefaria: test the line in Zuckermandel's text.
 - The digital text can hold a remark by Löw ("* … Löw.") that is not in the print: take it out. Check the order of words and brackets in lines of mixed Hebrew and German on the scan.
+- ארובה "hatch"; Falltür "trapdoor"; Fenstergitter "window lattice"; Marienglas "selenite"; ביב "drain"; Mistgrube "manure pit"; עוקה "pit"; Abtritt "privy".
+- Krauss's Mishnah Oholot 13 is one number higher than Sefaria's from 13:3 on. In Serto a "comma" with a dot below is the dalath of the next word.
+- Link addresses "Tosefta Kelim Bava Metzia" and "Tosefta Kelim Metzia" both work.
+- Wirtschaftsgebäude "outbuildings"; יציע "shed", "annex" or "lean-to" by the context; חדות "storage pit"; בית התבן "straw barn".
+- Before you correct a number of the print, search the cited page for the key word: Krauss may mean another passage there. "Ibid." after an inserted reference can point to the wrong tractate: name the tractate. Sefaria's Tosefta can differ from Zuckermandel's in wording too.
