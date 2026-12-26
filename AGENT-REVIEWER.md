@@ -12,3 +12,5 @@ piece (`W\data\pieces\<piece>.json` "en" only, `.doubts.json`, `.tn.json`).
 7. `cd W`, `py -3.13 scripts/pieces.py check <piece>`: 0 errors. Clean your own temporary folder.
 
 **Report (under 200 words):** what you corrected (numbers by kind, the three weightiest), what stays uncertain, and at most three points that all translators should know.
+
+**Final mem for samekh.** Read the line of your piece in `data/samekh-suspects.txt` and see that each word is settled (the rule is at the end of `AGENT-TRANSLATOR.md`).

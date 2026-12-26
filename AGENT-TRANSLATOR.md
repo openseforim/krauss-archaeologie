@@ -17,3 +17,5 @@ Work steadily and economically: no long reports in between, no second full pass 
 
 **Report (under 200 words):** rows, corrections, translator's notes, warnings that are left; what is not certain (with the note or paragraph number); what a later translator should know (a term, a trap),
 at most three points.
+
+**Final mem for samekh.** `data/samekh-suspects.txt` lists, for each piece, words that the digital text has with final mem (מוריים, אסטים, סגום) and that are probably words with samekh (מורייס, אסטיס, סגוס). Read the line of your piece. The two letters are nearly alike in this type, so decide by the meaning (Greek -ος, -ις, -ες, -ας has samekh; Greek -ον, -μ- can have mem), put the right letter in the English and enter the fix of the German in the doubts. Look also at the words that Krauss quotes as a bad reading of another edition: they stay as printed.
