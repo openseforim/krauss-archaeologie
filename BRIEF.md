@@ -153,3 +153,4 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Test the section numbers of the Yalkut too. A foreign name that is "not found": search it in corrupt or split forms.
 - פסיפס in walls "dressed stone" or "ashlar", in floors "mosaic". The lock (§ 26): מנעול "crossbar"; נגר "slanting bar"; פותחת "staple"; Klappe "clasp"; חפין "teeth" (of the staple), "pegs" (of the key).
 - Two of Krauss's Tosefta numbers can be one paragraph on Sefaria: test the line in Zuckermandel's text.
+- The digital text can hold a remark by Löw ("* … Löw.") that is not in the print: take it out. Check the order of words and brackets in lines of mixed Hebrew and German on the scan.
