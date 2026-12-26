@@ -1,0 +1,486 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "sec": 89,
+   "page": 208,
+   "para": 1,
+   "text": "<b>IV. Körperpflege.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "Literatur: R. J. WUNDERBAR, Biblisch-talmudische Medizin, Riga und Leipzig 1850, 1853, 1857, 1859 etc. (in I. 56—69 große Literatur). —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "J. M. RABBINOWICZ, Einleitung in die Gesetzgebung und die Medizin des Talmuds, aus dem Franz. übersetzt von S. MAYER, Trier 1881. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "J. P. TRUSEN, Die Sitten, Gebräuche und Krankheiten der alten Hebräer, Breslau 1853 (fast nur biblisch). —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "J. L. KATZENELSON, רמ\"ח אברים (= 248 Glieder [des Menschen]), St.-Petersburg 1888. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "Derselbe: Die normale und pathologische Anatomie des Talmud, Dorpat 1896. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "Derselbe: Die rituellen Reinheitsgesetze der Bibel und im Talmud, <abbr t=\"Monatsschrift für Geschichte und Wissenschaft des Judentums\">MGWJ</abbr>. 43 und 44 (nicht vollständig erschienen). —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "L. Löw in Ges. Schr. 3, 367—406. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "W. EBSTEIN, Die Medizin im Alten Test., Stuttg. 1901. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "Derselbe: Die Medizin im Neuen Test. und im Talmud, Stuttg. 1903 (wenn nichts folgt, ist dieses gemeint; S. 316 f. Literatur mit 99 Nummern, von denen jedoch nur weniges hierhergehört; auch ist EBSTEIN nicht in der Lage, die Originaltexte zu lesen). —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "J. <abbr t=\"J. PREUSS, Materialien zur Geschichte der biblisch-talmudischen Medizin\">PREUSS</abbr>, 1. Der Arzt in Bibel und Talmud. 2. Zur Gesch. des Aderlasses. 3. Die Askara-Krankheit im Talmud. 4. Das Auge und seine Krankheiten nach Bibel und Talmud. 5. Chirurgisches in Bibel und Talmud. 6. Bibl.-talm. Pathologie und Therapie. 7. Der Tote und seine Bestattung. 8. Die Erkrankungen der Haut. 9. Mundhöhle. 10. Bauchhöhle. 11. Weibliche Genitalien. 12. Männliche Genitalien. 13. Nervensystem. 14. Nerven- u. Geisteskrankheiten. 15. Brusthöhle. 16. Nase u. Ohr."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "(Mehreres davon unter: Materialien zur Gesch. der bibl.-talm. Medizin). 17. Malum malannum. 18. Waschungen u. Bäder."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "(Nähere Fundorte bei <abbr t=\"W. EBSTEIN, Die Medizin im Alten Test., Stuttg. 1901\">EBSTEIN</abbr> a. a. O., zumeist auch in SAA., wie von Fall zu Fall angegeben werden wird). —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "Derselbe: Medizin der Juden, in Puschmann, Neuburger und Pagel, Handbuch der Gesch. der Medizin I, Jena 1902, S. 110—118. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "J. BERGEL, Die Medizin der Talmudisten, Leipz. u. Berl. 1885. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "M. RUBINSTEIN, A biblico-talmudicus Higiéna, Budapest 1892. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "Speziell Kosmetik: A. <abbr t=\"A. ROSENZWEIG, Das Wohnhaus in der Mišnah, Berlin 1907\">ROSENZWEIG</abbr>, <i>Kleidung und Schmuck</i>, Berlin 1905, S. 93—105. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "Speziell Arzt: LELIO DELLA TORRE, Die ärztliche Hilfe vom Standpunkte des Rabbinismus, in Ben-Chananja 1865, 8, Sp. 600. 601 = <i>Scritti Sparsi</i>, Padova 1908, 1, 165—172. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "M. FRIEDMANN, Der Blinde im biblischen und rabbinischen Schrifttum, Wien 1873. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "A. ROSENZWEIG, Das Auge in Bibel und Talmud, Berlin 1892. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "Allgemein: <abbr t=\"F. C. MOVERS, Die Phönizier I, Bonn 1841, namentlich III. Teil, Berlin 1856, Handel und Schiffahrt\">MOVERS, Phön.</abbr> 2, 3, 1, 226—232. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "<abbr t=\"J. MARQUARDT, Das Privatleben der Römer, 2. Aufl., Leipz. 1886\">MARQUARDT, Privatleben</abbr>² 769—788. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "<abbr t=\"W. A. BECKER, Gallus oder röm. Szenen aus der Zeit Augusts, neu bearbeitet von H. GÖLL, Berlin 1880\">BECKER-GÖLL, Gallus</abbr> 3, 157—167. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 208,
+   "para": 2,
+   "text": "<abbr t=\"L. FRIEDLÄNDER, Darstellungen aus der Sittengeschichte Roms in der Zeit von August bis zum Ausgang der Antonine (⁵ = 5. Aufl., ⁷ = 7. Aufl. 1901 usw.)\">FRIEDLAENDER, Sittengeschichte</abbr>⁵ 3, 76 f. [p. 209] (volkstümliche Ausgabe, 7. Aufl. 2, 192 f.). —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 2,
+   "text": "BLÜMNER, Die Fabrikation der Öle und Salben, in seiner Technol. 1, 328—355. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 2,
+   "text": "J. IHBERG, A. Cornelius Celsus und die Medizin in Rom (SA. aus N. Jahrb. für das klass. Altert. XIX.) Leipzig 1907."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 3,
+   "text": "A. Waschungen und Badewesen. 89. Waschungen. 90. Vollbäder, kalt. 91. Heilquellen. 92. Das künstliche Warmbad. 93. Eigentümer, Badediener und Besucher. 94. Badezeit und Bademanipulationen. 95. Wertschätzung des Bades. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 3,
+   "text": "B. Kosmetik. 96. Salben. 97. Parfüme. 98. Schminken. 99. Sonstige Mittel. 100. Bereitung und Vertrieb. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 3,
+   "text": "C. Anthropologisches. 101. Körperliche Beschaffenheit. 102. Schönheitsideal. 103. Hygiene. —"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 3,
+   "text": "D. Medizin. 104. Krankheiten. 105. Heilstoffe. 106. Angewandte Therapie. 107. Arzt. 108. Irrationelle Kuren."
+  },
+  {
+   "type": "heading",
+   "sec": 89,
+   "page": 209,
+   "para": 4,
+   "text": "<b>A. Waschungen und Badewesen.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 5,
+   "text": "<b>89.</b> <b>Waschungen.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 6,
+   "text": "Bei dem warmen Klima Palästinas war es sowohl ein Gebot der Reinlichkeit als der Gesundheit, sich häufiger zu waschen (רחץ), und das religiös veranlagte Judentum verstand es, dieses natürliche Gebot auch noch zu einem religiösen auszugestalten."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 6,
+   "text": "Als ein Teil der Körperpflege sind die Waschungen verpflichtend teils an sich, weil man eben die Pflicht hatte, die Gesundheit zu wahren, teils aus Rücksicht gegen den Nebenmenschen, und hier insbesondere für die Frau aus Rücksicht gegen den Mann, den Gast aus Rücksicht gegen den Wirt."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 7,
+   "text": "Schon aus der Bibel kennt man die schöne Sitte, dem von weiter Reise einkehrenden Wanderer, dem die Füße gewiß ermattet (רגליו קיהות)^{1}) sind, Wasser zum Waschen der Füße zu reichen, eine Sitte, die auch im talmudischen Zeitalter und noch heute im ganzen Orient fortlebt^{2})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 7,
+   "text": "Auf die Füße war man heikel, denn schmutzig gewordene Füße wurden selbst am Fasttage gewaschen^{3})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 8,
+   "text": "Die alltägliche Waschung betraf zunächst nur Gesicht, Hände und Füße (פניו ידיו ורגליו)^{4})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 209,
+   "para": 8,
+   "text": "Unter den Dienstleistungen, die eine Frau unter allen Umständen, auch wenn sie vier Mägde ins Haus gebracht hat, dem Manne leisten muß, befindet sich [p. 210] auch die, daß sie ihm Gesicht, Hände und Füße wäscht^{5})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 210,
+   "para": 8,
+   "text": "Wenn man kein Wasser hatte oder in Verbindung mit Wasser zu einem wirksameren Mittel griff, rieb man sich (חפף) Gesicht, Hände und Füße mit Natron und Soda ein^{6}); dieselben Mittel und noch Harn und Kleie wurden auch im Bade angewandt (§ 94), und zum Reiben des Gesichtes nahm man ferner Pulver von zerstoßenem Ziegel, wie auch eine Art Seife, die aus Trestern von Sesam, die man mit Jasminblüte gemengt, getrocknet und zerstoßen hatte, bereitet wurde, und endlich auch Pfefferstaub^{7})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 210,
+   "para": 8,
+   "text": "Nach nächtlichem Schlaf des Morgens die ungewaschene Hand zum Auge zu führen, hielt man für gefährlich, und so wurde am Morgen ein dreimaliges Händewaschen gefordert^{8}), doch wurde diese Waschung auch mit dem anständigen Erscheinen vor Gott begründet^{9})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 210,
+   "para": 8,
+   "text": "Morgens, wo man kaum erwartete, dieser Pflicht genügen zu können, griff man zu kaltem Wasser, aber abends, wo man sich ebenfalls die Wohltat des Hände- und Füßewaschens gönnte, schon darum, weil sie durch die Tagesarbeit schmutzig geworden waren, wurde das viel wirksamere warme Wasser empfohlen^{10})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 210,
+   "para": 8,
+   "text": "Für die Fußwaschung hatte man einen eigenen Trog (עריבת הרגלים)^{11})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 210,
+   "para": 9,
+   "text": "Außer in diesem Trog hielt man das in einer Kasserolle (מיחם) gewärmte Wasser in großen und kleinen Kesseln (יורה), im Topfe (קומקמוס) und in anderen Geschirren^{12})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 210,
+   "para": 9,
+   "text": "Man unterscheidet kaltes (קר aram. pl. קרירי), laues (hebr. pl. פושרין, aram. פשורי) und heißes (חם, sehr oft wie jene ohne Beifügung nur חמין d. i. <i>calidae [aquae]</i>) Wasser^{13}); letzteres, das auch als Heilmittel verwendet wurde^{14}), überaus notwendig und gesucht, so daß man es auch von Heiden kaufte^{15}), was nicht zu verwundern ist, wenn man bedenkt, wie schwer es den Alten fiel, Feuer zu machen."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 210,
+   "para": 9,
+   "text": "Das warme Wasser wurde über Datteltrester (כוספן) und Spezereien (ציביא) gegossen^{16}), um es schmackhafter zu machen; es wurde nämlich, besonders im Bade (§ 94), stark getrunken und namentlich am Sabbatausgang für ein Labsal gehalten^{17})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 210,
+   "para": 10,
+   "text": "Außer in den Morgen- und Abendstunden wusch man sich noch die Hände vor dem Beten^{18}), vor und nach dem Essen, nach der Harn- und Stuhlentleerung, nach dem Haar- und Nägelschneiden und bei ähnlichen Fällen^{19})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 210,
+   "para": 10,
+   "text": "Die Anhänger Jesu haben bekanntlich das von den Pharisäern so sehr [p. 211] hochgehaltene Gebot des Händewaschens vor dem Essen (נטילת ידים)^{20}) beharrlich außer acht gelassen^{21})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 211,
+   "para": 11,
+   "text": "Eben in bezug auf das Händewaschen vor dem Essen wird auch die Notwendigkeit eingeschärft, die Hände wieder abzutrocknen (נגב)."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 211,
+   "para": 11,
+   "text": "Auch das Gesicht muß abgetrocknet werden, und wer es nicht tut, dem springt die Haut auf und bedeckt sich mit Schuppen; fleißiges Waschen in Mangoldwasser ist ein Mittel dagegen^{22})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 211,
+   "para": 11,
+   "text": "Zum Abtrocknen bediente man sich eines Tuches (מפה), eines Lappens (סמרטוט), eines Schwammes (ספוג), eines Bastes (גמי) und dergleichen^{23})."
+  },
+  {
+   "type": "body",
+   "sec": 89,
+   "page": 211,
+   "para": 11,
+   "text": "Mit dem Waschen des Gesichts wird in vielen Fällen das Kämmen oder doch das Ordnen des Kopfhaares verbunden gewesen sein, wie denn das gleiche Mittel, Natron und Sand, für beide, für Gesicht und Haar, verwendet wurde, wie wir bereits gefunden haben^{24})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{1})",
+   "text": "<a r=\"Jerusalem Talmud Yoma 8:1:5\">jJoma 8,1, 44ᵈ</a>₂₉, <a r=\"Jerusalem Talmud Taanit 1:6\">jTaʿan 1,6, 64ᶜ</a>₄₄, <a r=\"Jerusalem Talmud Berakhot 2:7\">jBerakh 2,7, 5ᵇ</a>₅₀, <a r=\"Jerusalem Talmud Moed Katan 3:5:18\">jMḳ 3,5, 82ᵈ</a>₃₅. Zu קהי = כהי s. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 4,255.",
+   "page": 666
+  },
+  {
+   "marker": "^{2})",
+   "text": "I Timoth 5,10, Derekh ER c. 4, vgl. die Stellen in A. 1. Für den heutigen Orient s. Belege bei <abbr t=\"G. B. WINER, Biblisches Realwörterbuch, 3. Aufl., Leipzig 1847—1848\">WINER, BRwb.</abbr>³ 2,312 s. v. <i>Reinigkeit</i>.",
+   "page": 666
+  },
+  {
+   "marker": "^{3})",
+   "text": "נטנפו in den Stellen A. 1, u. z. nicht הרחיץ, sondern הטביל, d. i. den Fuß in ein am Wege befindliches fließendes Wasser tauchen.",
+   "page": 666
+  },
+  {
+   "marker": "^{4})",
+   "text": "<a r=\"Tosefta Terumot (Lieberman) 7:14\">TTerum 7,14</a>, 38₁₁, Bar <a r=\"Shabbat 95a\">bSabb 95ª</a>, <a r=\"Jerusalem Talmud Terumot 8:3:17\">jSabb 8,45ᵈ</a>₁₅, <a r=\"Jerusalem Talmud Beitzah 2:5:4\">jBeza 2,61ᶜ</a>₃₃, <a r=\"Jerusalem Talmud Taanit 1:6\">jTaʿan 1,6, 64ᶜ</a>₃₉ (vgl. A. 1), wo das Verhalten an gewöhnlichen Fasttagen, am 9. ʿAb und am Versöhnungstag geregelt ist. Auch die Römer wuschen sich täglich nur Hände (<i>brachia</i>) und Füße (<i>crura</i>), SENECA ep. 86.",
+   "page": 666
+  },
+  {
+   "marker": "^{5})",
+   "text": "<a r=\"Ketubot 61a\">bKethub 61ª</a> im Namen des babyl. Amoräers RHuna. Die Füße des verehrten Lehrers werden von einer Frau gewaschen und in übertriebener Liebe das Waschwasser zu trinken gesucht <a r=\"Jerusalem Talmud Peah 1:1\">jPeʾah 1,1, 14ᶜ</a>₄₅.",
+   "page": 666
+  },
+  {
+   "marker": "^{6})",
+   "text": "Folgt aus Bar <a r=\"Shabbat 50b\">bSabb 50ᵇ</a> (der Anfang auch in <a r=\"Tosefta Beitzah 4:10\">TBeza 4,10</a>, 208₁₅), dort infolge der Diskussion freilich auf bartlose Männer, Kinder, Frauen und Verschnittene beschränkt, in Wirklichkeit aber gewiß allgemein. Auch die Araber reiben sich mit Sand ein, s. Lunz לוח 5668 S. 60; <abbr t=\"I. BENZINGER, Hebräische Archäologie, Freib. i. Br. und Leipz. 1894, 2. Aufl. Tübingen 1907\">BENZINGER, Arch.</abbr>² 85 A. 1.",
+   "page": 666
+  },
+  {
+   "marker": "^{7})",
+   "text": "<a r=\"Shabbat 50b\">bSabb 50ª</a> עפר לבינתא. Ib. כוספא דיסמין (Raši bemerkt dazu פסולת שומשמין, womit bloß כוספא, nicht יסמין erklärt ist, s. darüber <abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 4,279; RN ib. gibt 1) Abfall von Sesam (wie Raši), 2) Trester (גפת) von Sesam; vgl. I. <abbr t=\"I. LÖW, Aramäische Pflanzennamen, Leipzig 1881\">LÖW, Pfl.</abbr> S. 378. Ib. עפר פלפלי. Pers. <i>kuspeh</i>, <i>kusbeh</i>, arab. كسبة, früher كسبج = Sesamölkuchen s. VOLLERS in <abbr t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\">ZDMG</abbr> 50,647.",
+   "page": 666
+  },
+  {
+   "marker": "^{8})",
+   "text": "Bar <a r=\"Shabbat 109a\">bSabb 109ª</a> mit der poetischen Wendung בת חורין היא זו ומקפדת כו׳. In letzter Reihe s. Šulchan ʿArukh O. Ch. § 4,2.",
+   "page": 667
+  },
+  {
+   "marker": "^{9})",
+   "text": "Bar <a r=\"Shabbat 50b\">bSabb 50ᵇ</a> בשביל קונן, so gemeint auch <a r=\"Tosefta Berakhot 4:1\">TBerakh 4,1</a> p. 9 לא ישתמש usw., vgl. Maim. הל׳ תפלה 4.",
+   "page": 667
+  },
+  {
+   "marker": "^{10})",
+   "text": "<a r=\"Shabbat 108b\">bSabb 108ᵇ</a> (der als Arzt berühmte) Mar-Samuel spricht: „Besser ein Tropfen kalten Wassers morgens und das Waschen von Händen und Füßen in warmem Wasser abends als alle Augensalben der Welt.“ Derselbe Satz ib. auch in einer Baraitha (wo חמין nur aus Unachtsamkeit fehlt, s. D. S. und Margo; doch ist hier der Verweis auf RN nicht beweisend, weil RN den amor., nicht den tann. Satz anführen kann). Zu טפת צונן bemerkt Raši: in das Auge zu geben; allein so enge wird es nicht zu fassen sein, sondern um das Auge herum, also das Gesicht zu waschen, im Verhältnis zu „Händen und Füßen abends“ noch immer nur ein „Tropfen“. Auch was bezüglich מים מגולין <a r=\"Tosefta Terumot (Lieberman) 7:14\">TTerum 7,14</a>, 38₉ gesagt wird, setzt morgens kaltes Wasser voraus. Abends hatte man Zeit, sich warmes Wasser zu bereiten. Man ist schmutzig von der Tagesarbeit, wie aus <a r=\"Beitzah 18b\">bBeza 18ᵇ</a> zu ersehen.",
+   "page": 667
+  },
+  {
+   "marker": "^{11})",
+   "text": "עריבת הרגלים <a r=\"Mishnah Yadayim 4:1\">MJad 4,1</a>; Bar <a r=\"Shabbat 95a\">bSabb 95ª</a>; vgl. <a r=\"Mishnah Kelim 20:2\">MKel 20,2</a>. Dasselbe Gerät (lat. <i>pelluvia</i> od. <i>pelluvium</i> s. <abbr t=\"A. RICH, Illustriertes Wörterbuch der röm. Altertümer, übersetzt von C. MÜLLER, Paris und Leipzig 1862\">RICH</abbr>) hatte man auch zu Badezwecken: <a r=\"Jerusalem Talmud Shabbat 9:3:5\">jSabb 9,3</a>, 11ª₅₂ (T 3(4),7, 114₂ corr. עדשה l. ערבה); in b 40ᵇ entspricht קומקמוס; vorher in diesem Zusammenhange <i>linteum</i> = Bademantel, den man gewärmt auf den Magen (resp. die Wunde) legt. Im Heiligtum gab es einen steinernen Trog (עריבה של אבן <a r=\"Tosefta Parah 12:6\">TPara 12,11</a>, 640₃₂, vgl. Bd. II, S. 288). Nach Erkl. des RN (<abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 7,136) ist auch קונכי κόγχη d. i. ein Gerät in Muschelform in <a r=\"Bereshit Rabbah 60:11\">Gen R 60,12</a> ein Gerät, worin man sich Gesicht und Füße wäscht; nach einer anderen Erklärung jedoch ein Spinngerät der Frauen.",
+   "page": 667
+  },
+  {
+   "marker": "^{12})",
+   "text": "מיחם s. <a r=\"Tosefta Kelim Bava Metzia 4:1\">TKel bm 4,1</a>, 582₁₅ המיחם כדי להחם בו לשתות, vgl. אנטיכי, מולייר <a r=\"Jerusalem Talmud Shabbat 3:3:14\">jSabb 3,1</a>, 6ª s. <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> und oben S. 83; קומקמוס <a r=\"Shabbat 38b\">bSabb 38ᵇ</a>. 40ᶜ. 48ª s. <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> und oben A. 11; כסא <a r=\"Bava Metzia 29b\">bBm 29ᵇ</a>, <a r=\"Chullin 84b\">bChull 84ᵇ</a>. דודי <a r=\"Niddah 68a\">bNidda 68ª</a> o.",
+   "page": 667
+  },
+  {
+   "marker": "^{13})",
+   "text": "Z. B. <a r=\"Chullin 46b\">bChull 46ᵇ</a>. Ib. 84ᵇ (vgl. A. 12) „Lieber ein Becher verhexten, als ein Becher lauen Wassers“ (כסא דפשורים, dieses wurden für schädlich gehalten), ein Satz, der Beschränkungen erleidet: nur in Metallgeräten, aber in irdenen Geräten hat es nichts auf sich (vgl. § 203); auch in jenen nicht, wenn er Spezereien (ציביא) hineingibt, und auch ohne diese, wenn es siedet (צייץ ib.). Trg Ḳohel 2,8 s. A. 218.",
+   "page": 667
+  },
+  {
+   "marker": "^{14})",
+   "text": "<a r=\"Jerusalem Talmud Shabbat 9:3:4\">jSabb 9,3</a>, 12ª₃₉ Samuel: „Nimmer soll man weder Öl noch warmes Wasser der Wunde entziehen am Sabbat“; b 134ª im Namen Rabs.",
+   "page": 667
+  },
+  {
+   "marker": "^{15})",
+   "text": "Bar <a r=\"Avodah Zarah 38b\">bAz 38ᵇ</a>. מיא דאחים קפילא ארמאה <a r=\"Moed Katan 12b\">bMḳ 12ᵇ</a>.",
+   "page": 667
+  },
+  {
+   "marker": "^{16})",
+   "text": "Ib. כוספן vgl. A. 7. ציביא s. A. 13.",
+   "page": 667
+  },
+  {
+   "marker": "^{17})",
+   "text": "<a r=\"Shabbat 119b\">bSabb 119ª</a> (מלוגמא s. <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,339), s. auch Šeʾeltoth c. 1 p. 9 ed. Venedig. In erregtem Zustande stirbt einer an כוס של חמין <a r=\"Bava Batra 146a\">bBb 146ª</a>.",
+   "page": 667
+  },
+  {
+   "marker": "^{18})",
+   "text": "<a r=\"Berakhot 22a\">bBerakh 22ª</a>.",
+   "page": 667
+  },
+  {
+   "marker": "^{19})",
+   "text": "Alle gut aufgezählt unter Hervorkehrung des ärztlichen Standpunktes von I. <abbr t=\"J. PREUSS, Waschungen und Bäder nach Bibel und Talmud\">PREUSS, Waschungen</abbr> S. 3.",
+   "page": 667
+  },
+  {
+   "marker": "^{20})",
+   "text": "Über die Institution des Händewaschens zum Essen s. die talmudischen Stellen bei M. BLOCH ספר שערי תורת התקנות No. 27 (1,74 f.), wo auch zu [p. 668] ersehen, daß auch רחיצת ידים dafür vorkommt. Ich glaube, daß רחיצה auch „baden“ bedeuten könnte, und רחיצת ידים würde mißverständlicher Weise auch das Untertauchen der Hände in Wasser sein (etwa = הטביל in A. 3), und so setzte man den Ausdruck נטילה fest, anzudeuten, daß man ein Gefäß in die Hand <b>nimmt</b>, aus dem man auf die Hände gießt. Die Ansicht, נטילה sei geprägt im Hinblick auf das Gefäß נטלא, אנטל (das eigentlich gr. ist s. <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr>), wie Mussafia (bei <abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 5,334) und andere sagen, ist abzuweisen. Über die Institution und deren Zusammenhang mit dem Leben Jesu s. einige Literatur bei <abbr t=\"E. SCHÜRER, Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, 3.—4. Aufl., Leipzig 1898—1909\">SCHÜRER</abbr> 2³ 483 (2⁴ 566) f.",
+   "page": 667
+  },
+  {
+   "marker": "^{21})",
+   "text": "Matt 15,2 f., Mark 7,3; in Luk 11,38 wird unrichtig βαπτίζειν = baden in die Sache gemengt.",
+   "page": 668
+  },
+  {
+   "marker": "^{22})",
+   "text": "<a r=\"Shabbat 134a\">bSabb 134ª</a> o.; <abbr t=\"J. PREUSS, Waschungen und Bäder nach Bibel und Talmud\">PREUSS</abbr> a. a. O. S. 3. Ein Lehrbeflissener wusch sich (משא) die Hände und trocknete sie im Rocke (גלימא) seines Genossen, <a r=\"Bava Metzia 24a\">bBm 24ª</a>.",
+   "page": 668
+  },
+  {
+   "marker": "^{23})",
+   "text": "<a r=\"Jerusalem Talmud Taanit 1:6\">jTaʿan 1,6, 64ᶜ</a>₄₀. ₄₁ b 13ª מפה und [ס]מרטוט. <a r=\"Mishnah Kelim 9:4\">MKel 9,4</a> ספוג. Ib. וכן חתיכה של לפת ושל גמי. In diesem Zusammenhange kann לפת nicht „Rübe“ sein, obzwar die Stelle in RN (<abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 5,54ª) mit dem bekannten לפת = Rübe zusammengestellt wird und die Wörterbücher ein besonderes לפת nicht aufführen. Das Wort dürfte mit √לפף „wickeln“ „umbinden“ zusammenhängen, wie aram. לפתא in baulicher Hinsicht wirklich daraus gebildet erscheint (RN s. v. לפתא).",
+   "page": 668
+  },
+  {
+   "marker": "^{24})",
+   "text": "Vgl. Reinigen (קנח) der Hände mit Erde, Gerölle und Holzsplitter <a r=\"Berakhot 15a\">bBerakh 15ª</a> (vor dem Beten und auch nach Verrichten der Notdurft).",
+   "page": 668
+  }
+ ],
+ "meta": {
+  "sections": "89"
+ }
+}

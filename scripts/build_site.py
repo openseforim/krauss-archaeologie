@@ -10,6 +10,7 @@ import html
 import json
 import re
 import sys
+from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from types import SimpleNamespace
@@ -243,12 +244,23 @@ class Reader:
         if top:
             shown = top["page"]
             note_rows.append(row(" fnrow", f"p. {shown}", scan(vol, shown) + " " + conv(top["de"], "de", vol), conv(top["en"], "en", vol)))
+        # the print gives some numbers twice (§ 84: 670-695): the second call and the second note have an address of their own
+        calls: Counter = Counter()
+
+        def own_address(m) -> str:
+            calls[m[1], m[2]] += 1
+            k = m[2] + (f"x{calls[m[1], m[2]]}" if calls[m[1], m[2]] > 1 else "")
+            return f'href="#{m[1]}-n{k}" id="{m[1]}-r{k}"'
+        rows = [re.sub(r'href="#(de|en)-n(\w+)" id="\1-r\2"', own_address, x) for x in rows]
+        times: Counter = Counter()
         for k, page, a, b in notes:
+            times[k] += 1
+            i = k + (f"x{times[k]}" if times[k] > 1 else "")
             mark = scan(vol, page) + " " if page > shown else ""
             shown = max([page, shown, *map(int, PAGE.findall(a))])
-            back = '<a class="fnback" href="#{0}-r{1}" id="{0}-n{1}" title="Back to the text">{1}</a> '
-            up = ' <a class="fnup" href="#{0}-r{1}" title="Back to the text" aria-label="Back to the text at note {1}">↩</a>'
-            note_rows.append(row(" fnrow", f"note {k}, p. {page}", back.format("de", k) + mark + conv(a, "de", vol) + up.format("de", k), back.format("en", k) + conv(b, "en", vol) + up.format("en", k)))
+            back = '<a class="fnback" href="#{0}-r{1}" id="{0}-n{1}" title="Back to the text">{2}</a> '
+            up = ' <a class="fnup" href="#{0}-r{1}" title="Back to the text" aria-label="Back to the text at note {2}">↩</a>'
+            note_rows.append(row(" fnrow", f"note {k}, p. {page}", back.format("de", i, k) + mark + conv(a, "de", vol) + up.format("de", i, k), back.format("en", i, k) + conv(b, "en", vol) + up.format("en", i, k)))
         tn = "".join(f'<li id="tn-{t["id"]}"><span class="tn-lbl">{t["id"]}.</span> {foreign(cite.link(t["text"]))} '
                      f'<a class="fnup" href="#tnr-{t["id"]}" aria-label="Back to the text">↩</a></li>\n' for t in trans)
         tn = f'<section class="trans-notes"><h2 class="fnhead">Translator’s notes</h2>\n<ol class="tn-list">\n{tn}</ol></section>\n' if tn else ""
