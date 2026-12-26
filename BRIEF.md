@@ -210,3 +210,4 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - "Frucht" is often "grain". "oben" after a leaf is "top of the page". סאה is *seah*; "bushel" only for קלת = κόλλαθος. Test the number at the call and at the note separately.
 - Tosefta Oktzin: in the address "Tosefta Oktsin", in the text "Oktzin"; its numbers differ. "u." after a leaf is "bottom of the page". gepökelt "cured", gesalzen "salted", for fish too. With two sources before one quotation, see which source carries the statement of the text.
 - Krauss cites Zuckermandel's Tosefta: test the wording there, not only in Sefaria's text. עמילן is "amylon". Test a gloss against the note that it refers to.
+- When Krauss says who does something, open the passage. "Huzal" (הוצל). *cakes* in his German is probably "biscuits".
