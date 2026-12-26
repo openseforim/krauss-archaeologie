@@ -175,3 +175,9 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - תיבה "box"; שידה "chest"; מגדל "cupboard"; מגורה "compartment"; ליזביז "molding". "I A. 409" is "I, note 409".
 - Before you call a form of the print a slip, search the cited source. Compare Arabic hamzas with the scan. An unclear "s. o.": search the earlier pieces for the word.
 - Fire (§ 51): קסם "splinter" or "chip"; תבן "straw"; קש "stubble"; עצה "stalks"; נעורת "tow"; גפת "pomace"; Ofen "oven"; Herd "stove"; Feuerstatt "fireplace"; כבשן "kiln"; גחלים "coals"; פחם "charcoal"; רמץ "glowing ash"; קטם "hot ash"; אפר "ash".
+- Water (§ 50): באר "well"; בור "cistern"; שיח "pit"; Wasserleitung "water conduit"; חוליא "curb"; אוגן "rim"; קילון "well sweep"; דלי "bucket"; חבית "jar"; חצב "vat"; קיתון "pitcher"; כד "water jar"; לקנא "basin"; קנקן "jug"; טפיח "earthenware tub"; אסל "yoke". Maḥoza.
+- Cleaning (§ 48): כיבד "sweep"; ריבץ "sprinkle"; הדיח "wash"; מרק "scour"; שטף "rinse". כלי גללים "dung utensils".
+- Krauss's own cross-references to later §§ are often a few numbers too low (hot water § 88 = § 89, bath § 86 = § 92, incense § 91 = § 97): look in data/section-names.txt and give the right number with [print: …]. Notes from § 39 on have their own count.
+- A passage of the Talmud can run over the leaf: test the next page before "not found". Krauss's own *Lehnwörter* (`corpora\krauss-itkin`) settles damaged loanwords.
+- A remark in square brackets by another hand ("[Nein.]", "[Nach dem syr. …]"): look whether it is printed; if not, take it out.
+- "Thr R … B." is Lamentations Rabbah by Buber's pages: 21b–40a are chapter 1, 54a–61a chapter 2; do not compare them with leaves of other editions. A Mishnah word "not found": search it with prefixes and suffixes (בעציצו). A gap before a Hebrew word can be a lost letter.
