@@ -45,6 +45,10 @@ def data(name: str):
 
 NAMES = dict(x.split(" ", 1) for x in (ROOT / "data/section-names.txt").read_text("utf-8").splitlines())
 IMAGE = data("images.json")                   # volume -> printed page -> image file, from 0; archive.org's viewer counts one less
+# The digital text has a picture too many in two rows: the door without a number stands also among Figs. 8-9 (vol. I, p. 37), and the
+# wagon of vol. II, p. 336 also beside the ship of p. 341 (the print has "Fig. 60" twice).
+NOT_HERE = {(25, "ec9af4658ce5"), (216, "f8810a703638")}
+ALT = {"ec9af4658ce5": "Double-leaf stone door"}
 NOTES = {(x["vol"], x["page"]) for x in data("page-starts.json") if x["in"] == "notes"}
 
 
@@ -201,8 +205,11 @@ class Reader:
                 pic = FIGURE.findall(first["text"])
                 if pic and not plain(FIGURE.sub("", first["text"])).strip():
                     for name, alt in dict(pic).items():
+                        if len(pic) > 1 and (first["sec"], name[:12]) in NOT_HERE:
+                            continue
+                        alt = ALT.get(name[:12], alt)
                         if (DOCS / "figures" / name).exists():
-                            line = first_mark + ("" if alt in captions else alt)      # the printed caption is the next row; a page can begin with a picture
+                            line = first_mark + ("" if alt in captions or name[:12] in ALT else alt)      # the printed caption is the next row; a page can begin with a picture
                             first_mark = ""
                             rows.append(f'<figure class="fig"><img src="figures/{name}" alt="{alt}" loading="lazy">' + (f"<figcaption>{line}</figcaption>" if line else "") + "</figure>\n")
                         else:

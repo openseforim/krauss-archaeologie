@@ -161,3 +161,9 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Before you correct a number of the print, search the cited page for the key word: Krauss may mean another passage there. "Ibid." after an inserted reference can point to the wrong tractate: name the tractate. Sefaria's Tosefta can differ from Zuckermandel's in wording too.
 - רחבה "plaza"; תרביצא "inner courtyard"; קרפיף "terrace" or "rampart" by Krauss's German word.
 - Search Zuckermandel's text for a corrupt spelling before you write "not found". "Tanch" with a high section number can be Buber's edition. The digital rows can cut a sentence at "(o.)": the reviewer joins them.
+- זיז "cornice" ("ledge" in the Eruvin passages); גזוזטרא "balcony"; גבלית "oriel"; בית שער "gatehouse"; סייד "to whitewash"; כייר "stucco"; Häuseraussatz "leprosy of houses".
+- Krauss's Mishnah Bava Metzia 8:8–10 is 8:6–8. "TBb" with a page near 592 is Tosefta Kelim Batra.
+- The bed (§ 41): Bettstelle "bedstead"; מלבן "bed frame"; לשונות "posts"; מיזרן "straps"; מסורג "interlaced"; נקליטין "backrest"; כילה "canopied bed"; כר "mattress" or "cushion"; כסת "pillow"; סדין "linen sheet"; מחצלת "mat"; Schemel "step stool".
+- When a Bavli reference fails, try the same leaf in another tractate (bMeg 11ᵃ was Yoma 11a). Payne Smith vol. I on disk: PDF page = even column number / 2 + 14.
+- A phrase "not found": search it in shorter parts, and with הוו as היו. A suspect Tosefta number: compare Krauss's other citations of the same page and line. Arabic vowel signs in the digital text can be additions: compare the scan.
+- טבלא "tray" where it is carried, "table" where it stands (follow Krauss's German); delphica as it is, in italics; תיק "case".
