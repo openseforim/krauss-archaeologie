@@ -1,0 +1,906 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "sec": 50,
+   "page": 78,
+   "para": 1,
+   "text": "<b>II. Nahrung und ihre Zubereitung.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "Literatur: Biblisch s. <abbr t=\"G. B. WINER, Biblisches Realwörterbuch, 3. Aufl., Leipzig 1847—1848\">WINER Rwb.</abbr> <i>Backen</i>, <i>Kochen</i>, <i>Kuchen</i> (hier wird angeführt RAU, <i>diss. de re cibari Hebr.</i>, Traj. ad. Rh. 1769); <abbr t=\"I. BENZINGER, Hebräische Archäologie, Freib. i. Br. und Leipz. 1894, 2. Aufl. Tübingen 1907\">BENZ. Arch.</abbr> § 15 „Die Nahrung“; <abbr t=\"W. NOWACK, Lehrbuch der hebräischen Archäologie, Freib. i. Br. und Leipz. 1894\">NOWACK, Arch.</abbr> § 19 „Die Nahrung“; ferner: JE <i>baker</i>, <i>baking</i>, <i>cookery</i>, <i>cooking-utensils</i>, <i>eggs</i>, <i>flesh</i>, <i>flour</i>, <i>food</i>, <i>milk</i>, <i>poultry</i> etc. —"
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "G. LÖWY, Die Technologie und Terminologie der Müller und Bäcker in den rabbinischen Quellen (Dissertation), Leipzig 1898. M. STARK, Der Wein im jüdischen Schrifttum und Kultus, Wien 1902. S. KRAUSS, מזונות היהודים ותבשיליהם (Speisen und Gerichte der Juden) in N. Sokolow-Festschrift, Warschau 1904, S. 488—499."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "Derselbe: מים לשתות (Trinkwasser), in der hebr. Zeitschrift Hašilōach, 1908, 20, 17—26 und 115 -122."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "I. Löw, Der Reis, in Zeitschrift für Assyrologie (= ZA), XXI, 206—215."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "IDEM, Aram. Fischnamen, in Orient. Studien, Theod. Nöldeke . . . gewidmet, Gießen 1906, 549—570 (daraus SA). —"
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "Griechisch-römisch vgl. BLÜMNER (Brot) 1, 1--88; <abbr t=\"J. MARQUARDT, Das Privatleben der Römer, 2. Aufl., Leipz. 1886\">MARQUARDT, Privatl.</abbr>² 257 f. BENNDORF, Altgr. Brot (in <i>Eranos Vindobon.</i>, Wien 1893). —"
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "Das Brot [in Bibel und Talmud], eine arch. Studie von IGN. REICH in der Zeitschrift Ben Chananja, Szegedin 1865, 8. Jg. Sp. 252 f., 257 f., 301 f. —"
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "<abbr t=\"J. JAHN, Biblische Archäologie (Bibl. Arch.), Wien 1796—1805\">JAHN, Bibl. Arch.</abbr>, IX. Kapitel: Von Nahrungsmitteln und Mahlzeiten, I. Teil, Bd. 2, S. 167—211."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "<abbr t=\"L. BAUER, Volksleben im Lande der Bibel, 2. Aufl.\">BAUER, Volksleben im Lande der Bibel</abbr>, 2. Aufl., 19: Nahrungsmittel und Speisen, Nationalgerichte und Nationalgebäck, S. 201—206."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "Verschiedenes bei A. ROSENZWEIG, Geselligkeit und Geselligkeitsfreuden in Bibel und Talmud, Berlin 1895, S. 33 ff. „Essen und Trinken“. —"
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "BECKER-GÖLL, Gallus³, Die Mahlzeiten, 3, 311—375."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "F. WEBER, Gastronomische Bilder, Leipzig 1891, 2. Aufl., S. 20—67. —"
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 2,
+   "text": "Milch, Käse, Wein, Essig, Öl, Honig u. dgl. werden in anderem Zusammenhange erörtert."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 3,
+   "text": "50. Wasser. 51. Feuerung. 52. Ofen, Herd. 53. Häusliches und gewerbsmäßiges Brotbacken. 54. Der Mörser, die Graupenmühle, Graupen und Grützen. 55. Die Mühle. 56 Sieb und Reuter. 57. Die Brotbereitung. 58. Das Backen. 59. Das Brot. 60. Feines Brot und sonstiges Backwerk. 61. Gekochte Mehlspeisen. 62. Fleisch. 63. Fisch und Fischlake. 64. Heuschrecken. 65. Obst. 66. Hülsenfrüchte. 67. Gemüse und Salate. 68. Gewürze. 69. Salz. 70. Braten. 71. Kochen. 72. Dünsten oder Dämpfen. 73. Einlegen. 74. Das Ei, als Spezimen der Kochkunst."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 4,
+   "text": "<b>50.</b> <b>Wasser.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 78,
+   "para": 5,
+   "text": "a) Die Bevölkerung wird von der gemeinsamen „Stadtquelle“ mit Wasser versorgt^{1}), wenn eine solche vorhanden ist; der bekannte Wassermangel des Orients^{2}) [p. 79] brachte es mit sich, daß die Benutzung dieser Quelle aufs peinlichste geregelt wurde."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 5,
+   "text": "Schon der Ausdruck „ein Tropfen kalten Wassers“ (טפת צונן)^{3}) zeigt sowohl die Wertschätzung selbst der kleinsten Menge Wassers, als auch die Richtung, in der sich die Sehnsucht des Durstenden bewegt: man wünscht naturgemäß kaltes Wasser."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 5,
+   "text": "Es wurde übrigens beobachtet, daß in Palästina des Tags die Quellen kaltes Wasser führen, und ebenso im Sommer^{3a}), also gerade, wie es der Mensch braucht."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 5,
+   "text": "Dem ist gleich hier der häufige Trinkgebrauch von heißem Wasser (חמין) an die Seite zu stellen (§ 88)."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 5,
+   "text": "Kaltes Wasser wurde in anderem Wasser eingekühlt, wobei man sich nicht scheute, gutes Wasser in schlechtes zu stellen; auch ließ man kaltes Wasser in siedendem Wasser warm werden^{4})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 5,
+   "text": "Das, was man hierbei „gutes“ Wasser (מים יפים) nennt, war gewiß auch rein und süß, Bedingungen, die das Quellwasser am besten erfüllte, wie auch das in Zisternen aufgefangene Regenwasser, im Gegensatze zu manchen Flüssen, deren Wasser trübe und übelriechend war, aus denen man aber, trotz des schlechten Wassers (מים רעים), dennoch trank^{5})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 5,
+   "text": "In Babylonien besonders trank man dennoch Flußwasser, und zwar das des Euphrat, das man sogar für die Ursache manchen frühen Todes hielt^{6}), während die Leute von Machuza, die aus dem Tigris tranken, davon ihre berühmte Klugheit haben sollten^{7})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 5,
+   "text": "Aber auch in Palästina trank man Flußwasser, häufiger jedoch das der Rinnsale und Wasseradern, die von den Quellen ausgehen^{8})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 5,
+   "text": "In den Städten hatte man Wasserleitungen^{9})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 6,
+   "text": "b) Brunnen (בארות), Zisternen (בורות), Gruben (שיחין) und Höhlen (מערות) werden oft erwähnt, und letztere drei bilden eine stehende Reihe."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 6,
+   "text": "Wie die Quellen, bieten auch die Brunnen Grundwasser, welches kalt blieb^{10}), besonders wenn der Brunnen recht tief war^{11})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 6,
+   "text": "Solche Brunnen befanden sich namentlich an der Pilgerstraße, die von Babylonien nach Jerusalem führte (בור הגולה)^{12}), und dieser Umstand ist es, dem wir einige Einzelheiten über die Brunnen verdanken."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 6,
+   "text": "Aber es gab auch andere „öffentliche“, das ist der Gesamtheit gehörige Brunnen bezw. Zisternen (beide Arten sind nämlich möglich, weil die Lesearten zwischen באר und בור schwanken, und werden auch ausdrücklich genannt)^{13})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 79,
+   "para": 6,
+   "text": "Das Brunnengraben (חפר)^{13a}) erforderte einen [p. 80] eigenen Fachmann (בַּיָּר)^{14}), der gewissermaßen als öffentlicher Beamter galt^{15})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 80,
+   "para": 6,
+   "text": "Er mußte den geeigneten Platz ausfindig machen, wo er Wasser zu finden hoffte^{16}), weshalb er denn auch tief graben mußte (s. o.), und so wird das Ausheben der Erde, zunächst bei Zisternen, zu folgendem Sprichworte benutzt: „Nicht sättigt den Löwen eine Handvoll, und nicht wird die Zisterne voll von dem ausgehobenen Erdreich“^{17})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 80,
+   "para": 6,
+   "text": "Die ausgegrabene Erde diente zugleich als Einfassung (חוליא, חליה) — der Brunnen mußte zur Sicherheit der Personen naturgemäß umzäunt sein^{18}) — aber nicht in Form von bloß aufgehäufter Erde, sondern als gegliederter Bau, wie schon das Wort an sich und andere Umstände beweisen^{19})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 80,
+   "para": 6,
+   "text": "Durch seinen Rand (אוגן, הוגן)^{20}) sah der Brunnen wie ein Trinkgerät aus."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 80,
+   "para": 6,
+   "text": "Gewöhnlich hatten die Brunnen eine achteckige Form, und darum war auch ihre Umfriedigung, die entweder aus dicken Holzbohlen (פסים, פצים) oder aus Mauerwerk oder gar Säulen hergestellt war, aus vier Ecksäulen (דיומדין) gebildet, die, einen achteckigen Platz einschließend, stark unterbrochen waren, so daß in den Zwischenräumen der Zutritt, besonders auch für das zu tränkende Vieh, von allen vier Seiten frei war, zumindest war es ein Steinhaufe (חגירה), der den Brunnen einfaßte, bei Privatbrunnen ein (Bretter-) Verschlag (מחיצה)^{21}), so daß die Brunnen, wie noch heute, eine Art Brunnenhaus (<i>puteal</i> der Römer) erhielten."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 80,
+   "para": 6,
+   "text": "Dieses Brunnenhaus ist nach der schönen Sitte des Orients Zielpunkt und Zusammenkunftsort der wasserschöpfenden Mädchen des Ortes."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 80,
+   "para": 6,
+   "text": "Der öffentliche Brunnen stand naturgemäß auf der Straße oder auf einem freien Platze; private Brunnen und Zisternen standen auf dem Felde des Privaten oder in seinem Hofe^{22})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 80,
+   "para": 6,
+   "text": "Wegen Sicherung des Wassers vor fremdem Eingriff bedeckte die Öffnung des Brunnens eine verschließbare Türe (דלת)^{23}), ein Schutz, der auch der Reinheit des Wassers zugute kommen mußte."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 80,
+   "para": 7,
+   "text": "Während man sich einfach zum Bach begab und daraus trank, bezw. bei wenigem Wasser sichs mit der Hand zuführte (זלף)^{23a}), desgleichen sich zum Quell neigte (שחה) und daraus trank — wobei man allerdings übel zugerichtet wird, da das Wasser in Mund, Nase, aufs Haar und den Bart in gleicher Weise eindringt^{23b}) — bezw. bei den städtischen Brunnen, deren Wasserspeier in einer Figur auslief, den Mund daran hielt und trank^{24}), [p. 81] mußte aus dem tiefen Brunnen gewöhnlicher Art und aus der Zisterne, da man doch nicht jedesmal sich hinabschwingen (מטפס)^{24a}) wollte, mittels Eimers (bh. und nh. דלי) geschöpft werden (דלה)^{25})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 7,
+   "text": "Der Eimer gehörte so sehr zum Brunnen, daß seine Übergabe an den Käufer den Kauf gültig machte^{26})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 7,
+   "text": "Wenn der Eimer nicht an einem Brunnenschwengel (קילון = κήλων)^{27}) hing, wie es wohl bei den Feldbrunnen der Fall war, so funktionierte er an einem Stricke (חבל)^{28}), oder, wenn er besonders groß war, an einer starken eisernen Kette (שלשלת), die wieder ihrerseits nach Bedarf mit einem Strick (חבל) oder Band (משיחה) ergänzt war^{29})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 7,
+   "text": "Diese Stricke oder Ketten machen sich am Brunnenrand fahrend ein Bett (חָקַק)^{30})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 7,
+   "text": "Nächstdem gab es einen langstieligen Haken (מַשְׁלֵית) am Brunnen, mit welchem der Eimer oder sonst ein in den Brunnen gefallenes Gerät herausgeholt werden konnten^{31})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 7,
+   "text": "Es war vielleicht eine Folge jenes Anstückelungsverfahrens, aber auch bei guter Kette unvermeidlich, daß der Strick riß und der Eimer in den Brunnen fiel; vielleicht auch nur, weil sich der Eimer vom Stricke loslöste."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 7,
+   "text": "Viele Brunneneimer gingen auf einem Rad (גַּלְגַּל), besonders wenn es große Brunnen waren^{32})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 7,
+   "text": "Es gab solche Räderbrunnen z. B. in Machuza und in Sepphoris^{33})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 8,
+   "text": "Vom Eimer schüttete man (ערה)^{34}) das Wasser in das bereit stehende oder mitgebrachte Gerät, in den meisten Fällen in ein Faß (חבית)^{34a}), in eine große Butte oder einen Zuber (חצב)^{35}), oder in eine Kanne (קיתון)^{36}), in ein Becken (לקנא), in ein beckenartiges Gerät (כוז aram. כוזא)^{36a}), in einen Krug (קנקן)^{37}) oder in ein Schaff (שחיל)^{38}); aufs beste ist aus biblischer Zeit der Wasserkrug (כד)^{39}) bekannt."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 8,
+   "text": "Mit all diesen Geräten langte man wohl auch unmittelbar in den Quell oder den Fluß hinein und schöpfte daraus ohne Eimer; ausdrücklich wird das gesagt von einer mit Stein beschwerten Kürbisschale (קירויה) und einem irdenen Bottich (טפיח), die man zu diesem Zwecke mit einem Rebenstiel (זמורה) versah^{39a})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 81,
+   "para": 8,
+   "text": "Von der Butte hatte man größere und kleinere Arten^{40}) und so wohl auch von den anderen Brunnengefäßen^{41}); jene hatte einen Rand (אונא)^{42}) und einen entweder losen oder angebundenen Deckel (נכתמא)^{43}), wurde, besonders in den größeren Formen, ständig beim Wasser gehalten, so daß sie von Pilzen überwuchert wurde^{44}) und darum mit Recht für häßlich [p. 82] galt, nicht geeignet, ein Tafelgeschirr abzugeben^{45}), während die übrigen Brunnengeräte zugleich Trinkgeschirre sein konnten."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 8,
+   "text": "Das Wassertragen, vornehmlich ein Geschäft der Frauen^{46}), ist eine nicht unbeträchtliche Arbeit^{47}), die sogar die Körperhaltung der Frauen beeinflußte^{48})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 8,
+   "text": "Zur Erleichterung der Last trug die Frau — in diesem Falle hat man jedoch ebensogut an Männer zu denken — ein Tragholz (<i>jugum</i>, <i>asilla</i> = אסל)^{49}) auf den Schultern, das, mit einem Strick (חבל)^{50}) angestückelt, so gemacht war, daß vorn und hinten je ein Brunnengerät darauf hängen konnte^{51}); doch diente derselbe Strick auch dazu, das Gerät in der Hand zu tragen^{52})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 8,
+   "text": "Sonst wurde das Gerät auf der bloßen Schulter (כתף) getragen^{53})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 8,
+   "text": "Auch für das Vieh, soweit es vom Brunnen getränkt wurde^{54}), mußte Wasser geschöpft werden, und man hatte zu diesem Zwecke beim Brunnen eine Tränkrinne (bh. und nh. שוקת)^{55}), die mitunter in den natürlichen Felsen eingearbeitet war^{56})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 8,
+   "text": "Doch gab es welche, die im Lehm lagen; wieder andere wurden aus zwei aneinander gerückten Steinen oder aus zwei Trogen gebildet; auch kam es vor, daß eine Tränkrinne sich entzweispaltete^{56a}); die zerbrochenen Krüge füllten die Tränkrinne mit der Zeit mit Scherben^{57})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 8,
+   "text": "Die Rinne wurde aber keineswegs vom Vieh allein benützt, vielmehr diente sie überhaupt zum Ausgießen des Wassers^{58})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 9,
+   "text": "c) Die neben den Zisternen genannten Gruben (שיחין) und Höhlen (מערות)^{59}) sind mit wenigen Ausnahmen^{60}) natürliche Wasseransammlungen, die nur wenig Arbeit von menschlicher Hand erfordern."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 9,
+   "text": "Man stieg zu ihnen auf Stufen (מעלות) hinunter^{61}), die ebenso leicht herzustellen waren; in ihrer wenig kunstvollen Art wiesen sie gewiß häufig Löcher (חורים) und Spalten (סדקים)^{62}) auf, und so wurden sie inwendig mit Kalkmörtel verputzt (סוד)^{63}) und geglättet (שוף)^{64}); ein gründliches Reinigen oder Kratzen (חטט)^{65}) war von Zeit zu Zeit notwendig."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 9,
+   "text": "Kein Wunder, wenn zu diesen Arbeiten ein eigener Mann notwendig war (der „Brunnengräber“ בייר oder חופר s. o.) und so auch zu den Kanalbauten^{66})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 9,
+   "text": "Man mußte mit einem Meßinstrument (רושם) Tiefe und Weite ausmessen (מדד)^{67})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 10,
+   "text": "d) Die Sammelbecken wurden vom Regen gespeist^{68}); blieb der Regen aus, so wich das Wasser zurück (בור שאפי בור זינקא)^{69}) oder der Brunnen leerte sich ganz (נצל)^{70})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 82,
+   "para": 10,
+   "text": "Statt des [p. 83] erwarteten reinen Wassers erhielt man mitunter trübes Wasser (מים עכורים), was besonders dann der Fall war, wenn das Wasser durch Sturm aufgepeitscht wurde, oder wenn von außen unreines zufloß^{70a})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 83,
+   "para": 10,
+   "text": "Ein anderer Übelstand bestand darin, daß das häufige Zerbrechen der Schöpfgeschirre, wie schon erwähnt, die Wasserbecken mit Scherben füllte, so daß nicht selten nichts als Scherben heraufgezogen wurden, ein Grund zur Entstehung des Sprichwortes: „Du tauchtest tief in mächtige Wasser und zogest Scherben empor“^{70b}), wie auch des anderen: „Hätte ich dir nicht Scherben herausgeschöpft, du hättest keine Perle darunter gefunden“^{70c})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 83,
+   "para": 10,
+   "text": "Man warf wohl auch damals, wie zu allen Zeiten, mutwillig Steine und Erdschollen in den Brunnen, wogegen sich das Sprichwort richtet: „In den Brunnen, aus dem du getrunken, wirf keinen Stein“^{70d})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 83,
+   "para": 10,
+   "text": "Im Anhange dazu mag erwähnt werden, daß Vögel im Schöpfgefäß und im Brunnen nisteten^{70e}), ein Umstand, der das landschaftliche Bild verschönert, dem Brunnen jedoch nicht zum Nutzen gereicht."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 83,
+   "para": 10,
+   "text": "Das größte Übel war jedoch die Dürre, darum wurden öffentliche Bittgänge zur Beschwörung des Notstandes veranstaltet^{71})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 83,
+   "para": 10,
+   "text": "Es herrschte mitunter empfindlicher Wassermangel, so daß man Wasser um Geld kaufte^{72})."
+  },
+  {
+   "type": "body",
+   "sec": 50,
+   "page": 83,
+   "para": 10,
+   "text": "Es wurde empfohlen, Wasser laut Maß (משורה) zu trinken^{73})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{1})",
+   "text": "<a r=\"Mishnah Beitzah 5:5\">MBeza 5,5</a> (b 39ª). <a r=\"Tosefta Bava Metzia 11:33\">TBm 11,33</a>, 397₂₅ מעיין של בני העיר׳ הן ואחרים כו׳ בהמתן כו׳ כבוסתן כו׳ בית השלחים שלהן (kürzer in <a r=\"Jerusalem Talmud Nedarim 11:1:2\">jNedar 11,1, 42ᶜ</a> und b 80ᵇ). Ib. 11,30 Gebrauch des Wassers seitens der Wollkrämpler, Färber, Bäcker, Gastwirte, des בייר (s. u.), des Bademeisters, des Rasierers; ferner ib. zum Einlegen von Obst und zum Waschen von Gemüse in Geschäften usw. Statt מעיינות מים Bar <a r=\"Taanit 19b\">bTaʿan 19ᵇ</a> gibt es eine Var מעלות, vgl. עליתא <a r=\"Shabbat 119a\">bSabb 119ª</a> (nach Tosafoth: Wasserkrug), auch in Šeʾeltoth 1 p. 7₅ ed. Kaminka.",
+   "page": 417
+  },
+  {
+   "marker": "^{2})",
+   "text": "„Die Wasserversorgung der Stadt Jerusalem“ s. SCHICK, <abbr t=\"Zeitschrift des Deutschen Palästina-Vereins\">ZDPV</abbr> 1,132 bis 176. <abbr t=\"HORA, Die hebr. Bauweise im A. T., Karlsbad 1903\">HORA, Hebr. Bauwesen</abbr> S. 54. 60. A. BÜCHLER in Kaufmann-Gedenkbuch 17—30.",
+   "page": 417
+  },
+  {
+   "marker": "^{3})",
+   "text": "MNedar 8 Ende. Vgl. zum Ausdruck 1) טיפה של חומץ u. טיפה של שכר לשתות Elia Zuta c. 16 = Pirḳe Derekh ʾErez c. 1 p. 3 ed. Friedmann; 2) דלי של צונן u. z. mit der Angabe שתה לצמאו: <a r=\"Tosefta Berakhot 4:16\">TBerakh 4,16</a>, p. 10₁₁, s. auch <a r=\"Jerusalem Talmud Berakhot 6:8\">j 6,8, 10ᵈ</a>.",
+   "page": 417
+  },
+  {
+   "marker": "^{3a})",
+   "text": "Bar <a r=\"Pesachim 94b\">bPesach 94ᵇ</a>, vgl. <a r=\"Bereshit Rabbah 6:8\">Gen R 6,8</a>. Ähnliches berichtet Josephus (<a r=\"The War of the Jews 4:8:3\">B. J. 4,8, 3</a> § 472) von der ʾElišaʿ-Quelle in Jericho.",
+   "page": 417
+  },
+  {
+   "marker": "^{4})",
+   "text": "Folgt aus <a r=\"Mishnah Shabbat 22:4\">MSabb 22,4</a> נותנין . . . המים היפים ברעים בשביל שיצנו ואת הצונן בחמה בשביל שיחמו.",
+   "page": 417
+  },
+  {
+   "marker": "^{5})",
+   "text": "Thr R Einl. No. 19 מי השלח . . . שמימיו נקיים ומתוקים . . . מי פרת שמימיו עכורין וסרוחים, Pesiḳta R. c. 28 p. 135ª u. Jalḳ Teh 137,1 § 314 לא היו שותים אלא [מ]מי גשמים [ומימי] נוזלים וממי מעינות וכיון שגלו לבבל שתו מים מפרת ומתו . . .; auch in Midr Teh 137,3 p. 261ᵇ ed. Buber; wohl aus des Palästinensers R. Jochanan Munde, etwa aus Animosität gegen Babylonien, aber gewiß auch dann nicht rein erfunden.",
+   "page": 417
+  },
+  {
+   "marker": "^{6})",
+   "text": "Siehe vorige A.",
+   "page": 417
+  },
+  {
+   "marker": "^{7})",
+   "text": "<a r=\"Berakhot 59b\">bBerakh 59ᵇ</a>. Man trank noch aus dem בורניץ (<a r=\"Moed Katan 4b\">bMḳ 4ᵇ</a>), wahrscheinlich einer der vielen Kanäle von Babylonien (§ 164); das Brizana des Ptolemäus, das A. <abbr t=\"A. BERLINER, Beitr. zur Geogr. u. Ethnogr. Babyloniens im Talm. und Midr. (Jahresbericht des Rabbinerseminars Berlin 1882—1883)\">BERLINER (Geogr. Babyl.</abbr> 28) dazu stellt, liegt an der Küste von Persis, paßt also nicht. Daß man in Babylonien das Trinkwasser dem Euphrat und Tigris und den von diesen Flüssen abzweigenden Kanälen entnahm, ist bekannt; s. <abbr t=\"C. MERCKEL, Die Ingenieurtechnik im Altertum, Berlin 1899\">MERCKEL, Ingenieurtechnik</abbr>, S. 468. Der Satz (<a r=\"Shabbat 145b\">bSabb 145ᵇ</a>, vgl. Raši) מדרי דבבל מהדרי מים לעין עיטם, ist nur Theorie.",
+   "page": 417
+  },
+  {
+   "marker": "^{8})",
+   "text": "<a r=\"Tosefta Bava Kamma 6:15\">TBḳ 6,15</a>, 355₁₇ הנהרות והמעיינות המושכין הרי הן של כל אדם. Oft אמת המים <a r=\"Mishnah Eruvin 8:7\">MʿErub 8,7</a>, T 4,25, 150. מְחִלּוֹת (vgl. מחילים) gewöhnliche Erdklüfte (I, A. 10), führen auch Wasser, Mekh RŠbJ zu <a r=\"Exodus 14:21\">Exod 14,21</a> p. 50; in Pesiḳta R c. 26 p. 131ª scheint מחילה sogar durch מקום אמת המים glossiert zu sein.",
+   "page": 417
+  },
+  {
+   "marker": "^{9})",
+   "text": "המעיינות המושכין s. vorige A. נמשכין <a r=\"Shir HaShirim Rabbah 1:6\">Cant R 1,6</a>, s. <abbr t=\"Haḳedem (הקדם), Zeitschrift für die Wissenschaft des Judentums, hrsg. von M. Lewin und A. Weiß, St. Petersburg 1907 ff.\">Haḳedem</abbr>, deutsch. Teil, 1,183. נמשכין = geleitet und נמרצין (Nebenform von רוץ, vgl. מרוץ Ḳoh 9,11, wovon nh. der neue Stamm מרץ gebildet sein mag) = fließend gemachte Wasser, TPara 7(8),8, 638₂₂. Demnach ist wohl משך der genuine hebr. Ausdruck für „Wasser leiten“, u. z. Ḳal משך und Hifʿil המשיך, beides transitiv, vgl. <a r=\"Mishnah Moed Katan 1:3\">MMḳ 1,3</a> מושכין את המים מאילן לאילן, wozu in der Kommentierung jŠebiʿith 2 g. E., 34ᵇ₁₂ f. stets המשיך gebraucht wird; so auch <a r=\"Jerusalem Talmud Moed Katan 1:1:4\">jMḳ 1,1, 80ᵇ</a>. Dagegen in המעיינות המושכין der Ḳal משך intransitiv. Aquädukt auch הוגגוס = ἀγωγός und אגוג = ἀγωγός, auch syrisch, <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,249 u. 8. Wasserleitungen im Haushalte der antiken Städte s. <abbr t=\"W. LIEBENAM, Städteverwaltung im römischen Kaiserreiche, Leipzig 1900\">LIEBENAM, Verwaltung</abbr> S. 153 f.",
+   "page": 417
+  },
+  {
+   "marker": "^{10})",
+   "text": "<a r=\"Mishnah Eruvin 10:14\">MʿErub 10,14</a>, <a r=\"Tosefta Eruvin 11:22\">T 11,22, 154</a>₁₂ באר הַקַּר, T Z. 13 u. <a r=\"Jerusalem Talmud Eruvin 2:1\">j 2,1, 20ª</a>₄ בארות הקר. Vgl. <a r=\"Jeremiah 6:7\">Jerem 6,7</a>, in <a r=\"Eruvin 104b\">bʿErub 104ᵇ</a> בורות הקרות, s. dazu <abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 2,170, mit zahlreichen Stellen. Die Kommentatoren leiten freilich קר nicht von קרר kühl sein, sondern von קור, מקור ab, und lassen den Brunnen so genannt sein, weil er Grundwasser, Quellenwasser (vgl. באר מים חיים) enthalte.",
+   "page": 418
+  },
+  {
+   "marker": "^{11})",
+   "text": "<a r=\"Bereshit Rabbah 93:4\">Gen R 93,4</a> לבאר עמוקה מלאה צונן והיו מימיה צוננין ויפין. Der Jakobsbrunnen in der Nähe von Sichem (Joh 4,6 f.) hat trotz des Schuttes, der sich in ihm aufgehäuft hat, noch eine Tiefe von 23 m (Winer s. v. <i>Jacobsbrunnen</i>; <abbr t=\"C. MERCKEL, Die Ingenieurtechnik im Altertum, Berlin 1899\">MERCKEL, Ingenieurtechnik</abbr> S. 474; Bädeker⁶ S. 189, sehr ausführlich <abbr t=\"H. RIX, Tent and Testament, London 1907\">RIX, Tent and Testament</abbr> p. 26 f.).",
+   "page": 418
+  },
+  {
+   "marker": "^{12})",
+   "text": "<a r=\"Mishnah Middot 5:4\">MMidd 5,4</a> בור הַגּוֹלָה (nach <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 1,202 viell. גֻּלָּה) zu lesen. <a r=\"Mishnah Eruvin 10:14\">MʿErub 10,14</a> werden unterschieden 1. בור הגולה Exilszisterne, 2. בור הגדול große Zisterne, 3. באר הקר Kühlbrunnen. Der Sachverhalt wird erst verständlich durch jʿErub 10 g. E. 26ᵈ₁₄ (vgl. auch 2,1, 20ª₁): „Man darf Wasser schöpfen aus der mit einem Rad versehenen Exilszisterne am Sabbat, ebenso aus der großen Zisterne und aus dem Kühlbrunnen (בור הקר l. באר הקר wie in M u. T) am Feiertag. Warum darf man denn aus dem (selbst mit Rad versehenen) Kühlbrunnen am Feiertag schöpfen? Darum, weil als die Israeliten aus dem Exil hinaufzogen, da lagerten sie an demselben (= also beschaffenen) Brunnen (hier steht richtig באר!); so machten es die [damaligen] Propheten mit ihnen aus, daß sie aus dem (mit Rad versehenen) Kühlbrunnen am Feiertage schöpfen dürfen. Nun aber haben sie nicht im allgemeinen Kühlbrunnen überhaupt erlaubt, sondern nur den Brunnen, an dem sie gelagert waren, nach der gültigen Regel: „Was erlaubt wurde, bleibt erlaubt“ usw. Die Worte: mit Rad versehen (בגלגל), oben in Parenthese gesetzt, sind nach dem Schluß offenbar zu streichen; so heißt es auch in M nur באר הקר (ohne Rad), und in T ausdrücklich: אין ממלאין מבאר הקר בגלגל ביום טוב. Der Pilgerzug, von welchem hier die Rede, ist die Heimkehr aus dem babylonischen Exil, und die miterwähnten Propheten sind Ḥaggai, Secharja und Maleʾachi, die Exilspropheten κατ᾽ ἐξοχήν. Aber éin Brunnen und éine Rast, wenn es auch richtig sein mag, daß inzwischen nur éin Festtag fiel, sind für den langen Weg zu wenig. Die Meinung kann nur sein, daß sich éin Kühlbrunnen traf zwischen mehreren Zisternen, so daß der Ausdruck בור הגולה eben von hier aus seine Erklärung findet: Zisternen, die die babylonischen Jerusalem-Pilgerer antrafen. Der Singular bezeichnet bloß das genus, denn man kennt ja mehrere Exilszisternen (<a r=\"Tosefta Bava Kamma 6:15\">TBḳ 6,15</a>, siehe w. u.). Eben darum muß בור הגולה nicht die eine bestimmte Heimkehr meinen, sondern die sich jährlich dreimal wiederholenden Pilgerzüge aus Babylonien. Nur das eine בור הגולה in <a r=\"Mishnah Middot 5:4\">MMidd 5,4</a> mag ein bestimmtes Wasserreservoir am Tempelberge bedeuten, vielleicht ein solches, das von babylonischen Pilgern oder für babylonische Pilger gestiftet wurde. So verlegen manche auch die „große“ Zisterne (בור הגדול) auf den Tempelberg, gewiß ohne Grund, denn auch dieses bezeichnet nur das genus des Brunnenbaues. (בור, in <a r=\"Tosefta Eruvin 11:22\">T 11,22, 154</a>₁₂ באר u. z. ohne nähere Bezeichnung. באר „Brunnen“ dürfte richtiger sein als בור „Zisterne“). <a r=\"Tosefta Bava Kamma 6:15\">TBḳ 6,15</a>, 355₁₄ „Eine Zisterne (בור) inmitten der Straße ist eine solche der babylonischen Pilger, [p. 419] es sei denn, man wisse bestimmt, sie gehöre der betreffenden Stadt; eine Zisterne am Marktplatze (רחבה) und in der Gasse (כרמלית s. § 210) gehört der betreffenden Stadt, es sei denn, man wisse bestimmt, sie gehöre den babylonischen Pilgern“.",
+   "page": 418
+  },
+  {
+   "marker": "^{13})",
+   "text": "<a r=\"Mishnah Eruvin 2:4\">MʿErub 2,4</a> בור הרבים öffentliche Zisterne; es heißt von ihr, daß ihre Existenz allgemein bekannt ist (יש לו קול <a r=\"Jerusalem Talmud Eruvin 2:4:2\">jʿErub 2,4, 20ᵇ</a>₁₆) und das Wasser daraus leicht zu versiegen pflege (ib.), weil viele daraus schöpfen. M ib. nennt noch בור היחיד, באר הרבים u. באר היחיד. Diese reinliche Scheidung ist nicht überall der Fall, vielmehr weisen die kritiklosen Texte bald בור, bald באר auf; s. <abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 2,170. Auch ein Brunnen von Kompagnons kommt vor (בירא דשותפי <a r=\"Beitzah 39b\">bBeza 39ᵇ</a>). <a r=\"Bekhorot 8b\">bBekhor 8ᵇ</a> אית לן בירא בדברא עיילא למתא.",
+   "page": 419
+  },
+  {
+   "marker": "^{13a})",
+   "text": "Vgl. <a r=\"Bava Batra 64a\">bBb 64ª</a> שהבור בחפירה והדות בבנין.",
+   "page": 419
+  },
+  {
+   "marker": "^{14})",
+   "text": "<abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 1,222 „denom. von בירא“, unrichtig, sondern Bildung aus √בור, wie דַּיָּג von דוג, קַיָּם von קום, vgl. auch <a r=\"Jeremiah 6:7\">Jerem 6,7</a> בַּיִר Ḳʾrē, בור Kʾthib. Etwas derartiges ist auch der ריש גרגיתא „der Kanalmeister“ <a r=\"Berakhot 58a\">bBerakh 58ª</a> unten, doch handelt es sich nach Raši um die am Felde gezogenen Kanäle.",
+   "page": 419
+  },
+  {
+   "marker": "^{15})",
+   "text": "<a r=\"Mishnah Sheviit 8:5\">MŠebiʿith 8,5</a> (nach Maim. ist בייר derjenige, der aus dem öffentlichen Brunnen schöpft und den Leuten zu trinken gibt); in <a r=\"Tosefta Bava Metzia 11:30\">TBm 11,30</a>, 397 ist בייר selbst der Wasserkonsument; dennoch aber will die Stelle offenbar nur die Rechte dieses Funktionärs an dem von ihm gegrabenen und noch weiter verwalteten Brunnen angeben, ohne dessen Eigenschaft als Erzeuger des Brunnens tangieren zu wollen; ib. 9,14, 392₅ u. <a r=\"Jerusalem Talmud Bava Metzia 9:1\">j 9,1, 12ª</a>₂₉ heißt er חופר „Gräber“, doch auch בייר. חופר שיחין לרבים <a r=\"Devarim Rabbah 3:3\">Dt R 3,3</a>. Rabbinen halfen mitgraben <a r=\"Bava Batra 8a\">bBm 106ᵇ</a>. Als öffentliche Angelegenheit (צרכי רבים), ja als öffentliche Angelegenheit κατ᾽ ἐξοχήν werden Zisternen, Gruben und Höhlen ausdrücklich bezeichnet <a r=\"Beitzah 29a\">bBeza 29ª</a>.",
+   "page": 419
+  },
+  {
+   "marker": "^{16})",
+   "text": "Polizeiliche Vorschriften <a r=\"Mishnah Bava Batra 2:1\">MBb 2,1</a>: לא יחפור אדם בור סמוך לבורו של חבירו ולא שיח ולא מערה ולא אמת המים . . . אלא אם כן הרחיק מכותל חבירו ג׳ טפחים. Bar <a r=\"Bava Batra 17b\">bBb 17ᵇ</a> בשדה העשויה לבורות. Neuer Brunnen gibt vielleicht kein Wasser (דילמא לא מדויל <a r=\"Bava Batra 8a\">bBm 106ᵇ</a>). Dagegen שב בירי לשלמנא (<a r=\"Sanhedrin 7a\">bSanh 7ª</a>) usw. = Grube (Sprichwort: Der Friedfertige stürzt selbst in sieben Gruben nicht; der Böse fällt schon in die erste hinein).",
+   "page": 419
+  },
+  {
+   "marker": "^{17})",
+   "text": "<a r=\"Berakhot 3b\">bBerakh 3ᵇ</a>, <a r=\"Berakhot 59a\">59ª</a>, <a r=\"Sanhedrin 16a\">bSanh 16ª</a>; der zweite Teil des Sprichwortes auch in Midr Sam 27,3 p. 64ᵇ, Jalḳ Teh § 776. Zu אין הקומץ משביע את הארי (wo קומץ gewöhnlich = Handvoll, nach anderen = Heuschrecke s. <abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 7,125 A. 8). Im zweiten Teile des Sprichwortes bereitet חוליא einige Schwierigkeit (ואין הבור מתמלא מחוליתו); schon RCh zu <a r=\"Sanhedrin 16a\">bSanh 16ª</a> kennt neben der gewöhnlichen Erklärung (חוליא = ausgegrabene Erde, also der Brunnen wird nicht voll von dem aus ihm gegrabenen Erdreich; vgl. Plinius H. N. 17,3), noch die, wonach חלייה (so) der vom Himmel gefallene Regen sei (der Sinn ist dann, daß die Zisterne nicht voll wird von Regenwasser, und muß noch von אמת המים, vom Bach, hineingeleitet werden; als Tatsache übrigens bezeugt durch <a r=\"Tosefta Bava Metzia 11:15\">TBm 11,15</a>, 396₄, kürzer in <a r=\"Jerusalem Talmud Bava Batra 1:7\">jBb 1,7</a>, 13ª₆), so ausdrücklich in Midr Sam (Glosse?), wonach RTam: ממקום נביעתו, vgl. RN bei <abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 3,402, wo die zweite Erklärung identisch ist mit der RCh resp. RT's, während die erste Erklärung gleich ist mit der in Tosafoth Sanh., anfangend י״מ „Manche erklären“. Beide [p. 420] Erklärungen halten wir für richtig: חוליא zunächst die ausgehobene Erde, dann die Einfassung, die daraus gemacht wird.",
+   "page": 419
+  },
+  {
+   "marker": "^{18})",
+   "text": "Vgl. <a r=\"Sifrei Devarim 229\">Sifre Dt 229</a> p. 116ª ועשית מעקה לגגך . . . מנין לרבות בורות שיחים ומערות ונעיצים; dieses מעקה = Geländer meint auch RN (s. vorige A.): כדי שיהא לו כמו מעקה. Vgl. Philo II, 324 ed. Mangey, <a r=\"The Antiquities of the Jews 4:8:37\">Joseph. Ant. 4,8, 37</a> § 283.",
+   "page": 420
+  },
+  {
+   "marker": "^{19})",
+   "text": "<a r=\"Mishnah Shabbat 11:2\">MSabb 11,2</a> (b 99ª), <a r=\"Mishnah Eruvin 8:3\">MʿErub 8,3</a> (b 83ᵇ), s. RN 3,403ª. Daß die Einfassung 10 Tefachim hoch und 4 T. breit (ib. ib.), ist nicht nur des Sabbats wegen so, sondern das Normale, vgl. <a r=\"Tosefta Bava Kamma 6:6\">TBḳ 6,6</a>, 354₃₀ עשה לו חוליא כראוי גבוהה י׳ טפחים, wo auf כראוי „wie gebührlich“ zu achten. Die Gliederung folgt ferner aus עקר חוליא <a r=\"Yoma 84b\">bJoma 84ᵇ</a>, <a r=\"Bava Kamma 51a\">bBḳ 51ª</a> und aus dem Plural חולייות הבור RN <a r=\"Shabbat 99a\">bSabb 99ª</a>, aber sinngemäßer Agg. חוליית, <a r=\"Jerusalem Talmud Bava Batra 1:7\">jBb 1,7</a>, 13ª₆, <a r=\"Tosefta Bava Metzia 11:15\">TBm 11,15</a>, 396₃ חוליית הבאר. Vgl. ʾAboth RN β c. 12 p. 15ª.",
+   "page": 420
+  },
+  {
+   "marker": "^{20})",
+   "text": "<a r=\"Mishnah Eruvin 8:6\">MʿErub 8,6</a>(7) אוגן ed. Lowe הגנו (s. dazu L. Hellers Bemerkung zu Maim., wonach אוגן die Form der חוליא bezeichnet). Dasselbe bei Trinkgeräten s. § 199. Die antiken Zisternen in Syrien haben, wie man wahrgenommen hat, eine flaschenartige Gestalt; man erklärt das daraus, daß die obere Felsschicht hart und unter derselben eine weichere Kalksteinschicht lagert (<abbr t=\"C. MERCKEL, Die Ingenieurtechnik im Altertum, Berlin 1899\">MERCKEL, Ingenieurtechnik</abbr> S. 475).",
+   "page": 420
+  },
+  {
+   "marker": "^{21})",
+   "text": "<a r=\"Mishnah Eruvin 2:1\">MʿErub 2,1</a> (b 17ᵇ) עושין פסין לביראות (s. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 4,75 פסים u. 86 פצים; gemeint sind etwa dicke Bohlen; als Mauerbauwerk s. o. S. 37) u. z. ist ביראות, wie in b z. St. ausdrücklich angegeben wird, Plural von באר, nicht etwa von בור. Singular פס (<abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 4,67) auch <a r=\"Jerusalem Talmud Eruvin 2:1:1\">jʿErub 2,1, 19ᵈ</a>₇₂; Pl. פסים ib. 6,23ᵈ₇₁, TMr 1,7, 82₂. Ib. ארבעה דיומדין, letzteres Wort nach b z. St. und demzufolge auch nach der allgemeinen Ansicht aus דיו = δύο + עמודין entstanden, was aber schwerlich mehr als bloße Volksetymologie ist, vielmehr dürfte ein in diesem Sinne zugestutztes δίδυμον = doppelt, Doppelsäulen zugrunde liegen, wenn auch freilich δίδυμον in diesem technischen Sinn nicht nachgewiesen ist, wie I. LÖW bemerkt, s. <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,200; der Satz also: „vier דיומדין die aussehen wie acht“ (ib.), meint Ecksäulen, daneben die Möglichkeit אבן מרובעת <a r=\"Tosefta Eruvin 2:1\">T 2,1, 139</a>₁₈, was in j 2,1, 20ª₂₇ (vgl. b 19ᵇ) erst auf dem Wege der Diskussion erschlossen wird; ib. u. in T vgl. auch aus alten Agg. die Möglichkeit, daß der Stein rund ist. Immerhin ist von Stein die Rede, und so ist für דיומדין der Sinn von steinernen Doppelsäulen anzunehmen, gegen I. <abbr t=\"I. LÖW, Aramäische Pflanzennamen, Leipzig 1881\">LÖW</abbr> a. a. O., der diese für Bretter oder Pfähle hält. Dann wäre man nicht darauf verfallen, in דיומדין den Begriff עמוד = Säule zu sehen, denn für Pfähle und Bretter findet sich die Bezeichnung עמוד nicht. Woher hätte man auch in dem holzarmen Palästina soviel Bohlen hernehmen sollen? Und warum den überall zu findenden Stein verschmähen? Anders ist es mit פסין: das sind Bohlen, und diese stellen eben das Primitive dar, indem es sich um Brunnen handelt, die für die Tränke des Viehes der babylonischen Jerusalempilger zum Sabbatgebrauche hergerichtet werden sollten (s. Raši zu <a r=\"Eruvin 18a\">bʿErub 18ª</a> b ib. 20ᵇ, besonders aber j ib. 2,1, 19ᵈ₇₃: פסי ביראות wurden nur den Jerusalempilgern erlaubt, ja, nur zur Zeit der Pilgerung, und noch mehr, nur den Pilgern zuliebe, nicht aber etwa andern Personen), also Brunnen auf dem Wüstenweg, die ad hoc mit Pallisaden versehen worden sind. Von diesen [p. 421] Pallisaden nun, von einer Ausnahmseinrichtung, gibt die gesetzliche Bestimmung dadurch einen Begriff, daß sie dieselben mit dem stehenden Brunnenbild, mit den דיומדין, den gebauten Doppelsäulen, vergleicht. Aber auch im wirklichen Leben und abgesehen von der Beziehung zu Sabbat haben wir uns Brunnen teils mit Bohlen teils mit gebauten Doppelsäulen versehen zu denken. Warum mit Doppelsäulen? Offenbar stehen wir sehr alten Einrichtungen gegenüber, wie schon der Hinblick auf die Pilgerung beweist; jene doppelten Ecksäulen nun, „die aussehen wie acht,“ ergeben eine achteckige Einfassung, und das ist die althergebrachte Form der palästinischen Brunnen, die sich an phönizische Muster anlehnt, wie überhaupt das palästinische Bauwesen eine Kopie des phönizischen ist (o. S. 42). Das größte der noch heute erkennbaren Brunnenbassins bei Tyrus hat eine achteckige Form (<abbr t=\"C. MERCKEL, Die Ingenieurtechnik im Altertum, Berlin 1899\">MERCKEL, Ingenieurtechnik</abbr> S. 472 mit Abbildung); ebenso hat das ʿAin Tâhigha (das Wort <i>Tâhigha</i> soll von <i>ʿEptapegon</i> stammen!) eine große achteckige Einfassung (octagonal enclosure, nach der Beschreibung und der Abbildung bei <abbr t=\"H. RIX, Tent and Testament, London 1907\">RIX, Tent and Testament</abbr> p. 79). Außerdem s. die Abbildung bei <abbr t=\"A. RICH, Illustriertes Wörterbuch der röm. Altertümer, übersetzt von C. MÜLLER, Paris und Leipzig 1862\">RICH</abbr> s. v. <i>puteal</i>; <abbr t=\"Zeitschrift des Deutschen Palästina-Vereins\">ZDPV</abbr> 5,7—205 Tafel VII. <a r=\"Mishnah Eruvin 2:4\">MʿErub 2,4</a> lehrt: „Sowohl dem öffentlichen Brunnen, als der öffentlichen Zisterne, als auch dem privaten Brunnen macht man eine Bohlen-Umfriedigung (פסים, s. oben), aber der privaten Zisterne macht man einen Verschlag (מחיצה), nach RJuda bBaba macht man Umfriedigung dem öffentlichen Brunnen allein, allen andern macht man einen Steinhaufen von 10 Tefachim (vgl. zu dieser Höhe o.), <a r=\"Tosefta Eruvin 2:5\">T 2,5, 140</a>₃ dasselbe. Ib. vorher Absatz 5 um den Brunnen herum Baum (אילן), Zaun (גדר, ungefähr = חגירה = Steinhaufe; der Ausdruck חגירה של אבנים auch <a r=\"Tosefta Maaser Sheni 5:13\">TMš 5,13</a>, 96₆), Schilfwand (חיצת קנים). Im alten Ägypten hatte man Brunnen, deren Wände mit Palmholzstäben ausgekleidet waren (<abbr t=\"C. MERCKEL, Die Ingenieurtechnik im Altertum, Berlin 1899\">MERCKEL, Ingenieurtechnik</abbr> S. 470.) — Anders באר חלקה <a r=\"Mishnah Oholot 5:6\">MʾOhal 5,6</a>, glatt (ohne Wände). In <a r=\"Bava Batra 17b\">bBb 17ᵇ</a> ist von einer drei Tefachim dicken Mauer (כותל) der Zisterne die Rede. — Berühmt sind die Arkadengänge um den Siloa-Teich (s. Hakedem deutscher Teil 1,98), und BLISS hat den Eckpfeiler noch stehend gefunden (<abbr t=\"Mitteilungen und Nachrichten des Deutschen Palästina-Vereins\">MuNdDPV</abbr> 1908, 63).",
+   "page": 420
+  },
+  {
+   "marker": "^{22})",
+   "text": "<a r=\"Tosefta Bava Kamma 6:15\">TBk 6,15</a>, 355₁₅ im Gegensatze zum Brunnen der עולי בבל, der auf der Straße stand, steht der Brunnen ברחבה auf dem freien Platze der Stadt, בכרמלית in einer Seitengasse, באמצע השדה inmitten des Feldes; vgl. <a r=\"Bava Batra 17b\">bBb 17ᵇ</a> בשדה העשויה לבורות o. A. 16. Im Hofe <a r=\"Tosefta Eruvin 2:4\">TʿErub 2,4</a>, 140₁ und bereits o. S. 46. Ib. 9,24, 150₁₁ Brunnen vor dem Fenster.",
+   "page": 421
+  },
+  {
+   "marker": "^{23})",
+   "text": "<a r=\"Tosefta Eruvin 11:18\">TʿErub 11,18</a>, 154₇ ציר העליון של באר s. o. § 25. <a r=\"Mishnah Bava Batra 6:5\">MBb 6,5</a> פותחת wahrscheinlich ein Schloß resp. Schlüssel (nach Maim. Zutritt, Eingang, s. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 4,155). <a r=\"Mishnah Oholot 5:6\">MʾOhal 5,6</a> כפישה ein Deckel auf der Zisterne (בור) und auf dem Kornloch (דות).",
+   "page": 421
+  },
+  {
+   "marker": "^{23a})",
+   "text": "<a r=\"Tosefta Eruvin 10:4\">TʿErub 10,4</a>, 151₁₀ אמת המים . . . יורד לתוכה ושותה אם היו המים מועטין מזלף בידו ושותה (zu זלף s. § 49). Interessant folgender Behelf: Wenn es zwei waren (die bei wenigem Wasser trinken wollten), so macht erst der eine das Wasser stehen und der andere trinkt, dann tauschen sie die Rollen (ib.).",
+   "page": 421
+  },
+  {
+   "marker": "^{23b})",
+   "text": "Nach <a r=\"Mishnah Makhshirin 4:1\">MMakhš 4,1</a>. Eigentlich eine lächerliche Situation.",
+   "page": 421
+  },
+  {
+   "marker": "^{24})",
+   "text": "<a r=\"Tosefta Avodah Zarah 6:5\">TAz 6,5</a>, 469₂₇ לא יהיה שוחה לפניו וישתה. Ib. 6 לא יניח פיו על פי פרצוף וישתה (städtische Brunnen hellenistischer Art s. § 204), ib. על פי הסילון. Der starke Wasserstrahl konnte dem Trinkenden gefährlich werden (ib. מפני סכנת נפשות). Vgl. <a r=\"Tosefta Terumot 7:14\">TTerum 7,14</a>, 38₁₆, wo man aus einer Pfütze (גבי) kauernd (שחה) trinkt.",
+   "page": 422
+  },
+  {
+   "marker": "^{24a})",
+   "text": "Für den Menschen, im Unterschiede vom Vieh, das nur in jenen Brunnenhäusern (פסי ביראות) zum Brunnen zukannte, wäre es allerdings möglich, daß er sich hinab- und hinaufschwinge (מטפס ועולה מטפס ויורד <a r=\"Eruvin 21a\">bʿErub 21ª</a> o., nach Raši: er hält sich mit Händen und Füßen an den Brunnenwänden an und geht hinein und hinaus, fr. <i>creper</i>; die Umstellung, anstatt klettert hinab und klettert herauf, s. Tosafoth zu <a r=\"Pesachim 2a\">bPesach 2ª</a>); in <a r=\"Jerusalem Talmud Eruvin 9:1\">j 9,1, 25ᶜ</a>₁₅ vom Klettern auf der Leiter: מטרפס ועולה מטרפס ויורד; vgl. <a r=\"Jerusalem Talmud Kiddushin 2:2:4\">jḲidd 2,4, 62ᶜ</a>₅₂ מטרפסא, <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 2,182. Der Sinn des Wortes טפס beschränkt sich keineswegs auf das Klettern im schmalen engen Brunnenraum, sondern scheint das Wort gebraucht zu sein überhaupt bei allen engen und gewiß in Bergklüfte eingehauenen tiefen Pfaden, die zu den Wassern herunterführten; so die Pfade (שבילין, daß sie מפולשין „durchbrochen“ bezeichnet werden, ist nur der dort zu lehrenden Halakha wegen, im Grunde sind sie nichts weniger als durchbrochen), die zu den Zisternen, Gruben und Höhlen gehen (<a r=\"Tosefta Tahorot 7:9\">TTohar 7,9</a>, 668₄); ib. (Z. 7) Gänge (מבואות), die zum Meere oder zum Flusse hinunterführen (ירד), von beiden Seiten eingefaßt sind (גדורין) und von vielen Leuten kletternd begangen (מטפסין) werden — also ebenfalls טפס. Es scheint übrigens, daß die bloße Möglichkeit des sich Hinabschwingens in den Brunnen zur Voraussetzung hat, daß die Brunnenwand in Absätzen gebaut war, wie man im Altertum es häufig tat.",
+   "page": 422
+  },
+  {
+   "marker": "^{25})",
+   "text": "bh. (s. <abbr t=\"W. GESENIUS, Hebräisches und aramäisches Handwörterbuch über das Alte Testament, 14. Aufl. bearbeitet von F. Buhl, Leipzig 1905 (¹³ = 13. Aufl. 1899)\">GES. Hwb</abbr>¹⁴) u. nh. דלה aram. דלא L, 1,408, דְּלָיָה ib. 408ᵇ; auch דול, דולא ib. 383. Daraus דלי: <a r=\"Jerusalem Talmud Bava Batra 3:1:2\">jBb 3,1, 13ᵈ</a>₄₃, <a r=\"Jerusalem Talmud Kiddushin 1:4:2\">jḲidd 1,4, 60ᵇ</a>₂₀; דלי של מים <a r=\"Mishnah Sukkah 2:6\">MSukka 2,6</a>, wo man zugleich sieht, daß der Mensch daraus trinkt; ersichtlich auch in <a r=\"Tosefta Berakhot 4:16\">TBerakh 4,16</a>, p. 10₁₁ הביאו לפניו דלי של צונן. Vgl. <a r=\"Mishnah Kelim 14:1\">MKel 14,1</a> דלי כדי למלאות בו, aber in T bm 4,1, 582₁₅ auch לשתות, vgl. <a r=\"Tosefta Parah 5:4\">TPara 5,4</a>, 634₂₅. Aram. דוולא <a r=\"Eruvin 20b\">bʿErub 20ᵇ</a>. Beim Bade, s. § 94. Zu אנטל ἀντλίον ein Gerät zum Schöpfen aus dem Schiffsraum s. <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,71ᵃᵇ u. I. <abbr t=\"I. LÖW, Aramäische Pflanzennamen, Leipzig 1881\">LÖW</abbr> ib.",
+   "page": 422
+  },
+  {
+   "marker": "^{26})",
+   "text": "<a r=\"Bava Kamma 51b\">bBk 51ᵇ</a>, <a r=\"Jerusalem Talmud Bava Batra 3:1:2\">jBb 3,1, 13ᵈ</a>₄₃, <a r=\"Jerusalem Talmud Kiddushin 1:4:2\">jḲidd 1,4, 60ᵇ</a>₂₀.",
+   "page": 422
+  },
+  {
+   "marker": "^{27})",
+   "text": "<abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,530. Abbildung s. bei <abbr t=\"A. RICH, Illustriertes Wörterbuch der röm. Altertümer, übersetzt von C. MÜLLER, Paris und Leipzig 1862\">RICH</abbr> s. v. <i>tolleno</i>. <abbr t=\"H. VOGELSTEIN, Die Landwirtschaft in Palästina zur Zeit der Mišnâh, I. Teil: Der Getreidebau, Berlin 1894\">VOGELSTEIN, Landwirtschaft</abbr> S. 16; vgl. § 164.",
+   "page": 422
+  },
+  {
+   "marker": "^{28})",
+   "text": "חבל דלי <a r=\"Bava Kamma 17b\">bBk 17ᵇ</a>. Diese Bedeutung fehlt bei <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 2,5. Andere Verwendung: den Strick hinunterfahren lassen in die Zisterne, zu erproben, ob Wasser darin sei (<a r=\"Tosefta Makhshirin 2:15\">TMakhš 2,15</a>, 675₈), vgl. <a r=\"Mishnah Makhshirin 5:5\">MMakhš 5,5</a> זרק את האבן לבור לידע כו׳.",
+   "page": 422
+  },
+  {
+   "marker": "^{29})",
+   "text": "<a r=\"Mishnah Kelim 14:3\">MKel 14,3</a> שלשלת דלי גדול; <a r=\"Mishnah Mikvaot 10:5\">MMikw 10,5</a> u. <a r=\"Tosefta Kelim Bava Metzia 4:9\">TKel bm 4,9</a>, 582₃₆ Länge 4 Tefachim, ib. של [דלי] קטן ושל עולי בבל י׳ טפחים; ib. קשר בו חבל או משיחה בין מלמעלה ובין מלמטה אפי׳ מאה אמה. In <a r=\"Mishnah Shabbat 15:2\">MSabb 15,2</a> קושרין דלי בפסיקיא אבל לא בחבל, also קָשַׁר, <a r=\"Tosefta Shabbat 12:16\">T 12,16, 128</a>₁₀ דלי שניפסק אין קושרין אותו אלא עונבין אותו also ענב; חבל, <a r=\"Jerusalem Talmud Shabbat 15:2\">j 15,2, 15ª</a>₅₈ חבל . . . משוחל d. i. ein an dem Rand lose herabhängender Strick. Sehr anschaulich <a r=\"Bereshit Rabbah 93:4\">Gen R 93,4</a> לבאר עמוקה . . . בא אחד וקשר חבל בחבל ונימה בנימה משיחה במשיחה ודלה הימנו ושתה כו׳. Reißen des Strickes: <a r=\"Tosefta Parah 5:5\">TPara 5,5</a>, 634₂₇ שלשל דלי למלאות ונפסק החבל מידו כו׳; [p. 423] der Eimer fällt in den Brunnen: <a r=\"Tosefta Tahorot 9:12\">TTohar 9,12</a>, 670₃₄. Der Eimer dürfte groß und manchmal voller Geräte gewesen sein: <a r=\"Mishnah Mikvaot 6:2\">MMikw 6,2</a> דלי שהוא מלא כלים.",
+   "page": 422
+  },
+  {
+   "marker": "^{30})",
+   "text": "AbRN β c. 12 p. 29ᵇ מי חקק את החוליא הזו ואמרו לו החבל.",
+   "page": 423
+  },
+  {
+   "marker": "^{31})",
+   "text": "<a r=\"Tosefta Shabbat 14:3\">TSabb 14,3</a>, 131₁₀ משלשלין את המשלית להעלות בה דלי או קיתון; auch in <a r=\"Tosefta Makhshirin 2:15\">TMakhš 2,15</a>, 675₉ המטלית l. המשלית. Gewiß verwandt mit משליא = Gabel (<abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 3,282), womit man das Fleisch aus dem Kessel holt, √שלה heraufholen. Zu כדומין אשקלונין (<a r=\"Mishnah Kelim 13:9\">MKelim 13,9</a>), Stangen, mit denen man die in den Brunnen gefallenen Eimer aus den eigenartigen Brunnen zu Askalon heraufholte, s. ZAW 28,243 A. 1, wo auch andere Erklärungen, doch ist Zusammenhang von כדומין mit כד (s. weiter u.) nicht ausgeschlossen.",
+   "page": 423
+  },
+  {
+   "marker": "^{32})",
+   "text": "<a r=\"Mishnah Eruvin 10:14\">MʿErub 10,14</a> וממלאין מבור הגולה ומבור הגדול בגלגל בשבת; nach b dazu 104ª machte das Rad einen Lärm (קול, קלא). Vgl. das Geräusch der Maschinerie des כיור des Heiligtums, <a r=\"Tamid 28b\">bTamid 28ᵇ</a> u. <a r=\"Zevachim 21b\">bZebach 28ᵇ</a>.",
+   "page": 423
+  },
+  {
+   "marker": "^{33})",
+   "text": "bʿErub ib. אמימר שרי למימלא בגילגלא במחוזא, אמר מ\"ט גזרו רבנן שמא ימלא לגינתו ולחורבתו, הכא לא גינה איכא ולא חורבה איכא, vgl. <a r=\"Jerusalem Talmud Eruvin 2:1\">jʿErub 2,1</a>, 20ª. <abbr t=\"H. VOGELSTEIN, Die Landwirtschaft in Palästina zur Zeit der Mišnâh, I. Teil: Der Getreidebau, Berlin 1894\">VOGELSTEIN, Landwirtsch.</abbr> S. 16 f. Sepphoris: Ḳohel R 12,6; <a r=\"Vayikra Rabbah 18:1\">Lev R 18,1</a>.",
+   "page": 423
+  },
+  {
+   "marker": "^{34})",
+   "text": "<a r=\"Tosefta Parah 5:5\">TPara 5,5</a>, 634₂₇ מְעָרֶה, לְעָרוֹת. Davon עירוי <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 3,698.",
+   "page": 423
+  },
+  {
+   "marker": "^{34a})",
+   "text": "<a r=\"Mishnah Makhshirin 4:1\">MMakhš 4,1</a>. DtR 3,4 בכח חבית של מים שאתה ממלא לי. Über den Strick, der angebunden ist, s. weiter u.",
+   "page": 423
+  },
+  {
+   "marker": "^{35})",
+   "text": "חצב aram. חצבא, syr. ܚܨܒܐ, ܚܨܦܐ, ܚܙܒܐ (s. <abbr t=\"R. PAYNE SMITH, Thesaurus Syriacus, Oxford 1879—1901\">PSm</abbr> 564 s. v. ܒܥܠܐ u. <abbr t=\"C. BROCKELMANN, Lexicon Syriacum, Berlin 1895\">BROCKELM., Lex. Syr.</abbr> 108 u. 121, beidemal aus assyr. <i>ḥaṣbu</i> abgeleitet) soll nach <abbr t=\"S. FRAENKEL, Die aramäischen Fremdwörter im Arabischen, Leiden 1886\">FRAENKEL</abbr> 169 von bibl. aram. חסף, davon arab. خزف, herrühren, s. auch <abbr t=\"J. KRENGEL, Das Hausgerät in der Mišnah, Frankf. a. M. 1899\">KRENGEL, Hausgerät</abbr> S. 51 A. 6, der auch assyr. ḥaṣbu beibringt; die Lautveränderungen s. bei <abbr t=\"J. BARTH, Etymologische Studien zum semitischen, insbesondere zum hebräischen Lexicon, Leipzig 1893\">BARTH, Et. Stud.</abbr> S. 52 u. 54 u. in <abbr t=\"Zeitschrift der Deutschen Morgenländischen Gesellschaft\">ZDMG</abbr> 46,532. Doch geht <abbr t=\"J. KRENGEL, Das Hausgerät in der Mišnah, Frankf. a. M. 1899\">KRENGEL</abbr> fehl, wenn er חצב in erster Reihe für ein Weingefäß und nur nebenher auch zu anderen Flüssigkeiten dienend hält; das Umgekehrte ist richtig: חצב ist in erster Reihe dasjenige Gerät, in welches beim Brunnen das Wasser geschöpft wird und nur nebstbei auch Weingerät. Hier ausnahmsweise kann man die talmudische Etymologie für richtig halten: חצבא שחוצב מים מן הנהר (<a r=\"Shabbat 77b\">bSabb 77ᵇ</a>) „ח׳ heißt es darum, weil es Wasser aus dem Strom schöpft“, u. z. Strom darum, weil das Wort in Babylonien gesprochen wurde, wo man Euphratwasser trank (s. o.); in Palästina stünde diese Butte am Quell oder an der Zisterne. חוצב braucht nicht „hauen“ zu sein (obzwar dem Talmud auch eine solche Etymologie zuzutrauen ist), sondern חצב = חשף schöpfen (z. B. <a r=\"Isaiah 30:14\">Jes 30,14</a>, <a r=\"Haggai 2:16\">Haggai 2,16</a>, dort Wasser, hier Wein), חצבא חצב also = Schöpfgefäß. Darum das Sprichwort חצבי לנהרא כגני לייא (<a r=\"Berakhot 58a\">bBerakh 58ª</a>) „die Butten zum Strom, aber wohin die Scherben“? Am deutlichsten ersehen wir die wahre Beschaffenheit dieses Gerätes aus <a r=\"Beitzah 30a\">bBeza 30ª</a>: die Frauen, die ihre Butten mit Wasser füllen (מלא) u. z. auch am Feiertag, ohne gegen Wochentag eine Änderung eintreten zu lassen, weil das unmöglich wäre, denn sollten sie es statt in einer großen Butte (חצבא רבא) in einer kleinen Butte (חצבא זוטא) tun, dann müßten sie, da sie nicht genug Wasser hätten, um so mehr gehen; sollten sie umgekehrt am Feiertage gerade große Butten nehmen, um weniger gehen zu müssen, so würde [p. 424] das eine Vermehrung der Last bedeuten; sollten sie — der Veränderung wegen — einen Deckel (נכתמא) darauf geben, so ist man dem ausgesetzt, daß dieser herabfällt und getragen wird, und sollte man ihn anbinden wollen, so reißt eventuell der Bund und man wird ihn frisch binden müssen; ein Tuch darauf breiten geht auch nicht gut an, weil dieses naß werden und ausgedrückt werden könnte (letztere Bemerkung ist bezeichnend für die Beschaffenheit des חצב, das also ein offenes Gerät war, während ein Faß (חבית) z. B. nur ein kleines offenes Loch hat, s. Tosafoth). Von richtigem Sprachgefühl geleitet, erklärt Raši zu חצבא (<a r=\"Shabbat 108a\">bSabb 108ª</a> oben), daß es = דלי sei, wogegen allgemein = חבית, an sich berechtigt, <a r=\"Mishneh Torah, Sabbath 8:3\">Maim. הל׳ שבת 8,3</a>; s. A. <abbr t=\"A. SCHWARZ, Der Mischneh Thorah, Wien 1905\">SCHWARZ Mischneh Thorah</abbr> S. 83. Die Weinbutte wird davon ausdrücklich unterschieden: חצבא דחמרא <a r=\"Bava Batra 24a\">bBb 24ª</a>; ferner ח׳ חיורי דמליין קטמי <a r=\"Berakhot 28a\">bBerakh 28ª</a>. Tanchum Jerušalmi (bei <abbr t=\"W. BACHER, Die Agada der palästinensischen Amoräer, Straßburg 1892—1899\">BACHER</abbr> S. 10). Daß man die Asche auch in Gruben hielt, folgt aus עפר פיר <a r=\"Nedarim 81b\">bNedar 81ᵇ</a>. In Babylonien hieß der öffentliche Brunnen, zu dessen Kosten alles beitragen mußte, כריא פתיא (<a r=\"Bava Batra 8a\">bBb 8ª</a>) nach dem Geschirr, daß zum Schöpfen diente; etwa „Bottenbrunnen“ (כריא bh. כרה „Gegrabenes“).",
+   "page": 423
+  },
+  {
+   "marker": "^{36})",
+   "text": "Geht hervor aus dem angenommenen Beispiel <a r=\"Tosefta Shabbat 14:3\">TSabb 14,3</a>, 131₁₁.",
+   "page": 424
+  },
+  {
+   "marker": "^{36a})",
+   "text": "לקנא (mit מיא verbunden <a r=\"Shabbat 143a\">bSabb 143ª</a>); כוז u. כוזא (s. § 203 u. <abbr t=\"Zeitschrift des Deutschen Palästina-Vereins\">ZDPV</abbr> 3,114): <a r=\"Avodah Zarah 29a\">bAz 29ª</a> ein Araber füllte einen neuen כוזא mit Wasser (מלא ist termin. techn. für schöpfen!). <a r=\"Shabbat 33b\">bSabb 33ᵇ</a> כוזא דמיא.",
+   "page": 424
+  },
+  {
+   "marker": "^{37})",
+   "text": "Folgt aus der Anekdote <a r=\"Shabbat 108a\">bSabb 108ª</a> תהי ליה אקנקניה „rieche zu seinem Krug“ (Rab fährt auf einem babylonischen Kanal zu Schiffe und das Wasser hüpft ihm gleichsam entgegen und wird trübe, da sagt Samuel zu Ḳarna, er möge zu seinem Kruge riechen, d. h. den Rab ausforschen — eine Redensart, die gleichwohl den קנקן in diesem Zusammenhange als Gerät des Wasserschöpfens erscheinen läßt).",
+   "page": 424
+  },
+  {
+   "marker": "^{38})",
+   "text": "חצבא ושחיל <a r=\"Sukkah 29a\">bSukka 29ª</a> (Raši mit feinem Takt: ח׳ ein irdenes Geschirr zum Wasserschöpfen, ש׳ ein hölzerner Eimer).",
+   "page": 424
+  },
+  {
+   "marker": "^{39})",
+   "text": "Bar <a r=\"Niddah 48b\">bNidda 48ᵇ</a>, <a r=\"Tosefta Niddah 6:8\">T 6,8, 648</a>₂. Noch heute nennt man in Gaza den flaschenartigen Brunnenkrug aus Ton <i>kādus</i> قادوس κάδος s. GATT in <abbr t=\"Zeitschrift des Deutschen Palästina-Vereins\">ZDPV</abbr> 8,179 f.",
+   "page": 424
+  },
+  {
+   "marker": "^{39a})",
+   "text": "<a r=\"Mishnah Shabbat 17:6\">MSabb 17,6</a> האבן שבקירויה u. זמורה שהיא קשורה בטפיח, <a r=\"Bava Batra 63a\">bBb 63ª</a> s. RN s. v. בור הגולה u. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 2,177. טפיח neben חבית Jalḳ Jes § 363.",
+   "page": 424
+  },
+  {
+   "marker": "^{40})",
+   "text": "חצבים גדולים <a r=\"Mishnah Kelim 2:2\">MKel 2,2</a>, T bk 2,2, 570₃₀; Sifra zu <a r=\"Leviticus 11:33\">Lev 11,33</a> p. 53ᵈ; חצבא רבא <a r=\"Shabbat 148a\">bSabb 148ª</a> unten; opp. חצבא זוטא <a r=\"Beitzah 30a\">bBeza 30ª</a>.",
+   "page": 424
+  },
+  {
+   "marker": "^{41})",
+   "text": "Bei כד wenigstens wurde כדידית = kleiner Wasserkrug gebildet: <a r=\"Tosefta Menachot 9:10\">TMenach 9,10</a>, 526₁₅ כדידיות (vorher חצבים גדולים, vgl. <a r=\"Mishnah Menachot 8:7\">MMenach 8,7</a>), danach Bar b 87ª כדיות l. כדידיות u. s. <abbr t=\"J. KRENGEL, Das Hausgerät in der Mišnah, Frankf. a. M. 1899\">KRENGEL</abbr> S. 52 A. 3. קולתא s. A. 46. Wasser, Wein und Milch halten sich nur in ordinären Geräten (בפחות שבכלים <a r=\"Taanit 7a\">bTaʿan 7ª</a>; ib. die Anekdote des RJosua bChananja).",
+   "page": 424
+  },
+  {
+   "marker": "^{42})",
+   "text": "<a r=\"Shabbat 108a\">bSabb 108ª</a> oben.",
+   "page": 425
+  },
+  {
+   "marker": "^{43})",
+   "text": "<a r=\"Beitzah 30a\">bBeza 30ª</a> (s. A. 35), <a r=\"Shabbat 148b\">bSabb 148ᵇ</a>, <a r=\"Pesachim 112a\">bPesach 112ª</a>, <a r=\"Bava Batra 26a\">bBb 26ª</a> o. (in <a r=\"Shabbat 105b\">bSabb 105ᵇ</a> ר׳ אבא תבר נכתמא kann wohl der Deckel, doch auch der Krug selbst gemeint sein, s. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 3,398). L erinnert an √כתם, <abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 5,343 stellt noch arab. كتم dazu.",
+   "page": 425
+  },
+  {
+   "marker": "^{44})",
+   "text": "<a r=\"Shabbat 108a\">bSabb 108ª</a> oben.",
+   "page": 425
+  },
+  {
+   "marker": "^{45})",
+   "text": "<a r=\"Sukkah 29a\">bSukka 29ª</a> von חצבא ושחיל, daß sie außerhalb der Festhütte zu belassen sind. Dagegen דלי <a r=\"Mishnah Sukkah 2:5\">MSukka 2,5</a>.",
+   "page": 425
+  },
+  {
+   "marker": "^{46})",
+   "text": "<a r=\"Beitzah 30a\">bBeza 30ª</a>, <a r=\"Shabbat 148a\">bSabb 148ª</a>. Folgt auch aus מלויתא דנשיא Füllstätte der Frauen, wo ferner טלייתא Mädchen und קולתא Krug, <a r=\"Vayikra Rabbah 21:8\">Lev R 21,8</a>. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 3,128.",
+   "page": 425
+  },
+  {
+   "marker": "^{47})",
+   "text": "<a r=\"Beitzah 30a\">bBeza 30ª</a>, <a r=\"Shabbat 148b\">bSabb 148ᵇ</a>. Unterwegs ruhte die Frau aus (bBeza ib. ויתבן אפומא דמבואה).",
+   "page": 425
+  },
+  {
+   "marker": "^{48})",
+   "text": "<a r=\"Tosefta Niddah 6:9\">TNidda 6,9</a>, 648₂, b 48ᵇ.",
+   "page": 425
+  },
+  {
+   "marker": "^{49})",
+   "text": "אסל s. <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,88, vgl. <abbr t=\"A. RICH, Illustriertes Wörterbuch der röm. Altertümer, übersetzt von C. MÜLLER, Paris und Leipzig 1862\">RICH</abbr> s. v. <i>asilla</i>.",
+   "page": 425
+  },
+  {
+   "marker": "^{50})",
+   "text": "<a r=\"Mishnah Parah 7:6\">MPara 7,6</a>. 7; <a r=\"Tosefta Parah 7:4\">T 7,4, 636</a>₂₉ חבל.",
+   "page": 425
+  },
+  {
+   "marker": "^{51})",
+   "text": "M ib. 7,5 לאחריו und לפניו.",
+   "page": 425
+  },
+  {
+   "marker": "^{52})",
+   "text": "M ib. 7,7. Um das Faß (o. S. 81) war der Strick um dessen Hals gewunden (מכונן), und es hing nur so viel vom Strick lose herunter, was zum Tragen des Gefäßes nötig war (לצרכה), s. <a r=\"Mishnah Makhshirin 4:1\">MMakhš 4,1</a> (RŠ gibt gute Erkl. dazu) und <a r=\"Tosefta Makhshirin 2:5\">T 2,5, 674</a>₁₇.",
+   "page": 425
+  },
+  {
+   "marker": "^{53})",
+   "text": "על כתפו <a r=\"Mishnah Parah 7:9\">MPara 7,9</a>, T 7,6. Von Wasser vielleicht auch <a r=\"Jerusalem Talmud Berakhot 2:5\">jBerakh 2,5</a>, 5ª₅₉ הכתף . . . ששיקל תרין חלקים לחורויי וחד לקומויי; ממלא בכתף <a r=\"Mishnah Mikvaot 7:3\">MMikw 7,3</a>, <a r=\"Tosefta Mikvaot 4:3\">T 4,3, 656</a>₁₆.",
+   "page": 425
+  },
+  {
+   "marker": "^{54})",
+   "text": "<a r=\"Mishnah Eruvin 2:1\">MʿErub 2,1</a> f. handelt nur vom Tränken des Viehes und wie demzufolge in Anbetracht des Schöpfens am Sabbat das Brunnenhaus geartet sein soll. Vgl. <a r=\"Mishnah Bava Batra 6:5\">MBb 6,5</a>.",
+   "page": 425
+  },
+  {
+   "marker": "^{55})",
+   "text": "Aus alter Zeit kannte man den שוקת יהוא <a r=\"Mishnah Mikvaot 4:5\">MMikw 4,5</a> ed. Lowe; das Wort יהוא fehlt in einigen Agg. — In <a r=\"Tosefta Parah 5:9\">TPara 5,9</a>, 635₅ שוקעת zeigt als Wurzel des Wortes שקע (ib. daneben מכתשת), vielleicht richtiger als Ableitung von שקה, die die allein gültige ist (<abbr t=\"W. GESENIUS, Hebräisches und aramäisches Handwörterbuch über das Alte Testament, 14. Aufl. bearbeitet von F. Buhl, Leipzig 1905 (¹³ = 13. Aufl. 1899)\">GES.</abbr>¹⁴), allerdings Pl. שקתות so noch weniger verständlich. [Nur √שקה möglich. I. Löw.]",
+   "page": 425
+  },
+  {
+   "marker": "^{56})",
+   "text": "<a r=\"Mishnah Mikvaot 4:5\">MMikw 4,5</a> השוקת שבסלע; ib. 5,1 nur השוקת; interessante Angabe: מעין שהעבירו על גבי השוקת. Ähnlich TPara a. a. O. מעין היורד למכתשת, dann וחוזר וממשיך אמת המים. Ib. שוקעת שגממיות סובבות אותה. Wie es scheint, pflegte man das Wasser auch in die Futterkrippe (אבוס) zu schütten, <a r=\"Eruvin 20b\">bʿErub 20ᵇ</a>.",
+   "page": 425
+  },
+  {
+   "marker": "^{56a})",
+   "text": "Alles in <a r=\"Tosefta Parah 5:9\">TPara 5,9</a> und 10, p. 635₈ f.",
+   "page": 425
+  },
+  {
+   "marker": "^{57})",
+   "text": "<a r=\"Mishnah Parah 7:8\">MPara 7,8</a>.",
+   "page": 425
+  },
+  {
+   "marker": "^{58})",
+   "text": "Das ersieht man z. B. <a r=\"Mishnah Parah 7:8\">MPara 7,8</a>, ib. 8,1 שנים שהיו שומרים את השוקת.",
+   "page": 425
+  },
+  {
+   "marker": "^{59})",
+   "text": "<a r=\"Mishnah Bava Kamma 5:5\">MBk 5,5</a> בור שיח ומערה, <a r=\"Mishnah Bava Batra 3:1\">MBb 3,1</a> בורות שיחין ומערות, <a r=\"Bava Kamma 48a\">bBk 48ª</a>, <a r=\"Mishnah Oholot 5:6\">MʾOhal 5,6</a>, <a r=\"Mishnah Mikvaot 3:2\">MMikw 3,2</a> usw. Nach <a r=\"Mishnah Bava Batra 4:4\">MBb 4,4</a> (b 67ª) befinden sich alle diese Reservoirs auch im Hofe, vgl. oben bei Brunnen. Darum in einer Reihe „Wasser, das in Zisternen, Gruben, Höhlen, Krug (כד), Becher (כוס), Faß (חבית) und Flasche (צלוחית) war“ Mekh zu <a r=\"Exodus 14:21\">Exod 14,21</a> p. 31ª (in Mekh RSbJ p. 50 auch die ersten drei Behälter Einzahl und statt בורות, wie oft, באר. So in derselben Reihe בארות, שיחין und מערות auch in <a r=\"Tosefta Bava Batra 1:10\">TBb 1,10</a>, 399₂, ib. 3,2, 402₆). שיח bh. שוחה, שיחה s. Hakedem, deutsch. Teil, 2,18; ib. all diese Reservoirs als Badegelegenheiten 1,13. הבית שיחין (so lies! anstatt חבית in ed. pr., ed. Krot. und ed. Zitomir) <a r=\"Jerusalem Talmud Terumot 8:3:29\">jTerum 3,45ᵈ</a>₇₆ ein Feld voller Gruben. Die שיחיא des Ortes ריפע <a r=\"Shir HaShirim Rabbah 7:3\">Cant R 7,3</a>. Andere Reservoirs חדות (דות) <a r=\"Tosefta Bava Batra 3:2\">TBb 3,2</a>, 402₆ (vorher יציעין, hier unpassend, lies נעיצים, vgl. w. unten). <a r=\"Mishnah Oholot 5:6\">MʾOhal 5,6</a> בור ודות שבבית; נעיצים <a r=\"Sifrei Devarim 229\">Sifre Dt 229</a> p. 116ª, in Jalḳ z. St. auch חריצין; עוקה <a r=\"Mishnah Mikvaot 6:1\">MMikw 6,1</a> (= עוגה s. § 29, vgl. עוגל <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 3,618 [p. 426] und אגן); גבא pl. גבאים <a r=\"Mishnah Mikvaot 1:4\">MMikw 1,4</a> (in einer Reihe mit Zisternen, Gruben und Höhlen), גבי <a r=\"Tosefta Terumot 7:14\">TTerum 7,14</a>, 38₁₆; אשבורן <a r=\"Mishnah Oholot 3:3\">MʾOhal 3,3</a>, <a r=\"Mishnah Mikvaot 1:7\">MMikw 1,7</a> usw., <a r=\"Pesachim 42a\">bPesach 42ª</a>, <a r=\"Avodah Zarah 72a\">bAz 72ª</a>; גומא Pl. גממיות z. B. <a r=\"Tosefta Mikvaot 5:1\">TMikw 5,1</a>, 656₃₇, <a r=\"Tosefta Parah 5:9\">TPara 5,9</a>, 635₆; s. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 1,339ᵇ. — Dagegen סירה RN bei <abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 2,169 nur biblische Reminiszenz. Mehr s. in Hakedem, deutsch. Teil 1,13. גרגיתא o. s. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 1,354 und <abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 2,351 und 353.",
+   "page": 425
+  },
+  {
+   "marker": "^{60})",
+   "text": "Denn es ist dabei vom Verfertigen die Rede: העושה מערות לרבים (neben בור und שיח) <a r=\"Tosefta Bava Metzia 11:31\">TBm 11,31</a>, 397₂₁. Darum נחוניא חופר בורות שיחין ומערות <a r=\"Bava Kamma 50a\">bBk 50ª</a>, in <a r=\"Tosefta Bava Kamma 6:5\">TBk 6,5</a>, 354₂₈ nur חופר שיחין, der Begriff „öffentlich“ auch dort: חופר ופותח ומוסר לרבים, vgl. oben בייר). Weniger öffentlich ist der „Fromme“, der für עוברים ושבים dieselben Dinge gräbt (<a r=\"Jerusalem Talmud Demai 1:3\">jDemai 1,3</a>, 22ª₃₁ und <a r=\"Jerusalem Talmud Shekalim 5:2\">jŠeḳal 5,2, 48ᵈ</a>₄₃), übrigens mit jenem Nechunja (ib. ib. vorher genannt) offenbar identisch (s. <a r=\"Bava Kamma 50a\">bBk 50ª</a>).",
+   "page": 426
+  },
+  {
+   "marker": "^{61})",
+   "text": "MMikw 7 Ende, <a r=\"Mishnah Makhshirin 3:1\">MMakhš 3,1</a>.",
+   "page": 426
+  },
+  {
+   "marker": "^{62})",
+   "text": "<a r=\"Mishnah Mikvaot 6:1\">MMikw 6,1</a> (ed. Lowe חוררי).",
+   "page": 426
+  },
+  {
+   "marker": "^{63})",
+   "text": "וסד בסיד <a r=\"Mishnah Bava Batra 2:1\">MBb 2,1</a>, <a r=\"Bava Kamma 51a\">bMk 51ª</a>. Vgl. בור סוד <a r=\"Pirkei Avot 2:11\">MʾAboth 2,11</a>.",
+   "page": 426
+  },
+  {
+   "marker": "^{64})",
+   "text": "<a r=\"Moed Katan 5a\">bMk 5ª</a> שפין את סדקיהן.",
+   "page": 426
+  },
+  {
+   "marker": "^{65})",
+   "text": "Es fällt nämlich Ziegelerde (חרסית) und Erde (אדמה) hinein <a r=\"Mishnah Parah 8:11\">MPara 8,11</a>, darum מְנַקֵּר <a r=\"Tosefta Kelim Bava Batra 1:7\">TKel bb 1,7</a>, 591₂ (und zwar ist dort gesagt, daß man die Brunneneinfassung mit einem Stück der unbrauchbar gewordenen Pflugschar reinigt); <a r=\"Moed Katan 5a\">bMk 5ª</a> חטט.",
+   "page": 426
+  },
+  {
+   "marker": "^{66})",
+   "text": "S. „Schiffahrt“ § 217. <a r=\"Sanhedrin 93a\">bSanh 39ª</a> למברא נהרא רבא בטבריא (l. טורייא Rašis zweite Erklärung).",
+   "page": 426
+  },
+  {
+   "marker": "^{67})",
+   "text": "<a r=\"Mishnah Makhshirin 5:4\">MMakhš 5,4</a>, <a r=\"Tosefta Makhshirin 2:14\">T 2,14, 675</a>₃.",
+   "page": 426
+  },
+  {
+   "marker": "^{68})",
+   "text": "<a r=\"Tosefta Parah 9:3\">TPara 9,3</a>, 638₂ בבאר שירד לתוכה שטף של גשמים.",
+   "page": 426
+  },
+  {
+   "marker": "^{69})",
+   "text": "<a r=\"Shabbat 77b\">bSabb 77ᵇ</a> (mit der Etymologie בור זה נקי, dieselben Worte RN 2,171, während Raši richtiger: ausgetrockneter Brunnen), vgl. bh. זנק „springen“. Zu בור שאפי <a r=\"Sanhedrin 109a\">bSanh 109ª</a> s. RN 8,126 mit der Lesung שפת und <abbr t=\"M. JASTROW, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, London und New York 1886—1903\">J</abbr> 1614, etwa „glatt“, d. i. ohne Wasser, vgl. נקי.",
+   "page": 426
+  },
+  {
+   "marker": "^{70})",
+   "text": "<a r=\"Mishnah Parah 8:11\">MPara 8,11</a> ימתין לה עד שתצל.",
+   "page": 426
+  },
+  {
+   "marker": "^{70a})",
+   "text": "Folgt aus der Geschichte des Samuel und Ḳarna: חזו למיא דדלו ועכירי <a r=\"Shabbat 108a\">bSabb 108ª</a>, s. dazu die Gaonen bei RN (<abbr t=\"A. KOHUT, Aruch completum, Wien 1878—1892\">K</abbr> 3,63) und bereits oben A. 37 bezüglich קנקן.",
+   "page": 426
+  },
+  {
+   "marker": "^{70b})",
+   "text": "צללת במים אדירים והעלית חרס בידך, <a r=\"Bava Kamma 91a\">bBk 91ª</a> u.",
+   "page": 426
+  },
+  {
+   "marker": "^{70c})",
+   "text": "<a r=\"Bava Metzia 17b\">bBm 17ᵇ</a>: אי לאו דדלאי לך חספא לא משכחת מרגניתא תותה (Tosafoth z. St. suchen zu erklären, wie sich Perlen unterhalb, d. i. an Stelle der gehobenen Scherben, sich befinden können; jenes תותה dürfte aber wie deutsch „unter“ soviel wie „zwischen“ bedeuten; unter dem Wust findet sich auch eine Perle, die etwa in den Brunnen hineingefallen sein mag); ebenso <a r=\"Yevamot 92b\">bJebam 92ᵇ</a> und <a r=\"Makkot 21b\">bMakk 21ᵇ</a>. In jMaʿas 5 Ende, 62ª₆₀ ist der Wortlaut מן דגליית לך חספא (ebenso <a r=\"Jerusalem Talmud Ketubot 9:11\">jKethub 9,11, 33ᵇ</a> l. Z., nur der Nachsatz lautet מן מרגליתא, d. h. ich habe dir die Perle aus der [Muschel-]Schale herausgeschält.",
+   "page": 426
+  },
+  {
+   "marker": "^{70d})",
+   "text": "בירא דשתית מיניה לא תשדי ביה קלא <a r=\"Bava Kamma 92b\">bBk 92ᵇ</a> (zu קלא = Scholle, Stein s. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 4,305).",
+   "page": 426
+  },
+  {
+   "marker": "^{70e})",
+   "text": "<a r=\"Beitzah 25a\">bBeza 25ª</a> וצפרים שקננו בטפיחים ובבורות (טפיח haben wir oben als Schöpfgefäß kennen gelernt; es handelt sich wohl um eins, das, wie oben gesagt wurde, ständig beim Brunnen blieb und von den Vögeln benutzt wurde). Einige setzen (ib.) בירה (statt בורות), was nur = בירא = Brunnen sein kann.",
+   "page": 426
+  },
+  {
+   "marker": "^{71})",
+   "text": "מתריעין . . . על הבורות . . . השיחין . . . המערות [p. 427] <a r=\"Taanit 19b\">bTaʿan 19ᵇ</a>.",
+   "page": 426
+  },
+  {
+   "marker": "^{72})",
+   "text": "Vgl. Thr 5,4. <abbr t=\"K. B. STARK, Gaza und die philistäische Küste, Jena 1852\">STARK, Gaza</abbr> 321. <a r=\"Mishnah Bekhorot 4:9\">MBekhor 4,9</a>. <a r=\"Tosefta Sheviit 6:25\">TŠebiʿith 6,25</a> p. 70₁₉. Nach <a r=\"Eruvin 21a\">bʿErub 21ª</a> keine פסי ביראות im Auslande, weil Wasser genug vorhanden (שכיחי מיא), in Palästina also wenig Wasser. Daß man warmes Wasser kaufte, und zwar auch in Rom, s. Hakedem, deutsch. Teil 2,16.",
+   "page": 427
+  },
+  {
+   "marker": "^{73})",
+   "text": "Bar Ḳinjan ha-Thora (<a r=\"Pirkei Avot 6:4\">ʾAboth 6,4</a>), vgl. <a r=\"Eruvin 21b\">bʿErub 21ᵇ</a> מים במדה.",
+   "page": 427
+  }
+ ],
+ "meta": {
+  "sections": "50"
+ }
+}
