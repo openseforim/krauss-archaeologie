@@ -75,7 +75,7 @@ def set_pages(group: list[dict], starts: list[dict], first: int) -> None:
         page = max([page, *map(int, re.findall(r"\[p\. (\d+)\]", x["text"]))])
 
 
-NOTE_NUMBERS = {(35, 15): "688"}                 # (section, place of the note in it): the number that the print should have (698 stands there twice)
+NOTE_NUMBERS = {(35, 15): "688", (56, 8): "299"}  # (section, place of the note in it): the right number (698 stood there twice; 399)
 
 
 def source(key: str) -> dict:
@@ -87,6 +87,12 @@ def source(key: str) -> dict:
             text, own = take_notes(t)
             main.append({"type": "heading" if re.fullmatch(r"<b>[^<]*</b>", text) else "body", "sec": n, "text": text})
             notes += [{**o, "sec": n} for o in own]
+        if n == 56:                                 # note 292a, printed as a note of its own, stands in the digital text inside note 292 of § 55
+            own = take_notes(secs[55]["paragraphs"][-1])[1][-1]["text"]
+            at = next(i for i, x in enumerate(notes) if x["sec"] == 56)
+            notes.insert(at, {"marker": "^{292a})", "text": own.split(" [292a] ")[1], "sec": 56})
+        if n == 55:
+            notes[-1]["text"] = notes[-1]["text"].split(" [292a] ")[0]
     for i in reversed(range(1, len(main))):         # a paragraph that the end of a page cut in two
         if any(s.get("join") and s["sec"] == main[i]["sec"] and main[i]["text"].startswith(s["words"]) for s in starts):
             main[i - 1]["text"] += " " + main.pop(i)["text"]
