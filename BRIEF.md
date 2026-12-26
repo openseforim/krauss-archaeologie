@@ -148,3 +148,8 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Krauss's Tosefta Eruvin 7–9 is ch. 5–6, and ch. 11 is ch. 8, in Sefaria's Lieberman text. תקרה "beams" of the ceiling; מעזיבה "plaster floor"; דיורין "living quarters".
 - מרפסת "gallery"; Hohltreppe / לול "enclosed staircase"; Brustwehr "parapet"; Walze (of the roof) "roller".
 - ארדיכל "superintendent"; ארכיטקטון "architect"; קבלן "contractor"; משקלת "plumb level"; מטוטלת "plumb bob"; דומוס "course" or "layer".
+- "oben" or "o." after a leaf number (67ᵃ oben) is "top of the page", not "above". American spelling (center, paneled, splendor).
+- A wrong Bible number in the print: compare the exact spelling, and Radak; there can be one digit too many (38,14 for 38:4). No Hebrew word inside an English gloss.
+- Test the section numbers of the Yalkut too. A foreign name that is "not found": search it in corrupt or split forms.
+- פסיפס in walls "dressed stone" or "ashlar", in floors "mosaic". The lock (§ 26): מנעול "crossbar"; נגר "slanting bar"; פותחת "staple"; Klappe "clasp"; חפין "teeth" (of the staple), "pegs" (of the key).
+- Two of Krauss's Tosefta numbers can be one paragraph on Sefaria: test the line in Zuckermandel's text.
