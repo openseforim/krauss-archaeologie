@@ -131,7 +131,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - נדבך "course of masonry"; גויל "undressed stone"; מלבן (of bricks) "mold"; Fundament "foundation"; Mörtel "mortar"; Estrich "plaster floor"; Söller "upper room"; Stockwerk "story".
 - Sefaria's address of Tosefta Kelim: "Tosefta Kelim Kamma / Metzia / Batra" (no "Bava"). Krauss's Tosefta numbers for Kelim, Negaim and Oholot often differ from Sefaria's.
 - Exodus Rabbah often has a wrong section number in the print: look up the words.
-- אריח where Krauss writes "Latte": "lath"; Läufer / Binder "stretcher / header"; Bruchstein "undressed stone"; Quader "squared stone"; Luftziegel "air-dried brick"; Ziegel streichen "to mold bricks"; Sparren "rafter"; Tefach "handbreadth".
+- אריח where Krauss writes "Latte": "lath", Halbziegel "half-brick"; Läufer / Binder "stretcher / header"; Bruchstein "undressed stone"; Quader "squared stone"; Luftziegel "air-dried brick"; Ziegel streichen "to mold bricks"; Sparren "rafter"; Tefach "handbreadth".
 - Krauss's Mishnah Bava Metzia "9,7" (clay and bricks in the street) is 10:5.
 - Page and line of the Tosefta (Zuckermandel): machine-read text `D:\Claude\judaica\openseforim-scans\scans\loew-references\zuckermandel-tosefta-*_djvu.txt`. Test there a page number that cannot be right.
 - Square brackets of the editor Itkin in the German (a diagram described): translate them, short.
@@ -139,3 +139,12 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - The digital text often drops ו or י in Hebrew words (גבתא for גובתא).
 - מריש "ring beam"; Mauerfette "wall plate"; Unterzug "girder"; כופת "binder"; Tragbalken "bearing beam".
 - "Num 3,1" or "Midr Ps" after the title of a Midrash can carry a false link to the Bible. In the doubts, "note N" counts the note rows from the start of the piece, not the printed number.
+- Quarry and stone: מחצב "quarry" (also where Krauss writes "Schacht"); Josephus's ὄρυγμα "shaft"; חצב "quarryman"; סתת "stonemason"; Behauen "dressing"; Spitzhaue "pointed pick"; Hacke "mattock"; גזית "hewn stone";
+  אבן פסיפס "ashlar"; Werkstück "dressed stone"; Bruchstein "undressed stone"; Ansichts-, Lager-, Stoßfläche "visible face, bed, joint face".
+- Samekh has a rounded foot, final mem a square one. The digital text confuses סתת with חתם, חתנה, מכתת.
+- טיט "clay" or "mortar" by the context; חרסית "brick dust"; צרור "gravel"; גיר: Krauss "stucco".
+- Before you gloss a rare word, look for the explanation that Krauss gives in another § (search `corpora\krauss-itkin\talmudische-archaeologie.json`).
+- Rare words, and ס against כ: Levy's dictionary on disk (`corpora\levy-itkin`) often decides. Tosefta Bava Metzia: look in the Lieberman text. Krauss's Pliny can have the wrong book number.
+- Krauss's Tosefta Eruvin 7–9 is ch. 5–6, and ch. 11 is ch. 8, in Sefaria's Lieberman text. תקרה "beams" of the ceiling; מעזיבה "plaster floor"; דיורין "living quarters".
+- מרפסת "gallery"; Hohltreppe / לול "enclosed staircase"; Brustwehr "parapet"; Walze (of the roof) "roller".
+- ארדיכל "superintendent"; ארכיטקטון "architect"; קבלן "contractor"; משקלת "plumb level"; מטוטלת "plumb bob"; דומוס "course" or "layer".
