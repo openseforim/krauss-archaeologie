@@ -49,6 +49,7 @@ IMAGE = data("images.json")                   # volume -> printed page -> image 
 # The digital text has a picture too many in two rows: the door without a number stands also among Figs. 8-9 (vol. I, p. 37), and the
 # wagon of vol. II, p. 336 also beside the ship of p. 341 (the print has "Fig. 60" twice).
 NOT_HERE = {(25, "ec9af4658ce5"), (216, "f8810a703638")}
+MOVED = {"s087": (60, 62, 30, 201)}  # the digital text has Fig. 24 at the end of the section: rows from, to -> before row, page
 ALT = {"ec9af4658ce5": "Double-leaf stone door"}
 NOTES = {(x["vol"], x["page"]) for x in data("page-starts.json") if x["in"] == "notes"}
 
@@ -89,6 +90,7 @@ def convert(t: str, lang: str, vol: int, before: str = "", second=None) -> str:
         page = second(m[1]) if second else ""
         return f'<sup class="fn2">{m[1]}</sup>' if page is None else f'<a class="fn" href="{page}#{lang}-n{m[1]}">{m[1]}</a>'
     t = re.sub(r"&(?!\w+;|#)", "&amp;", t)
+    t = re.sub(r'(<a r="[^"]*">[^<\[]*)(\[p\. \d+\]) ?', r"\2 \1", t)       # a page that ends inside a reference: its mark before the link
     t = re.sub(r'<a r="([^"]*)">(.*?)</a>', lambda m: m[2] if m[1].startswith("plain:") else
                f'<a class="ref sef" href="{html.escape(sefaria(m[1]))}">{m[2]}</a>', t)
     t = re.sub(r'<abbr t="([^"]*)">', r'<abbr title="\1">', t)
@@ -183,6 +185,11 @@ class Reader:
                     f'<p class="he src" lang="de" dir="ltr">{left}</p><p class="en" lang="en">{right}</p></div>\n')
         for slug in p["slugs"]:
             de, en = (json.loads((ROOT / "data" / "entries" / slug / f"{x}.json").read_text("utf-8")) for x in ("de", "en"))
+            if slug in MOVED:
+                i, j, to, page = MOVED[slug]
+                for x in (de["main"], en["main"]):
+                    x[i:j] = [{**r, "page": page} for r in x[i:j]]
+                    x[:] = x[:to] + x[i:j] + x[to:i] + x[j:]
             names = {t["id"]: oslib_letters(len(trans) + i) for i, t in enumerate(en["trans_notes"], 1)}
             again = lambda t: re.sub(r"\{tn:(\w+)\}", lambda m: "{tn:%s}" % names[m[1]], t)          # noqa: E731
             trans += [{"id": names[t["id"]], "text": t["text"]} for t in en["trans_notes"]]
@@ -231,7 +238,7 @@ class Reader:
             for x, y in zip(de["main"], en["main"]):
                 new = x["para"] not in firsts
                 firsts.setdefault(x["para"], x)
-                if new or FIGURE.search(x["text"]) or sum(len(plain(g[0]["text"]).split()) for g in group) >= ROW:
+                if new or FIGURE.search(x["text"]) or (group and group[-1][0]["para"] != x["para"]) or sum(len(plain(g[0]["text"]).split()) for g in group) >= ROW:
                     flush()
                 group.append((x, y))
             flush()

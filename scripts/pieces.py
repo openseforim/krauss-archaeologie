@@ -75,7 +75,7 @@ def set_pages(group: list[dict], starts: list[dict], first: int) -> None:
         page = max([page, *map(int, re.findall(r"\[p\. (\d+)\]", x["text"]))])
 
 
-NOTE_NUMBERS = {(35, 15): "688", (56, 8): "299"}  # (section, place of the note in it): the right number (698 stood there twice; 399)
+NOTE_NUMBERS = {(35, 15): "688", (56, 8): "299", (90, 12): "36"}  # (section, place of the note in it): the right number (698 stood there twice; 399; 63)
 
 
 def source(key: str) -> dict:
