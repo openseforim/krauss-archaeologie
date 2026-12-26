@@ -167,3 +167,4 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - When a Bavli reference fails, try the same leaf in another tractate (bMeg 11ᵃ was Yoma 11a). Payne Smith vol. I on disk: PDF page = even column number / 2 + 14.
 - A phrase "not found": search it in shorter parts, and with הוו as היו. A suspect Tosefta number: compare Krauss's other citations of the same page and line. Arabic vowel signs in the digital text can be additions: compare the scan.
 - טבלא "tray" where it is carried, "table" where it stands (follow Krauss's German); delphica as it is, in italics; תיק "case".
+- Tosefta address not found: search Zuckermandel's words at the page and line that Krauss cites, then find those words in Sefaria's text. Letter variants go into the doubts, not into a translator's note.
