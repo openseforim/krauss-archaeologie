@@ -168,3 +168,6 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - A phrase "not found": search it in shorter parts, and with הוו as היו. A suspect Tosefta number: compare Krauss's other citations of the same page and line. Arabic vowel signs in the digital text can be additions: compare the scan.
 - טבלא "tray" where it is carried, "table" where it stands (follow Krauss's German); delphica as it is, in italics; תיק "case".
 - Tosefta address not found: search Zuckermandel's words at the page and line that Krauss cites, then find those words in Sefaria's text. Letter variants go into the doubts, not into a translator's note.
+- Light (§ 44): אבוקה, לפיד "torch"; Gestellampe "lamp on a stand"; Tülle "nozzle"; Schnauze "spout"; פתילה "wick"; Leuchter, פמוט "lampstand"; Kandelaber "candelabrum"; Untersatz "stand"; עששית, פנס "lantern"; Pflock "peg". Kathedra "cathedra"; Schemel at a chair "footstool".
+- Sefaria's Tosefta Kelim has other numbers than Krauss's (Batra 1:11–12 = 1:3, 1:14 = 1:4, 7:12 = 7:4; Metzia 10:6 = 10:2). Midrash Tehillim: Buber's sections can differ (78:11 = 78:7).
+- "Grube" can be חריץ "trench": open the cited Mishnah. Schrägbalken = נגר, Querbalken = מנעול, outside § 26 too. Gloss an Aramaic phrase from its place in the Talmud, not from Krauss's sentence.
