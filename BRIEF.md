@@ -159,3 +159,5 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Link addresses "Tosefta Kelim Bava Metzia" and "Tosefta Kelim Metzia" both work.
 - Wirtschaftsgebäude "outbuildings"; יציע "shed", "annex" or "lean-to" by the context; חדות "storage pit"; בית התבן "straw barn".
 - Before you correct a number of the print, search the cited page for the key word: Krauss may mean another passage there. "Ibid." after an inserted reference can point to the wrong tractate: name the tractate. Sefaria's Tosefta can differ from Zuckermandel's in wording too.
+- רחבה "plaza"; תרביצא "inner courtyard"; קרפיף "terrace" or "rampart" by Krauss's German word.
+- Search Zuckermandel's text for a corrupt spelling before you write "not found". "Tanch" with a high section number can be Buber's edition. The digital rows can cut a sentence at "(o.)": the reviewer joins them.
