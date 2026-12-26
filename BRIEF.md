@@ -79,6 +79,10 @@ Counts that differ from Sefaria's: the English keeps Krauss's number, and the ta
 - Krauss's own German renderings of a quotation are translated (his sense, not a new translation of the Hebrew).
 - "Palestine" for *Palästina*. "Hütte" = hut; "Laubhütte, Festhütte" = sukkah; "Flechthütte" = wicker hut; "Zelt" = tent; "Wächterhütte" = watchman's hut; "Hausgerät" = household goods.
 - "Rabbi", "Rab", "R." before a name: "R."; names in the usual English form (R. Judah, R. Shimon bar Yoḥai, Rashi).
+- **Names of places and persons in English spelling** (owner, 26-Dec-2026: "need to anglicize the German transliteration of proper nouns"). Krauss writes Arabic and Hebrew names by the
+  German sounds: j = y, dsch / ǧ / ġ (for ج) = j, sch / š = sh, ch / ḫ = kh (ḥ stays ḥ or h), w = w, z (for צ) = ts, ḳ = q, tsch = ch. Ed-Dhaharijeh → Ed-Dhahariyeh; Jabrûd → Yabrûd; Ḳatrane →
+  Qatrane; Chirbe → Khirbe; Wadi Jarmuk → Wadi Yarmuk; Ḥaurân → Hauran; a well-known name in its usual English form (Jericho, Tiberias, Damascus, Aleppo). The same for persons, tribes and
+  transliterated words outside titles (Jehuda → Judah, Jose → Yose, Mišna → Mishnah, Gebel → Jebel). Not changed: titles of books and articles, authors' names on title pages, quotations in another language.
 - Measures as printed: "20 cubits (8.8 m)", "10 handbreadths (74 cm)".
 - "heute", "noch heute" of 1910: "today" stays, without a note.
 - "sc.", "scil." → "i.e."; "usw." → "etc."; "&" between two authors.
@@ -121,3 +125,17 @@ Counts that differ from Sefaria's: the English keeps Krauss's number, and the ta
 Python only from a script file (`py -3.13 -I file </dev/null` with `timeout`; scripts of this repo without `-I`). Never `py -`, an empty `-c`, a heredoc into python, or `--version`:
 they hang for hours. No curl, no network, no git, no merge, no build. Touch only the files of your piece, delete only your own files, leave no process running. If a tool call is
 denied, do not do the same thing another way: leave it, go on, and report it. Zero errors at the end: `cd W` and `py -3.13 scripts/pieces.py check sNNN.1`.
+
+## Settled terms and findings of earlier pieces (added by the coordinator)
+
+- נדבך "course of masonry"; גויל "undressed stone"; מלבן (of bricks) "mold"; Fundament "foundation"; Mörtel "mortar"; Estrich "plaster floor"; Söller "upper room"; Stockwerk "story".
+- Sefaria's address of Tosefta Kelim: "Tosefta Kelim Kamma / Metzia / Batra" (no "Bava"). Krauss's Tosefta numbers for Kelim, Negaim and Oholot often differ from Sefaria's.
+- Exodus Rabbah often has a wrong section number in the print: look up the words.
+- אריח where Krauss writes "Latte": "lath"; Läufer / Binder "stretcher / header"; Bruchstein "undressed stone"; Quader "squared stone"; Luftziegel "air-dried brick"; Ziegel streichen "to mold bricks"; Sparren "rafter"; Tefach "handbreadth".
+- Krauss's Mishnah Bava Metzia "9,7" (clay and bricks in the street) is 10:5.
+- Page and line of the Tosefta (Zuckermandel): machine-read text `D:\Claude\judaica\openseforim-scans\scans\loew-references\zuckermandel-tosefta-*_djvu.txt`. Test there a page number that cannot be right.
+- Square brackets of the editor Itkin in the German (a diagram described): translate them, short.
+- The door (§ 25 and wherever its parts come back): פצים "jamb"; מזוזה "doorpost"; Türsturz "lintel"; upper and lower "threshold"; ציר "pivot"; פותה "socket"; פתחי שמאי "breach doors"; דלת אלמנה "widow door". Hauran (not Ḥaurân).
+- The digital text often drops ו or י in Hebrew words (גבתא for גובתא).
+- מריש "ring beam"; Mauerfette "wall plate"; Unterzug "girder"; כופת "binder"; Tragbalken "bearing beam".
+- "Num 3,1" or "Midr Ps" after the title of a Midrash can carry a false link to the Bible. In the doubts, "note N" counts the note rows from the start of the piece, not the printed number.
