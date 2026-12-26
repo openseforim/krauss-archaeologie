@@ -198,9 +198,10 @@ class Reader:
             mark = scan(vol, page) + " " if page > shown else ""
             shown = max([page, shown, *map(int, PAGE.findall(a))])
             back = '<a class="fnback" href="#{0}-r{1}" id="{0}-n{1}" title="Back to the text">{1}</a> '
-            note_rows.append(row(" fnrow", f"note {k}, p. {page}", back.format("de", k) + mark + convert(a, "de", vol), back.format("en", k) + convert(b, "en", vol)))
+            up = ' <a class="fnup" href="#{0}-r{1}" title="Back to the text" aria-label="Back to the text at note {1}">↩</a>'
+            note_rows.append(row(" fnrow", f"note {k}, p. {page}", back.format("de", k) + mark + convert(a, "de", vol) + up.format("de", k), back.format("en", k) + convert(b, "en", vol) + up.format("en", k)))
         tn = "".join(f'<li id="tn-{t["id"]}"><span class="tn-lbl">{t["id"]}.</span> {foreign(cite.link(t["text"]))} '
-                     f'<a class="fnback" href="#tnr-{t["id"]}" aria-label="Back to the text">↩</a></li>\n' for t in trans)
+                     f'<a class="fnup" href="#tnr-{t["id"]}" aria-label="Back to the text">↩</a></li>\n' for t in trans)
         tn = f'<section class="trans-notes"><h2 class="fnhead">Translator’s notes</h2>\n<ol class="tn-list">\n{tn}</ol></section>\n' if tn else ""
         pp = [int(x) for x in re.findall(r'data-scan-label="Vol\. I+, p\. (\d+)"', "".join(rows))]
         np = [int(x) for x in re.findall(r'data-scan-label="Notes I+, p\. (\d+)"', "".join(note_rows))]

@@ -50,3 +50,6 @@ main.arch .row.fnrow p{font-size:.92rem!important;line-height:1.58!important}
 main.arch a.fn{font:600 .72rem/1 system-ui,sans-serif;vertical-align:super;text-decoration:none;padding:0 .12em;scroll-margin-top:6rem}
 main.arch a.fnback{font:600 .82rem system-ui,sans-serif;scroll-margin-top:6rem}
 main.arch .scans-top{font-size:.92rem;color:var(--os-muted,var(--muted,#6b665d))}
+/* the way back from a note: the number in front and the arrow at the end, both in the link colour */
+main.arch a.fnback{color:var(--os-accent,#7a4b12)!important;text-decoration:underline;text-underline-offset:.2em}
+main.arch a.fnup{display:inline-block;font:600 1rem/1 system-ui,sans-serif;color:var(--os-accent,#7a4b12)!important;text-decoration:none;padding:.25em .45em;margin-left:.15em;border-radius:.35em;background:color-mix(in srgb,var(--os-accent,#7a4b12) 13%,transparent)}
