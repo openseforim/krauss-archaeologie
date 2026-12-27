@@ -14,3 +14,9 @@ piece (`W\data\pieces\<piece>.json` "en" only, `.doubts.json`, `.tn.json`).
 **Report (under 200 words):** what you corrected (numbers by kind, the three weightiest), what stays uncertain, and at most three points that all translators should know.
 
 **Final mem for samekh.** Read the line of your piece in `data/samekh-suspects.txt` and see that each word is settled (the rule is at the end of `AGENT-TRANSLATOR.md`).
+
+## Standing points of every task (27-Dec-2026)
+- The last section of `BRIEF.md` has the settled terms. Test every place of the "Not sure" list in your task, every number that the translator changed, and every translator's note: read the whole passage first, keep only what is certain. For the Tosefta look in Zuckermandel's text before a note says that Krauss is wrong.
+- Sober and plain wording, close to Krauss, as an English scholar would write.
+- Python only from a script file with `</dev/null` and `timeout`; never `py -`, `py -c`, `python3`, a heredoc into python, or `--version` (they hang).
+- Use a folder of your own for temporary files and delete it at the end by its literal path. Touch only the files of your pieces; no git, no merge, no build; leave nothing running (also no search in the background). A denied call is not to be done another way: report it.

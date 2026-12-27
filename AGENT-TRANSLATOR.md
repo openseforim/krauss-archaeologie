@@ -19,3 +19,12 @@ Work steadily and economically: no long reports in between, no second full pass 
 at most three points.
 
 **Final mem for samekh.** `data/samekh-suspects.txt` lists, for each piece, words that the digital text has with final mem (מוריים, אסטים, סגום) and that are probably words with samekh (מורייס, אסטיס, סגוס). Read the line of your piece. The two letters are nearly alike in this type, so decide by the meaning (Greek -ος, -ις, -ες, -ας has samekh; Greek -ον, -μ- can have mem), put the right letter in the English and enter the fix of the German in the doubts. Look also at the words that Krauss quotes as a bad reading of another edition: they stay as printed.
+
+## Standing points of every task (27-Dec-2026)
+- `data\plan.json` and `data\layout.json` give the chapter of the piece. The last section of `BRIEF.md` has the settled terms. If another agent works on the pieces before yours, read their German, and their English in `data\pieces\` as far as it is there, so that the terms agree.
+- The page number is in each row (images v1-p..., v2-p..., v3-p...). Look for a missing [p. N] where a page begins with a new note.
+- Before you write that a word is not on a cited page, read the whole page and search single words.
+- In translator's notes write references in words, without `<a r>` tags. If the text and the notes of a section are separate pieces with two agents, the piece with the notes begins its translator's notes after the last letter of the text piece.
+- Python only from a script file with `</dev/null` and `timeout`; never `py -`, `py -c`, `python3`, a heredoc into python, or `--version` (they hang).
+- Use a folder of your own for temporary files and delete it at the end by its literal path. Touch only the files of your piece; no git, no merge, no build; leave nothing running (also no search in the background). A denied call is not to be done another way: report it.
+- In the report give your list of English words for the things named, and what is not certain.
