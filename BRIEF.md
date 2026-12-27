@@ -450,7 +450,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Shorthand, secret writing (§§ 268-270): Kurzschrift "shorthand", <i>libellarius</i>, <i>sofer</i>, <i>notarikon</i>, <i>gematria</i>, "sigla", "obelus". Yerushalmi Sotah 21d, line 40 = 7:5:2; Megillah 74a, line 50 = 3:2:6.
 - The book (§ 271): Rolle "scroll", Kolumne "column", יריעה "skin", Rand "margin", Leim "glue". Yerushalmi Megillah 71d, line 11 = 1:9:11, line 27 = 1:9:12; Tosefta Eruvin 11 = (Lieberman) 8.
 - Hired scribes (§§ 267-268): Lohnschreiber "hired scribe", סופרים "scholars of Scripture" or <i>soferim</i>, "correctors", "model codex", "scroll of the Temple court", "receipt", "bond of debt".
-- The writing (§ 266): Handzeichen "personal mark", Vorlage "exemplar", תלה "hang above the line", Auspunktierung "deletion by dots", תקון סופרים "correction of the scribes", סימפון "added note", Schuldschein "promissory note". He and ḥet are nearly alike in this type; Krauss often transposes the digits of a leaf.
+- The writing (§ 266): Handzeichen "personal mark", Vorlage "exemplar", תלה "hang above the line", Auspunktierung "deletion by dots", תקון סופרים "correction of the scribes", Schuldschein "promissory note". He and ḥet are nearly alike in this type; Krauss often transposes the digits of a leaf.
 - Deeds (§§ 275-276): "promissory note", "receipt", "deed of sale", "deed of gift", "mortgage deed", "power of attorney", <i>prosbol</i>, קיום "validation", תורף "the blank", "guarantor". Mishnah Bava Batra 10:7 in Krauss = 10:4, 10:9 = 10:6.
 - Sefaria's verse count in 1-2 Maccabees differs from the usual one: read the verse before linking.
 - "Rav" (not "Rab") for the Amora. "Men of the Great Assembly" (not "Great Synagogue").
@@ -459,3 +459,6 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Seals, containers, archives (§§ 277-281): תכריך "wrapper", אגודה "bundle", תיק "case", תיבה "box", נרתיק "casket", קמטרא "chest", גנז "hide away", "folded / plain get". Yerushalmi Berakhot 6d, lines 36-47 = 3:5:12-15; Tosefta Yadayim 2:12 = 2:5.
 - לשד "rich cake", סם "pigment", Schnellschreiber "swift writer". Friedmann's appendix p. 9 = Pirkei Derekh Eretz. Test a "slip" against the other places where Krauss cites the same page.
 - Test a leaf of the Bavli for a parallel in the Yerushalmi. Read a passage to its end: Krauss can omit a prohibition. A gap in a Hebrew word can be a lost letter.
+- סימפון <i>symphon</i> (gloss "agreement", for a supplement to a deed "a supplement to a deed"), קיום "validation". Check the order of Hebrew terms separated by commas or "=" on the scan. A legal term is glossed once, in a few words.
+- "unten" after a leaf is "bottom of the page", never "below". The gloss of a loanword: Lehnwörter, vol. II. Teachers (§§ 288-290): <i>ḥazzan</i>, "compensation for loss of time", "division of the verses", "communal burdens". Yalkut Isaiah § 355 = Yalkut Shimoni on Nach 495:4.
+- Rod of a scroll (עמוד) "roller". מחי ליה על מוחא "refuted it". A page mark goes before the first word of the page.
