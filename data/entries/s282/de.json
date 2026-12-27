@@ -1,0 +1,609 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "sec": 282,
+   "page": 199,
+   "para": 1,
+   "text": "<b>XII. Schule.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "Literatur: SIMON, J., l’Éducation et l’instruction des enfants chez les anciens Juifs, 3. Aufl., Lpz. 1879. STRASSBURGER, B., Geschichte der Erziehung und des Unterrichts bei den Israeliten, Stuttg. 1885. M. DUSCHAK, Schulgesetzgebung und Methodik der alten Israeliten, Wien 1872. S. MARCUS, Die Pädagogik des isr. Volkes, 2 Teile, Wien 1877. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "Speziell mit der talmudischen Zeit befassen sich: S. R. HIRSCH, Aus dem rabbinischen Schulleben, Frankf. a. M. 1871. E. ROSENBERG, Die jüd. Volksschule im Zeitalter der Tradition, Budapest 1890 (ungarisch, SA aus <abbr t=\"Magyar Zsidó Szemle (Budapest)\">M. Zs. Szemle</abbr> Bd. 7)."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "W. BACHER, Das altjüd. Schulwesen, in Jahrb. für j. Gesch. u. Lit. Bd. 6, 1903. J. LEWIT, Darstellung der theoret. und prakt. Pädagogik im jüd. Altertume, Berlin 1896. J. WEISSBERG, התלמוד והחנוך in האסיף 2,343 f. S. FRANKFURTER, Das altjüd. Erziehungs- und Unterrichtswesen im Lichte moderner Bestrebungen, Wien 1910. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "Für unsere Aufgabe, die <b>äußere</b> Beschaffenheit der Schule, nicht aber die erziehlichen Seiten derselben, zu schildern, kommen mehr in Betracht: <abbr t=\"E. SCHÜRER, Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, 3.—4. Aufl., Leipzig 1898—1909\">SCHÜRER, Gesch. d. j. Volkes im Zeitalter J. Chr.</abbr>, Bd. 2 in der 3. Aufl. S. 421—426, in der 4. Aufl. S. 491—497 (wo auch ältere Lit. verzeichnet ist)."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "M. WEINBERG, Organisation der Schule, in <abbr t=\"Monatsschrift für Geschichte und Wissenschaft des Judentums\">MGWJ</abbr> 41, 675—678 (s. schon oben S. 1). —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "Allgemein: MARQUARDT, Das Privatleben der Römer ² S. 92—114. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "K. <abbr t=\"K. RAUMER, Geschichte der Pädagogik, 3. Aufl., Stuttgart 1857—1861\">RAUMER, Geschichte der Pädagogik</abbr>, 3. Aufl., Stuttgart 1857—1861."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "SCHMID, Encyclopädie des gesamt. Erziehungs- und Unterrichtswesens, 2. Aufl., Gotha u. Lpz. 1876—1887."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 3,
+   "text": "<b>A. Schulen.</b> 282. Geschichte. 283. Ausbreitung. 284. Erhaltung. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 3,
+   "text": "<b>B. Lehrhaus.</b> 285. Gebäude. 286. Einrichtung. 287. Schulrequisiten. 288. Beleuchtung. 289. Sitzordnung. 290. Besoldung der Lehrer. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 3,
+   "text": "<b>C. Schulbetrieb.</b> 291. Schulbesuch. 292. Ferien. 293. Lehrer. 294. Schüler. 295. Behandlung der Lehrer und der Schüler. 296. Lautes Lernen. 297. Gewöhnung. 298. Lehrstoff. 299. Lehrgang. 300. Bildungsstufe."
+  },
+  {
+   "type": "heading",
+   "sec": 282,
+   "page": 199,
+   "para": 4,
+   "text": "<b>A. Schulen.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 5,
+   "text": "<b>282.</b> <b>Geschichte.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 5,
+   "text": "Einen Unterricht hat es in Israel zu allen Zeiten gegeben^{1}), denn schon die Bibel macht es zu wiederholten Malen dem Vater zur Pflicht, seinen Sohn in der Lehre [p. 200] zu unterweisen^{2}), was nach dem Zeugnis der Rabbinen tatsächlich geschehen ist^{3})."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 5,
+   "text": "Mitunter war es der Großvater, der die häusliche Unterweisung gab^{4})."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 5,
+   "text": "Aber in der uns beschäftigenden Zeit wurde auch von Gemeinde wegen für den Jugendunterricht gesorgt."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 6,
+   "text": "Nach den Andeutungen der Tradition, die allerdings nur mit Vorbehalt zu verwerten sind, weist die Errichtung der Schulen drei Phasen auf."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 6,
+   "text": "Als erster, der dem Schulwesen einen mächtigen Impuls gegeben, muß im Geiste der Tradition Ezra (vgl. oben S. 136) gelten; nicht so sehr wegen der für apokryph zu haltenden Stelle des babylonischen Talmuds, wonach Ezra, den Wetteifer begünstigend, die Verfügung traf, daß man Schullehrer (סופר vgl. S. 167) neben Schullehrer anstelle (הושיב)^{5}), als vielmehr wegen der zahlreichen, auf Lehren und Lernen bezüglichen Stellen des mit Ezra ungefähr gleichzeitigen biblischen Buches der Chronik, in welchem sich unter anderem auch das später so bekannt gewordene Wort (תלמיד) für „Schüler“ findet^{6}), ganz besonders aber wegen des Satzes, der den in dieselbe Zeit hineinragenden Männern der großen Synagoge zugeschrieben wird: „Stellet viele Schüler aus!“^{7})"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 6,
+   "text": "Die in der ganzen Epoche wahrzunehmende steigende Verbreitung des Wissens in Gesetz und Religion war auf dem Wege des Jugendunterrichts am besten zu erreichen."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "Damit war man aber bei weitem noch nicht bei einer organisierten Schule angelangt."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "Die Errichtung der öffentlichen Schulen wird vielmehr in eine spätere Periode verlegt, worüber wir aus dem Munde des großen Lehrers Rab (3. Jh.) folgenden Bericht besitzen: Im Anfange wurde jedermann von seinem Vater unterrichtet (לִמֵּד); wer keinen Vater hatte, lernte (לָמַד) eben nichts."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "Später verordnete man (התקין), daß in Jerusalem Kinderlehrer (מלמדי תינוקות) angestellt (הושיב s. oben) werden, wobei es aber noch immer das Übel gab, daß, wer einen Vater hatte, nach Jerusalem gebracht und unterrichtet wurde, der Vaterlose jedoch ohne Unterricht blieb."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "Darum verordnete man, daß man in jedem Bezirke (פלך) Lehrer anstelle, zu denen man Schüler im Alter von 16 bis 17 Jahren einführte (הכניס)."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "Da ergab es sich, daß, wem der Lehrer zürnte, diesen verschmähte (הבעיט vgl. בעט oben S. 12) und davonging."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "Da kam nun [p. 201] Josua bGamla und verordnete, daß man in jeder Stadt Lehrer anstelle, zu denen die Kinder im Alter von 6 bis 7 Jahren eingeführt wurden^{8})."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 7,
+   "text": "Das hier gebrauchte Wort für „Bezirk“ kennen wir aus den Aufzeichnungen des Nehemia, und der Begriff „Bezirk“ gehört zum politischen Bilde des Landes zur Zeit der Perser^{9}), und obzwar der Ausdruck auch in der Folgezeit fortlebt, zeigt sich hieraus dennoch, daß die hier erwähnte Errichtung der Schule in eine frühere Zeit gehört."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 7,
+   "text": "Da ferner die Persönlichkeit des Josua bGamla (oder Gamliel), der in den Jahren 63—65 n. Chr. Hohepriester war, also zu einer Zeit, da im Lande bereits jeden Augenblick die Kriegsflamme aufzulodern drohte, eine friedliche Kulturarbeit durchzuführen nicht geeignet erscheint, so geht eine ansprechende Vermutung dahin, daß der Name des Josua <i>bPerachja</i> einzusetzen sei, eines gelehrten und angesehenen Pharisäers, der zur Zeit des Johannes Hyrkan blühte; die berichtete Schulreform fiele danach etwa in das Jahr 130 v. Chr.^{10})"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 8,
+   "text": "Eine dritte Phase knüpft sich an den Namen des Simeon ben Šetach, der etwa um 70 v. Chr. blühte und als Bruder der Königin Salome Alexandra wie auch als Führer der zur Herrschaft gelangten Partei der Pharisäer eine beträchtliche Macht in seinen Händen vereinigte."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 8,
+   "text": "In einem nüchternen Berichte des jerusalemischen Talmuds heißt es von ihm, er habe verordnet, daß die Kinder (תינוקות s. Bd. II, S. 22) in die Schule (בית הספר) gehen (הלך)^{11}), was mit dem ebenso nüchternen Berichte des babylonischen Talmuds, er habe die Thora restituiert^{12}), übereinstimmt."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 8,
+   "text": "Einige Jahrzehnte später feiern Philo und Josephus^{13}) das jüdische Unterrichtswesen mit beredten Worten und schildern es in den glänzendsten Farben, so daß zumindest ein halbes Jahrhundert vor der Katastrophe Jerusalems ein jüdisches Schulwesen bestanden haben muß."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 201,
+   "para": 9,
+   "text": "<b>283.</b> <b>Ausbreitung.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 201,
+   "para": 9,
+   "text": "Von da an stehen uns einige Daten zur Verfügung, die uns die große Ausbreitung der Schulen in Palästina, wenn auch nicht zu bestimmen, so doch zu ahnen gestatten."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 201,
+   "para": 9,
+   "text": "Zur Zeit, als Vespasian die Stadt Jerusalem zerstörte, soll es in dieser Stadt 480 Synagogen gegeben haben, von denen eine jede mit einer Schule (בית ספר vgl. oben) für Bibel und mit einem Lehrhause (בית תלמוד) für Mischna verbunden war^{14})."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "[p. 202] Mit dieser Behauptung soll die Größe und der Volksreichtum Jerusalems illustriert werden: wie muß die Stadt groß und volkreich gewesen sein, wenn für den niederen und höheren Unterricht in ihr in 480 Schulen gesorgt werden mußte!"
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Sie war eben darum eine volkreiche (aram. מרבבתא) und frohlockende (חדיתא) Stadt^{15})."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Es ist dem unschwer zu entnehmen, daß auch in anderen Städten, entsprechend der Seelenzahl, eine Reihe von Schulen entstand und daß nach dem lieblichen Bilde des Propheten (Zekh 8,5) das Glück der Stadt in dem fröhlichen Getümmel der Kinderscharen erblickt wurde."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Genau so wird auch die Größe Bethars, der letzten Zufluchtsstätte im zweiten unglücklichen Kriege, mit der Behauptung illustriert, es hätten sich daselbst 400 Synagogen mit je 400 Lehrern und je 400 Kindern befunden^{16})."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Kurz nach Bethar wird davon gesprochen, daß Ortschaften (עיירות) vom Boden Palästinas verschwunden seien, aus Strafe dafür, daß sie den Lohn der Bibel- und Mischnalehrer nicht reichlich hätten fließen lassen^{17}); bald darauf werden von Amts wegen in Landgemeinden (aram. קרייתא) Bibel- und Mischnalehrer eingesetzt^{18}); nun sind aber die so bezeichneten Ortschaften und Landgemeinden, wenigstens gegenüber den Städten, Niederlassungen ganz kleiner Art^{19}), und wenn selbst sie Lehrer beider Kategorien aufwiesen, so muß die Schule in den bezeichneten Jahrhunderten eine ungemeine Verbreitung gefunden haben."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Ein Schriftgelehrter sollte in einer Stadt (עיר), in der kein Schullehrer zu finden, nicht wohnen^{20})."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Allerdings ist aus dieser und aus der früheren Angabe auch zu schließen, daß es noch immer Ortschaften und auch Städte gab, in denen für eine Schule nicht gesorgt war."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Dies ist auch zu schließen aus dem Vorgehen des RChijja."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Aus den Häuten selbsterjagter Hirsche verfertigte er Pergament, worauf er in Rollen die fünf Bücher Mosis schrieb; dann lehrte er je ein Buch je einen von fünf Knaben, von denen ein jeder das Gelernte die übrigen vier Kinder lehren sollte; und in gleicher Weise verfuhr er in höherem Unterrichte mit sechs Knaben, die er die sechs Ordnungen der Mischna lehrte."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Für seine Verdienste um den Jugendunterricht erwarb er sich das begeisterte Lob des Patriarchen^{21})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 202,
+   "para": 10,
+   "text": "<b>284.</b> <b>Erhaltung.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 202,
+   "para": 10,
+   "text": "Die Patriarchen treten im Schulwesen [p. 203] in einer Weise hervor, daß man erkennen kann, daß die Kosten der Erhaltung der Schulen zum Teile von ihnen bestritten wurden."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 10,
+   "text": "Im Hause des Patriarchen RSimeon bGamliel hatten 500 Jünglinge Thora und abermals 500 Jünglinge griechische „Weisheit“ (d. i. Literatur) gelernt^{22})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 10,
+   "text": "Die Leute von Simonias hatten sich an den Patriarchen RJuda I. gewandt, als sie einen Mann brauchten, der ihnen in einer Person zugleich Prediger, Richter, Synagogenaufseher und Schullehrer sein sollte^{23})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 10,
+   "text": "Sein Enkel, RJuda II., betraute drei hervorragende Lehrer mit der Aufsicht des Jugendunterrichts in den palästinischen Landgemeinden; auf dieser ihrer Inspektionsreise kamen sie in eine Landgemeinde, die wohl Feldhüter, aber keine Lehrer ihnen vorstellen konnte; da machten sie die schlichten Leute darauf aufmerksam, daß nicht jene, sondern Bibel- und Mischnalehrer die wahren Hüter einer Ortschaft seien^{24})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 10,
+   "text": "Die Vereinigung mehrerer Ämter in einer Hand, wie in Simonias, treffen wir übrigens auch in Bostra an, wo der Lehrer über Empfehlung des RSimeon bLaḳiš bestellt wurde^{25})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 11,
+   "text": "Doch war es, wie gerade dieser Vorfall zeigt, im Grunde genommen Sache der Ortsgemeinde, einen Lehrer anzustellen."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 11,
+   "text": "Es wird auch immer von der Stadt, vom Dorfe, von der Landgemeinde usw. gefordert, daß sie einen Lehrer anstellen, und ebendenselben werden auch die Strafen angedroht und die bösen Folgen vorgehalten für den Fall, daß sie dieser Pflicht nicht nachkommen^{26})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 11,
+   "text": "Zu den Kosten der Gemeindeschule, die, im Gegensatze zu den Armengeldern (oben S. 67), auch zwangsweise eingehoben werden durften^{27}), mußten allem Anscheine nach alle die Hausväter des Ortes beitragen, die von ihren Kindern die Schule besuchen ließen^{28}); von kinderlosen Familien — in jüdischen Kreisen ohnedies eine Seltenheit — oder von Vätern, deren Kinder der Schule bereits entwachsen sind, wird in diesem Belange nicht gesprochen."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 11,
+   "text": "Wiederholt wird jedoch der Hagestolz (רַוָּק s. Bd. II, S. 25) gerühmt, der, obzwar von der Wohltat der Schule unberührt, aus freien Stücken zum Gehalte der Bibel- und Mischnalehrer beiträgt^{29})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 12,
+   "text": "Wohlhabende Familien hielten sich wohl auch einen eigenen Hauslehrer, mit dem man die Bedingungen des Unterrichts vorher vereinbarte (שִׁדֵּךְ), eine Abmachung, die wegen der Wichtigkeit [p. 204] der Sache selbst am Sabbat gestattet war^{30}), und es stand wohl auch zwei oder drei Familien frei, sich zu diesem Zwecke zu verbinden^{31})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "Da den Alten auch der Beruf des Lehrers ein Gewerbe war wie jedes andere (vgl. Bd. II, S. 252), so war die Errichtung einer Schule eigentlich ein Privatunternehmen von seiten des Lehrers."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "Man sah Privatschulen neben Gemeindeschulen nicht ungern, denn, so sagte man, „der Wettbewerb (קנאה) der Lehrer dient zur Vermehrung der Weisheit“^{32}), und ebenso konnten auch mehrere Lehrer in einem Orte an ihr Unternehmen schreiten^{33})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "Die Möglichkeit, in einem und demselben Orte von einem Lehrer zum anderen zu gehen, war vorgesehen und war aus pädagogischen Gründen sogar erwünscht^{34})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "War der Ort durch einen Fluß oder einen Kanal in Teile geteilt, so verlangte es die Sicherheit der Kinder, daß sie nicht genötigt seien, übers Wasser zu gehen, sondern die Gelegenheit hätten, in jedem Quartier die Schule aufzusuchen^{35})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "Dagegen war es verboten, u. zw. seit der Organisation des Schulwesens durch Josua bGamla (S. 201), einen Knaben die Schule eines anderen Ortes besuchen zu lassen, wenn die heimische Gemeinde einen Lehrer besaß^{36})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{1})",
+   "text": "Jüngst hat A. KLOSTERMANN (Schulwesen im alten Israel, Lpz. 1908) in einer kleinen aber gehaltvollen Schrift aus einer Anzahl von Stellen in Jesaia, den Sprüchen Salomos und der Psalmen den Nachweis zu erbringen gesucht, daß es schon in biblischer Zeit ein Schulwesen gab, das Schreib- und Leseunterricht kannte.",
+   "page": 336
+  },
+  {
+   "marker": "^{2})",
+   "text": "Namentlich in der zum täglichen Šĕmaʿ gehörigen Stelle <a r=\"Deuteronomy 6:7\">Deut 6,7</a> ושננתם לבניך. Eine anonyme, also alte, Sifre-Stelle (34 p. 74ᵃ) bemerkt dazu: „Kinder“ das sind „Schüler“, und so wie die Schüler (תלמידים) Kinder heißen, so heißt der Lehrer (רב) Vater. Vgl. <a r=\"Sanhedrin 19b\">bSanh 19ᵇ</a>.",
+   "page": 336
+  },
+  {
+   "marker": "^{3})",
+   "text": "[p. 337] Folgt aus <a r=\"Bava Batra 21a\">bBb 21ᵃ</a> מי שיש לו אב מלמדו תורה. Abaj lehrt seinen Sohn <a r=\"Yoma 27a\">bJoma 27ᵃ</a>. <a r=\"Esther Rabbah 2:3\">Esth R c. 2,3</a> (f. 5ᵃ). Pesikta 163ᵇ אבא מקרא אותי את הפסוק הזה. <a r=\"Berakhot 21b\">bBerakh 21ᵇ</a> כל המלמד לבנו תורה. <a r=\"Yoma 86a\">bJoma 86ᵃ</a>. Pflicht des Vaters den Sohn Thora zu lehren: Bar <a r=\"Kiddushin 29a\">bḲidd 29ᵃ</a>, <a r=\"Jerusalem Talmud Kiddushin 1:7:2\">j 1,7, 61ᵃ</a>₁₈, <a r=\"Tosefta Kiddushin (Lieberman) 1:11\">T 1,11, 336</a>₆, Tanch <i>Sĕlach</i> 14, Jalḳut Num § 745, Ḳohel R 9,10. Ein Mann, zu dem die Weisen gehen על עסק מגבת חכמים (vgl. S. 69), unterrichtet gerade seinen Sohn (<a r=\"Esther Rabbah 2:3\">Esth R c. 2,3</a>).",
+   "page": 337
+  },
+  {
+   "marker": "^{4})",
+   "text": "Siehe Bd. II, S. 21 nebst der zugehörigen A. 204. RJosua bLevi führt seinen kleinen Enkel zur Synagoge, d. i. zur Schule, <a r=\"Kiddushin 30a\">bḲidd 30ᵃ</a>. Derselbe geht mit seinem Enkel den Wochenabschnitt durch, <a r=\"Jerusalem Talmud Shabbat 1:2:4\">jSabb 1,1, 3ᵇ</a>₃₀.",
+   "page": 337
+  },
+  {
+   "marker": "^{5})",
+   "text": "<a r=\"Bava Batra 21b\">bBb 21ᵇ</a> unten, schon in den Agg. als apokryph hingestellt.",
+   "page": 337
+  },
+  {
+   "marker": "^{6})",
+   "text": "<a r=\"I Chronicles 25:8\">I Chr 25,8</a>.",
+   "page": 337
+  },
+  {
+   "marker": "^{7})",
+   "text": "<a r=\"Pirkei Avot 1:1\">MʾAboth 1,2</a>. Zum Ausdruck vgl. Midrasch <a r=\"Midrash Mishlei 6:6\">Prov 6,20</a> אשרי אדם שהוא מעמיד תלמידים שמבקשים עליו רחמים.",
+   "page": 337
+  },
+  {
+   "marker": "^{8})",
+   "text": "<a r=\"Bava Batra 21a\">bBb 21ᵃ</a> (Jalḳut Makhiri zu <a r=\"Isaiah 2:3\">Jes 2,3</a> p. 22). Die Worte בכל מדינה ומדינה fehlen in einigen Handschriften und Zitaten und sind bloß Reminiszenz von <a r=\"Esther 8:17\">Esth 8,17</a> vgl. 9,28.",
+   "page": 337
+  },
+  {
+   "marker": "^{9})",
+   "text": "Bemerkung Bachers in „Jahrbuch“ 6,57; s. dagegen meine Bemerkung in <abbr t=\"Revue des études juives\">REJ</abbr> 56,31.",
+   "page": 337
+  },
+  {
+   "marker": "^{10})",
+   "text": "Vermutung Bachers a. a. O. Bedenken gegen Josua b. Gamla hat auch <abbr t=\"J. DERENBOURG, Essai sur l’histoire et la géographie de la Palestine, Paris 1867\">DERENBOURG, Essai</abbr> p. 248 f. vorgetragen; s. jedoch SIMON, l'Éducation p. 30 f.",
+   "page": 337
+  },
+  {
+   "marker": "^{11})",
+   "text": "<a r=\"Jerusalem Talmud Ketubot 8:11:5\">jKethub 8,11, 32ᶜ</a>₄. <abbr t=\"E. SCHÜRER, Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, 3.—4. Aufl., Leipzig 1898—1909\">SCHÜRER</abbr> 2⁴, 493 meint hingegen, daß diese „spätere Sage“ „nicht viel besagen“ will, denn Sim. b. Šetach sei überhaupt der Ansatzpunkt für allerlei Sagen.",
+   "page": 337
+  },
+  {
+   "marker": "^{12})",
+   "text": "<a r=\"Kiddushin 66a\">bḲidd 66ᵃ</a> והחזיר את התורה ליושנה (im Verfolge der eminent historischen Stelle mit König Jannai).",
+   "page": 337
+  },
+  {
+   "marker": "^{13})",
+   "text": "Gesammelt bei <abbr t=\"E. SCHÜRER, Geschichte des jüdischen Volkes im Zeitalter Jesu Christi, 3.—4. Aufl., Leipzig 1898—1909\">SCHÜRER</abbr> a. a. O.",
+   "page": 337
+  },
+  {
+   "marker": "^{14})",
+   "text": "Ausspruch des RPinechas im Namen des ROšaja (Palästina um 220) zu קריה נאמנה <a r=\"Isaiah 1:21\">Jes 1,21</a> (vorher anonym: קרתא חדתא ק׳ מרבבתא) in Pesiḳta 121ᵇ. Dasselbe (jedoch ohne Verbindung mit <a r=\"Isaiah 1:21\">Jes 1,21</a>) in <a r=\"Jerusalem Talmud Ketubot 13:1:2\">jKethub 13,1, 35ᶜ</a>₆₂ (st. 460 l. 480), <a r=\"Jerusalem Talmud Megillah 3:1:4\">jMeg 3,1, 73ᵈ</a>₃₃, Thr R Einl. No. 12 und ib. zu 2,5; vgl. Jalḳ Jes § 256. In <a r=\"Ketubot 105a\">bKethub 105ᵃ</a> wird die Zahl 390 gegeben; u. zw. heißen die Synagogen auch hier בתי כניסיות, aber die niederen Schulen heißen בתי סופרים (st. בית ספר), die höheren בתי מדרשות (st. בית תלמוד). Ganz verschieden eine späte Stelle in Tanch Ḳorach 12: Achtzig Lehrhäuser (בתי מדרשות) entsprechend dem Wort פתחיה (das wären, wenn יה abgesondert wird, 488, so daß diese Zahl irgendwie auch da figuriert). Aram. בית ספרא <a r=\"Vayikra Rabbah 9:3\">Lev R 9,3</a> (vgl. A. 38).",
+   "page": 337
+  },
+  {
+   "marker": "^{15})",
+   "text": "In der über die Stelle geführten Polemik zwischen WELLESZ, BACHER und A. PERLS gebe ich letzterem Recht (<abbr t=\"Magyar Zsidó Szemle (Budapest)\">M. Zs. Szemle</abbr> 28,138 f. <abbr t=\"Revue des études juives\">REJ</abbr> 62,236 f.), da er darauf verweist, daß מרבבתא und חדיתא (s. vorige A., wo חדתא ein wenig korrumpiert ist) in Thr R Einl. No. 24 zu <a r=\"Isaiah 22:2\">Jes 22,2</a> wiederkehren עיר הומיה קרתא מרבבתא und קריה עליזה קרתא חדיתא. Vgl. oben S. 108.",
+   "page": 337
+  },
+  {
+   "marker": "^{16})",
+   "text": "<a r=\"Gittin 58a\">bGitt 58ᵃ</a>. In <a r=\"Jerusalem Talmud Taanit 4:5:13\">jTaʿan 4,8, 69ᵃ</a>₁₃ Thr R zu 2,2 und zu 3,51 figuriert die Zahl 500.",
+   "page": 337
+  },
+  {
+   "marker": "^{17})",
+   "text": "[p. 338] RSim. bJochai in <a r=\"Jerusalem Talmud Chagigah 1:7:2\">jChag 1,7, 76ᶜ</a>₂₈ und Pesiḳta 120ᵇ: עיירות. Thr R Einl. No. 2.",
+   "page": 338
+  },
+  {
+   "marker": "^{18})",
+   "text": "j und Pesiḳta ib. קרייתא. Der Ausdruck קרייתא bedeutet Landgemeinden, s. meine Ausführungen in העתיד 3,25.",
+   "page": 338
+  },
+  {
+   "marker": "^{19})",
+   "text": "Meine Nachweise in העתיד Bd. 3 S. 4 f.",
+   "page": 338
+  },
+  {
+   "marker": "^{20})",
+   "text": "<a r=\"Sanhedrin 17b\">bSanh 17ᵇ</a>.",
+   "page": 338
+  },
+  {
+   "marker": "^{21})",
+   "text": "<a r=\"Ketubot 103b\">bKethub 103ᵇ</a>, <a r=\"Bava Metzia 85b\">bBm 85ᵇ</a>.",
+   "page": 338
+  },
+  {
+   "marker": "^{22})",
+   "text": "Bar <a r=\"Bava Kamma 83a\">bBḳ 83ᵃ</a> <a r=\"Sotah 49b\">bSabb 49ᵇ</a>. Zum Thema „Griechisch“ in der Erziehung s. JOEL, Blicke in die Religionsgesch. 1,6—42 und <abbr t=\"S. FRANKFURTER, Das altjüd. Erziehungs- und Unterrichtswesen im Lichte moderner Bestrebungen, Wien 1910\">FRANKFURTER</abbr> a. a. O. S. 20.",
+   "page": 338
+  },
+  {
+   "marker": "^{23})",
+   "text": "jJebam 12 g. E. 13ᵃ₁₅, <a r=\"Bereshit Rabbah 81:2\">Gen R 81,2</a>, Tanch צו 7, Jalḳ Prov § 964. Zu סימוניא s. <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,384.",
+   "page": 338
+  },
+  {
+   "marker": "^{24})",
+   "text": "Stellen wie in A. 17. Ausdruck נטורי קרתא gewählt wegen ib. ריש מטרתא Wächter auf hervorragenden Punkten im Feldgebiete der Ortschaft, hebr. משמרה = שומרה (s. Bd. I, S. 8).",
+   "page": 338
+  },
+  {
+   "marker": "^{25})",
+   "text": "<a r=\"Jerusalem Talmud Sheviit 6:1:19\">jŠebiʿith 6,1, 36ᵈ</a>₆ דריש דיין ספר חזן.",
+   "page": 338
+  },
+  {
+   "marker": "^{26})",
+   "text": "עיר <a r=\"Sanhedrin 17b\">bSanh 17ᵇ</a> (s. A. 20), עיירות und קרייתא s. A. 17 und 18. RJuda II. sagte: כל עיר שאין בה תינוקות של בית רבן מחריבין [bezw. מחרימין] אותה <a r=\"Shabbat 119b\">bSabb 119ᵇ</a>. Bei RChijja (A. 21) lautet der Ausdruck וסליקנא למתא דלית בה מקרי דרדקי. Vgl. סופר מתא <a r=\"Bava Batra 21a\">bBb 21ᵃ</a>.",
+   "page": 338
+  },
+  {
+   "marker": "^{27})",
+   "text": "<a r=\"Vayikra Rabbah 30:1\">Lev R 30</a> Anf., s. <abbr t=\"W. BACHER, Die Agada der palästinensischen Amoräer, Straßburg 1892—1899\">BACHER, Ag. der pal. Am.</abbr> 3,598 A. 2.",
+   "page": 338
+  },
+  {
+   "marker": "^{28})",
+   "text": "<a r=\"Mishnah Nedarim 4:3\">MNedar 4,3</a>, <a r=\"Kiddushin 29b\">bḲidd 29ᵇ</a>. Vgl. WEINBERG in <abbr t=\"Monatsschrift für Geschichte und Wissenschaft des Judentums\">MGWJ</abbr> 41,675.",
+   "page": 338
+  },
+  {
+   "marker": "^{29})",
+   "text": "<a r=\"Vayikra Rabbah 27:2\">Lev R 27,2</a> זה רווק הדר במדינה ונותן שכר סופרים ומשנים (zu רווק s. <abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 4,436), Tanch ʾEmōr 10. Die Worte הדר במדינה oder השרוי במד׳ sind übrigens gedankenlos aus <a r=\"Pesachim 113a\">bPesach 113ᵇ</a> herübergenommen; so schon רד״ל, vgl. jetzt meine Ausführungen in העתיד 3,10. סופרים s. auch A. 125. Im Namen des Chanina, des Schulmeisters, zeigt es sich, daß ספרא und קרא = Bibelleser identisch; s. <abbr t=\"W. BACHER, Die Agada der palästinensischen Amoräer, Straßburg 1892—1899\">BACHER, Ag. der pal. Am.</abbr> 3,557.",
+   "page": 338
+  },
+  {
+   "marker": "^{30})",
+   "text": "<a r=\"Ketubot 111b\">bKethub 111ᵇ</a> Familie des Reš Laḳiš. Ib. 5ᵃ משדכין . . . ללמדו ספר; gleicher Gesichtspunkt ללמדו אומנות ib.",
+   "page": 338
+  },
+  {
+   "marker": "^{31})",
+   "text": "Folgt aus der Zusammenstellung des Lehrers mit Arzt, Handwerker und Weber in Bar <a r=\"Bava Batra 21a\">bBb 21ᵃ</a> (s. A. 43), so daß der Lehrer ebensowenig von einem Kunden lebt wie jene. Der Sklave der Römer unterrichtet neben den Kindern seines Herrn auch fremde Kinder im Hause seines Herrn und bekommt dafür gezahlt, <abbr t=\"J. MARQUARDT, Das Privatleben der Römer, 2. Aufl., Leipz. 1886\">MARQ. Pl.</abbr>² 92.",
+   "page": 338
+  },
+  {
+   "marker": "^{32})",
+   "text": "<a r=\"Bava Batra 21b\">bBb 21ᵇ</a>; ib. 22ᵃ oben קנאת סופרים תרבה חכמה.",
+   "page": 338
+  },
+  {
+   "marker": "^{33})",
+   "text": "Folgt aus den Stellen in A. 30; <a r=\"Ketubot 50a\">bKethub 50ᵃ</a>.",
+   "page": 338
+  },
+  {
+   "marker": "^{34})",
+   "text": "כל הלומד תורה מרב אחד „wer bloß von einem Lehrer lernt, sieht nimmer ein Zeichen des Segens“, <a r=\"Avodah Zarah 19a\">bAz 19ᵃ</a>. Das wird ib. dahin beschränkt, daß dies nur für die Logik (Diskussion, סברא) gilt, nicht aber für die Überlieferung des Lehrsatzes (גמרא), die man besser bei éinem Lehrer lernt, damit die Ausdrucksweise (לישן) keine verschiedene sei. Vgl. A. 132. Die Leute von Galiläa, so heißt es (<a r=\"Eruvin 53a\">bʿErub 53ᵃ</a>), lernten von vielen Lehrern, und so behielten sie ihre Thora nicht.",
+   "page": 338
+  },
+  {
+   "marker": "^{35})",
+   "text": "<a r=\"Bava Batra 21a\">bBb 21ᵃ</a> ואי מפסק נהרא כו׳ (spielt in Babylonien, wo נהרא = Kanal); ib. wenn eine Brücke (תיתורא) da ist, läßt man die Kinder hinübergehen, nicht aber auf einem darübergelegten Brett (גמלא).",
+   "page": 338
+  },
+  {
+   "marker": "^{36})",
+   "text": "[p. 339] <a r=\"Bava Batra 21a\">bBb 21ᵃ</a> Raba: לא ממטינן ינוקא ממתא למתא.",
+   "page": 339
+  }
+ ],
+ "meta": {
+  "sections": "282-284"
+ }
+}

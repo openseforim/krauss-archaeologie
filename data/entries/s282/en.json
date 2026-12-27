@@ -1,0 +1,619 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "sec": 282,
+   "page": 199,
+   "para": 1,
+   "text": "<b>XII. School.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "Literature: J. Simon, <i>L’Éducation et l’instruction des enfants chez les anciens Juifs</i>, 3rd ed., Leipzig 1879. B. Strassburger, <i>Geschichte der Erziehung und des Unterrichts bei den Israeliten</i>, Stuttgart 1885. M. Duschak, <i>Schulgesetzgebung und Methodik der alten Israeliten</i>, Vienna 1872. S. Marcus, <i>Die Pädagogik des isr. Volkes</i>, 2 parts, Vienna 1877. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "The following deal specifically with the talmudic period: S. R. Hirsch, <i>Aus dem rabbinischen Schulleben</i>, Frankfurt a. M. 1871. E. Rosenberg, <i>Die jüd. Volksschule im Zeitalter der Tradition</i>, Budapest 1890 (in Hungarian, offprint from <i>Magyar Zsidó Szemle</i>, vol. 7)."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "W. Bacher, <i>Das altjüd. Schulwesen</i>, in <i>Jahrb. für j. Gesch. u. Lit.</i>, vol. 6, 1903. J. Lewit, <i>Darstellung der theoret. und prakt. Pädagogik im jüd. Altertume</i>, Berlin 1896. J. Weissberg, התלמוד והחנוך [The Talmud and Education], in האסיף [<i>Ha-Asif</i>] 2, pp. 343 f. S. Frankfurter, <i>Das altjüd. Erziehungs- und Unterrichtswesen im Lichte moderner Bestrebungen</i>, Vienna 1910. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "Our task is to describe the <b>external</b> character of the school, not its educational side. For this the following are more useful: Schürer, <i>Gesch. d. j. Volkes im Zeitalter J. Chr.</i>, vol. II, pp. 421–426 in the 3rd ed., pp. 491–497 in the 4th ed. (where older literature is also listed)."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "M. Weinberg, <i>Organisation der Schule</i>, in <i>MGWJ</i> 41, pp. 675–678 (see already p. 1 above). —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "General: Marquardt, <i>Das Privatleben der Römer</i>, 2nd ed., pp. 92–114. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "K. Raumer, <i>Geschichte der Pädagogik</i>, 3rd ed., Stuttgart 1857–1861."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 2,
+   "text": "Schmid, <i>Encyclopädie des gesamt. Erziehungs- und Unterrichtswesens</i>, 2nd ed., Gotha and Leipzig 1876–1887."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 3,
+   "text": "<b>A. Schools.</b> 282. History of the school. 283. The spread of schools. 284. The upkeep of schools. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 3,
+   "text": "<b>B. The house of study.</b> 285. The building. 286. The furnishing. 287. School equipment. 288. Lighting. 289. The seating. 290. The pay of the teachers. —"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 3,
+   "text": "<b>C. Teaching.</b> 291. School attendance. 292. Holidays. 293. The teacher. 294. The pupil. 295. The treatment of teachers and pupils. 296. Reading aloud. 297. Habituation. 298. The subjects taught. 299. The course of instruction. 300. The level of education."
+  },
+  {
+   "type": "heading",
+   "sec": 282,
+   "page": 199,
+   "para": 4,
+   "text": "<b>A. Schools.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 5,
+   "text": "<b>282.</b> <b>History of the school.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 199,
+   "para": 5,
+   "text": "There was instruction in Israel at all times^{1}), for the Bible itself repeatedly makes it the father's duty [p. 200] to instruct his son in the Torah^{2}), and according to the testimony of the rabbis this was in fact done^{3})."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 5,
+   "text": "Sometimes it was the grandfather who gave the instruction at home^{4})."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 5,
+   "text": "But in the period that concerns us the community too provided for the instruction of the young."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 6,
+   "text": "According to the hints of tradition, which can admittedly be used only with caution, the founding of the schools went through three phases."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 6,
+   "text": "In the spirit of that tradition Ezra (cf. p. 136 above) must count as the first to give the school system a powerful impulse. The reason is not so much the passage in the Babylonian Talmud, which must be considered apocryphal, that Ezra encouraged rivalry by ordaining that one schoolteacher (סופר [lit. scribe], cf. p. 167) should be appointed (הושיב) beside another^{5}). It lies rather in the many passages on teaching and learning in the biblical book of Chronicles, which is roughly contemporary with Ezra and in which, among other things, the word for “pupil” (תלמיד) that later became so familiar is found^{6}), and above all in the saying ascribed to the men of the Great Assembly, whose time reaches back into the same period: “Raise up many pupils!”^{7})"
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 6,
+   "text": "Knowledge of law and religion can be seen to spread more and more throughout this epoch, and the instruction of the young was the best way to achieve this."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "But this was still a long way from an organized school."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "The founding of the public schools is in fact placed in a later period. On this we have the following report from the mouth of the great teacher Rav (3rd century): At first everyone was taught (לִמֵּד) by his father; whoever had no father simply learned (לָמַד) nothing."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "Later it was ordained (התקין) that teachers of children (מלמדי תינוקות) should be appointed (הושיב, see above) in Jerusalem; but there was still the drawback that a boy who had a father was brought to Jerusalem and taught, while the fatherless boy remained without instruction."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "It was therefore ordained that teachers should be appointed in every district (פלך), and pupils were brought in (הכניס) to them at the age of 16 or 17."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "It then turned out that a pupil with whom the teacher was angry would spurn him (הבעיט, cf. בעט, p. 12 above) and walk out."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 200,
+   "para": 7,
+   "text": "Then came [p. 201] Joshua b. Gamla, who ordained that teachers should be appointed in every town, and the children were brought in to them at the age of 6 or 7^{8})."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 7,
+   "text": "The word used here for “district” is known to us from the memoirs of Nehemiah, and the concept of the “district” belongs to the political picture of the country in the Persian period^{9}). Although the expression lives on in later times as well, this still shows that the founding of schools mentioned here belongs to an earlier time."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 7,
+   "text": "Moreover, Joshua b. Gamla (or Gamliel) was high priest in the years 63–65 CE, at a time, that is, when the flames of war already threatened to break out in the country at any moment, and he does not seem the right person to have carried through a peaceful work of culture. An attractive conjecture therefore proposes to put in his place the name of Joshua <i>b. Peraḥyah</i>, a learned and respected Pharisee who flourished in the time of John Hyrcanus; the school reform reported here would then fall in about the year 130 BCE^{10})."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 8,
+   "text": "A third phase is linked with the name of Shimon ben Shetaḥ, who flourished around 70 BCE and who, as the brother of Queen Salome Alexandra and as the leader of the party of the Pharisees, which had come to power, held considerable power in his hands."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 8,
+   "text": "A sober report in the Yerushalmi says of him that he ordained that the children (תינוקות, see vol. II, p. 22) should go (הלך) to school (בית הספר)^{11}). This agrees with the equally sober report of the Babylonian Talmud that he restored the Torah^{12})."
+  },
+  {
+   "type": "body",
+   "sec": 282,
+   "page": 201,
+   "para": 8,
+   "text": "Some decades later Philo and Josephus^{13}) celebrate Jewish education in eloquent words and paint it in the most brilliant colors, so that a Jewish school system must have existed at least half a century before the catastrophe of Jerusalem."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 201,
+   "para": 9,
+   "text": "<b>283.</b> <b>The spread of schools.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 201,
+   "para": 9,
+   "text": "From this time on we have some data that allow us, if not to determine, at least to sense how widely schools had spread in Palestine."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 201,
+   "para": 9,
+   "text": "At the time when Vespasian destroyed the city of Jerusalem, there are said to have been 480 synagogues in it, each of them connected with a school (בית ספר, cf. above) for the Bible and with a house of study (בית תלמוד) for the Mishnah^{14})."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "[p. 202] This claim is meant to illustrate the size of Jerusalem and the number of its people: how large and populous the city must have been, if 480 schools were needed to provide elementary and higher instruction in it!"
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "For that very reason it was a populous (Aramaic מרבבתא) and joyful (חדיתא) city^{15})."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "It is not hard to conclude from this that in other towns too a number of schools arose, in proportion to the population, and that, after the lovely image of the prophet (Zechariah 8:5), the happiness of the town was seen in the merry bustle of its crowds of children."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "In just the same way the size of Betar, the last refuge in the second ill-fated war, is illustrated by the claim that there were 400 synagogues there, each with 400 teachers, and each teacher with 400 children^{16})."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "Shortly after the fall of Betar we hear that localities (עיירות) had vanished from the soil of Palestine as a punishment for not having paid the teachers of Bible and Mishnah generously^{17}); soon afterward teachers of Bible and Mishnah are officially installed in rural communities (Aramaic קרייתא)^{18}). Now the localities and rural communities so named are, at least in comparison with the towns, quite small settlements^{19}); and if even they had teachers of both kinds, the school must have been extraordinarily widespread in the centuries in question."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "A scholar was not supposed to live in a town (עיר) in which no schoolteacher was to be found^{20})."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "It must be said that this statement and the earlier one also imply that there were still localities, and even towns, in which no provision had been made for a school."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "The same may be inferred from what R. Ḥiyya did."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "From the hides of deer that he had hunted himself he made parchment, on which he wrote the five books of Moses in scrolls. Then he taught one book to each of five boys, and each of them was to teach what he had learned to the other four children. In higher instruction he proceeded in the same way with six boys, whom he taught the six orders of the Mishnah."
+  },
+  {
+   "type": "body",
+   "sec": 283,
+   "page": 202,
+   "para": 9,
+   "text": "His services to the instruction of the young earned him the enthusiastic praise of the patriarch^{21})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 202,
+   "para": 10,
+   "text": "<b>284.</b> <b>The upkeep of schools.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 202,
+   "para": 10,
+   "text": "The patriarchs are so prominent in school affairs [p. 203] that we can see that part of the cost of maintaining the schools was borne by them."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 10,
+   "text": "In the house of the patriarch R. Shimon b. Gamliel{tn:a} 500 youths had studied Torah and another 500 youths Greek “wisdom” (that is, literature)^{22})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 10,
+   "text": "The people of Simonias had turned to the patriarch R. Judah I when they needed a man who would be preacher, judge, synagogue overseer and schoolteacher for them all in one person^{23})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 10,
+   "text": "His grandson, R. Judah II, entrusted three eminent teachers with the supervision of the instruction of the young in the rural communities of Palestine. On this tour of inspection they came to a rural community that could present field guards to them, but no teachers; whereupon they pointed out to the simple people that the true guardians of a locality are not those men but the teachers of Bible and Mishnah^{24})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 10,
+   "text": "The union of several offices in one hand, as in Simonias, is also found, by the way, in Bostra, where the teacher was appointed on the recommendation of R. Shimon b. Lakish^{25})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 11,
+   "text": "Yet, as this very incident shows, it was basically the business of the local community to appoint a teacher."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 11,
+   "text": "The demand to appoint a teacher is also always addressed to the town, the village, the rural community and so on, and it is they who are threatened with the penalties and warned of the evil consequences if they fail in this duty^{26})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 11,
+   "text": "The money for the community school, unlike the money for the poor (p. 67 above), could also be collected by compulsion^{27}). It appears that all the householders of the place who sent their children to school had to contribute to its cost^{28}); nothing is said in this connection of childless families, in any case a rarity in Jewish circles, or of fathers whose children had already outgrown school."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 11,
+   "text": "There is repeated praise, however, for the old bachelor (רַוָּק, see vol. II, p. 25) who, although the benefits of the school do not touch him, contributes of his own free will to the salary of the teachers of Bible and Mishnah^{29})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 203,
+   "para": 12,
+   "text": "Well-to-do families probably also kept a private tutor of their own, with whom the terms of the instruction were agreed (שִׁדֵּךְ) beforehand, an arrangement which, because of the importance [p. 204] of the matter, was permitted even on the Sabbath^{30}); and two or three families were probably also free to join together for this purpose^{31})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "Since the ancients regarded the teacher's profession too as a trade like any other (cf. vol. II, p. 252), the founding of a school was really a private enterprise on the teacher's part."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "Private schools beside community schools were not unwelcome, for, it was said, “the rivalry (קנאה) of teachers serves to increase wisdom”^{32}); and in the same way several teachers could set up in business in one place^{33})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "Provision was made for the possibility of going from one teacher to another in one and the same place, and for educational reasons this was even desirable^{34})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "If the place was divided by a river or a canal, the safety of the children required that they should not have to cross the water, but should have a school to go to in each quarter^{35})."
+  },
+  {
+   "type": "body",
+   "sec": 284,
+   "page": 204,
+   "para": 13,
+   "text": "On the other hand it was forbidden, from the time when Joshua b. Gamla organized the school system (p. 201), to let a boy attend the school of another place if his home community had a teacher^{36})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{1})",
+   "text": "Recently A. Klostermann (<i>Schulwesen im alten Israel</i>, Leipzig 1908), in a small but substantial work, has tried to prove from a number of passages in Isaiah, the Proverbs of Solomon and the Psalms that there was already a school system in biblical times, in which writing and reading were taught.",
+   "page": 336
+  },
+  {
+   "marker": "^{2})",
+   "text": "Above all in the passage that belongs to the daily Shema, Deuteronomy 6:7, ושננתם לבניך [and you shall teach them to your children]. An anonymous, and therefore old, passage in <a r=\"Sifrei Devarim 34:4\">Sifre Deuteronomy § 34</a>, p. 74a, remarks on it: “Children” means “pupils”, and just as pupils (תלמידים) are called children, so the teacher (רב) is called father. Cf. Bavli Sanhedrin 19b.",
+   "page": 336
+  },
+  {
+   "marker": "^{3})",
+   "text": "[p. 337] This follows from Bavli Bava Batra 21a, מי שיש לו אב מלמדו תורה [one who has a father is taught Torah by him]. Abaye teaches his son, Bavli Yoma 27a. Esther Rabbah 2:3 (fol. 5a). <a r=\"Pesikta DeRav Kahana 24:11\">Pesikta de-Rav Kahana 163b</a>, אבא מקרא אותי את הפסוק הזה [my father used to have me read this verse]. Bavli Berakhot 21b, כל המלמד לבנו תורה [whoever teaches his son Torah]. Bavli Yoma 86a. The father's duty to teach his son Torah: baraita, Bavli Kiddushin 29a, <a r=\"Jerusalem Talmud Kiddushin 1:7:2\">Yerushalmi Kiddushin 1:7, 61a</a>, line 18, <a r=\"Tosefta Kiddushin (Lieberman) 1:11\">Tosefta Kiddushin 1:11</a>, p. 336, line 6, <a r=\"Midrash Tanchuma, Sh'lach 14:1\">Tanḥuma, <i>Shelaḥ</i> 14</a>, <a r=\"Yalkut Shimoni on Torah 745:2\">Yalkut Shimoni on Numbers, § 745</a>, <a r=\"Kohelet Rabbah 9:9:1\">Ecclesiastes Rabbah 9:10</a>. A man to whom the sages come על עסק מגבת חכמים [on the matter of a collection for the scholars] (cf. p. 69) is just then teaching his son (Esther Rabbah 2:3).{tn:b}",
+   "page": 337
+  },
+  {
+   "marker": "^{4})",
+   "text": "See vol. II, p. 21, with note 204 there. R. Joshua b. Levi takes his little grandson to the synagogue, that is, to school, Bavli Kiddushin 30a. The same rabbi goes through the weekly portion with his grandson, <a r=\"Jerusalem Talmud Shabbat 1:2:4\">Yerushalmi Shabbat 1:1, 3a</a> [print: 3b], line 30.",
+   "page": 337
+  },
+  {
+   "marker": "^{5})",
+   "text": "Bavli Bava Batra 21b, bottom of the page; already marked as apocryphal in the editions.",
+   "page": 337
+  },
+  {
+   "marker": "^{6})",
+   "text": "1 Chronicles 25:8.",
+   "page": 337
+  },
+  {
+   "marker": "^{7})",
+   "text": "<a r=\"Pirkei Avot 1:1\">Mishnah Avot 1:2</a>. For the expression cf. <a r=\"Midrash Mishlei 6:6\">Midrash Proverbs 6:20</a>, אשרי אדם שהוא מעמיד תלמידים שמבקשים עליו רחמים [happy is the man who raises up pupils who pray for mercy on him].",
+   "page": 337
+  },
+  {
+   "marker": "^{8})",
+   "text": "Bavli Bava Batra 21a (<i>Yalkut ha-Makhiri</i> on Isaiah 2:3, p. 22). The words בכל מדינה ומדינה [in every single province] are missing in some manuscripts and quotations and are merely a reminiscence of Esther 8:17, cf. <a r=\"Esther 9:28\">9:28</a>.",
+   "page": 337
+  },
+  {
+   "marker": "^{9})",
+   "text": "Bacher's remark in the <i>Jahrbuch</i> 6, p. 57; against it see my remark in <i>REJ</i> 56, p. 31.",
+   "page": 337
+  },
+  {
+   "marker": "^{10})",
+   "text": "Bacher's conjecture, loc. cit. Derenbourg, <i>Essai</i>, pp. 248 f., also raised doubts about Joshua b. Gamla; but see Simon, <i>L’Éducation</i>, pp. 30 f.",
+   "page": 337
+  },
+  {
+   "marker": "^{11})",
+   "text": "<a r=\"Jerusalem Talmud Ketubot 8:11:5\">Yerushalmi Ketubot 8:11, 32c</a>, line 4. Schürer, vol. II, 4th ed., p. 493, thinks on the contrary that this “later legend” “does not mean much”, since Shimon b. Shetaḥ is in general the point to which all sorts of legends attach themselves.",
+   "page": 337
+  },
+  {
+   "marker": "^{12})",
+   "text": "Bavli Kiddushin 66a, והחזיר את התורה ליושנה [and he restored the Torah to its former state] (in the continuation of the eminently historical passage about King Yannai).",
+   "page": 337
+  },
+  {
+   "marker": "^{13})",
+   "text": "Collected in Schürer, loc. cit.",
+   "page": 337
+  },
+  {
+   "marker": "^{14})",
+   "text": "A saying of R. Pinḥas in the name of R. Hoshaya (Palestine, about 220) on קריה נאמנה [faithful city], Isaiah 1:21 (before it, anonymously: קרתא חדתא ק׳ מרבבתא [a joyful city, a populous city]), in <a r=\"Pesikta DeRav Kahana 15:7\">Pesikta de-Rav Kahana 121b</a>. The same saying (but without the connection with Isaiah 1:21) in <a r=\"Jerusalem Talmud Ketubot 13:1:2\">Yerushalmi Ketubot 13:1, 35c</a>, line 62 (for 460 read 480), <a r=\"Jerusalem Talmud Megillah 3:1:4\">Yerushalmi Megillah 3:1, 73d</a>, line 33, <a r=\"Eikhah Rabbah, Petichta 12\">Lamentations Rabbah, proem 12</a>, and <a r=\"Eikhah Rabbah 2:4\">ibid. on 2:5</a>; cf. <a r=\"Yalkut Shimoni on Nach 390:1\">Yalkut Shimoni on Isaiah, § 256</a>. Bavli Ketubot 105a gives the number 390 [394 in our editions]; there too the synagogues are called בתי כניסיות, but the elementary schools are called בתי סופרים [houses of schoolteachers] (instead of בית ספר), and the higher ones בתי מדרשות [houses of study] (instead of בית תלמוד). Quite different is a late passage in <a r=\"Midrash Tanchuma, Korach 12:1\">Tanḥuma, <i>Koraḥ</i> 12</a>: eighty houses of study (בתי מדרשות), corresponding to the word פתחיה [Petaḥyah] (if יה is taken off, that would be 488, so that this number somehow appears there too). Aramaic בית ספרא [school], Leviticus Rabbah 9:3 (cf. note 38).",
+   "page": 337
+  },
+  {
+   "marker": "^{15})",
+   "text": "In the dispute over this passage between Wellesz, Bacher and A. Perls I agree with the last (<i>Magyar Zsidó Szemle</i> 28, pp. 138 f.; <i>REJ</i> 62, pp. 236 f.), since he points out that מרבבתא and חדיתא (see the previous note, where חדתא is slightly corrupted) recur in <a r=\"Eikhah Rabbah, Petichta 24\">Lamentations Rabbah, proem 24</a>, on Isaiah 22:2: עיר הומיה קרתא מרבבתא [a tumultuous city: a populous city] and קריה עליזה קרתא חדיתא [an exultant city: a joyful city]. Cf. p. 108 above.",
+   "page": 337
+  },
+  {
+   "marker": "^{16})",
+   "text": "Bavli Gittin 58a. In <a r=\"Jerusalem Talmud Taanit 4:5:13\">Yerushalmi Taanit 4:8, 69a</a>, line 13, and in Lamentations Rabbah <a r=\"Eikhah Rabbah 2:4\">on 2:2</a> and <a r=\"Eikhah Rabbah 3:17\">on 3:51</a> the number is 500.",
+   "page": 337
+  },
+  {
+   "marker": "^{17})",
+   "text": "[p. 338] R. Shimon b. Yoḥai in <a r=\"Jerusalem Talmud Chagigah 1:7:2\">Yerushalmi Chagigah 1:7, 76c</a>, line 28, and <a r=\"Pesikta DeRav Kahana 15:5\">Pesikta de-Rav Kahana 120b</a>: עיירות. <a r=\"Eikhah Rabbah, Petichta 2\">Lamentations Rabbah, proem 2</a>.",
+   "page": 338
+  },
+  {
+   "marker": "^{18})",
+   "text": "Yerushalmi and Pesikta de-Rav Kahana, ibid., קרייתא. The expression קרייתא means rural communities; see my discussion in העתיד [<i>He-Atid</i>] 3, p. 25.",
+   "page": 338
+  },
+  {
+   "marker": "^{19})",
+   "text": "See my evidence in העתיד, vol. 3, pp. 4 f.",
+   "page": 338
+  },
+  {
+   "marker": "^{20})",
+   "text": "Bavli Sanhedrin 17b.",
+   "page": 338
+  },
+  {
+   "marker": "^{21})",
+   "text": "Bavli Ketubot 103b, Bava Metzia 85b.",
+   "page": 338
+  },
+  {
+   "marker": "^{22})",
+   "text": "Baraita, Bavli Bava Kamma 83a, Sotah 49b [print: Shabbat 49b]. On the subject of “Greek” in education see Joel, <i>Blicke in die Religionsgesch.</i>, vol. I, pp. 6–42, and Frankfurter, loc. cit., p. 20.",
+   "page": 338
+  },
+  {
+   "marker": "^{23})",
+   "text": "<a r=\"Jerusalem Talmud Yevamot 12:6:6\">Yerushalmi Yevamot 12</a>, near the end, 13a, line 15, Genesis Rabbah 81:2, <a r=\"Midrash Tanchuma Buber, Tzav 7:1\">Tanḥuma [ed. Buber], <i>Tzav</i> (צו) 7</a>, <a r=\"Yalkut Shimoni on Nach 964:1\">Yalkut Shimoni, Proverbs § 964</a>. On סימוניא [Simonias] see <i>Lehnwörter</i>, vol. II, p. 384.",
+   "page": 338
+  },
+  {
+   "marker": "^{24})",
+   "text": "The same passages as in note 17. The expression נטורי קרתא [guards of the town] was chosen because of ריש מטרתא [head of the watch], ibid., guards at prominent points in the fields of the locality, Hebrew משמרה = שומרה [watchman's hut] (see vol. I, p. 8).",
+   "page": 338
+  },
+  {
+   "marker": "^{25})",
+   "text": "<a r=\"Jerusalem Talmud Sheviit 6:1:19\">Yerushalmi Sheviit 6:1, 36d</a>, line 6, דריש דיין ספר חזן [preacher, judge, schoolteacher, synagogue overseer].",
+   "page": 338
+  },
+  {
+   "marker": "^{26})",
+   "text": "עיר, Bavli Sanhedrin 17b (see note 20); for עיירות and קרייתא see notes 17 and 18. R. Judah II said: כל עיר שאין בה תינוקות של בית רבן מחריבין [or מחרימין] אותה [any town in which there are no schoolchildren is destroyed (or: put under the ban)], Bavli Shabbat 119b. In the case of R. Ḥiyya (note 21) the expression is וסליקנא למתא דלית בה מקרי דרדקי [and I go up to a town in which there is no teacher of children]. Cf. סופר מתא [the town's schoolteacher], Bavli Bava Batra 21a.",
+   "page": 338
+  },
+  {
+   "marker": "^{27})",
+   "text": "<a r=\"Vayikra Rabbah 30:1\">Leviticus Rabbah 30</a>, beginning; see Bacher, <i>Die Agada der palästinensischen Amoräer</i>, vol. III, p. 598, note 2.",
+   "page": 338
+  },
+  {
+   "marker": "^{28})",
+   "text": "Mishnah Nedarim 4:3, Bavli Kiddushin 29b. Cf. Weinberg in <i>MGWJ</i> 41, p. 675.",
+   "page": 338
+  },
+  {
+   "marker": "^{29})",
+   "text": "Leviticus Rabbah 27:2, זה רווק הדר במדינה ונותן שכר סופרים ומשנים [this is a bachelor who lives in a city and pays the wages of the teachers of Bible and Mishnah] (on רווק see Levy, vol. IV, p. 436), <a r=\"Midrash Tanchuma Buber, Emor 10:1\">Tanḥuma [ed. Buber], <i>Emor</i> 10</a>. The words הדר במדינה or השרוי במד׳ [who lives in a city], by the way, were taken over thoughtlessly from Bavli Pesachim 113a [print: 113b]; so already R. David Luria (רד״ל); cf. now my discussion in העתיד 3, p. 10. On סופרים see also note 125. The name of Ḥanina the schoolmaster shows that ספרא and קרא = Bible reader are identical; see Bacher, <i>Die Agada der palästinensischen Amoräer</i>, vol. III, p. 557.",
+   "page": 338
+  },
+  {
+   "marker": "^{30})",
+   "text": "Bavli Ketubot 111b, the family of Resh Lakish. <a r=\"Ketubot 5a\">Ibid. 5a</a>, משדכין . . . ללמדו ספר [arrangements may be made . . . to teach him Scripture]; ללמדו אומנות [to teach him a trade], ibid., is treated in the same way.",
+   "page": 338
+  },
+  {
+   "marker": "^{31})",
+   "text": "This follows from the baraita in Bavli Bava Batra 21a (see note 43), which groups the teacher with the doctor, the craftsman and the weaver, so that the teacher no more lives from a single customer than they do. Among the Romans the slave teaches, besides his master's children, other children too in his master's house and is paid for it: Marquardt, <i>Privatleben</i>, 2nd ed., p. 92.",
+   "page": 338
+  },
+  {
+   "marker": "^{32})",
+   "text": "Bavli Bava Batra 21b; <a r=\"Bava Batra 22a\">ibid. 22a</a>, top of the page, קנאת סופרים תרבה חכמה [the rivalry of teachers increases wisdom].",
+   "page": 338
+  },
+  {
+   "marker": "^{33})",
+   "text": "This follows from the passages in note 30; Bavli Ketubot 50a.",
+   "page": 338
+  },
+  {
+   "marker": "^{34})",
+   "text": "כל הלומד תורה מרב אחד “whoever learns from only one teacher never sees a sign of blessing”, Bavli Avodah Zarah 19a. This is limited there: it applies only to logic (discussion, סברא), but not to the transmission of the traditional teaching (גמרא), which is better learned from <i>one</i> teacher, so that the wording (לישן) does not vary. Cf. note 132. The people of Galilee, it is said (Bavli Eruvin 53a), learned from many teachers, and so they did not retain their Torah.",
+   "page": 338
+  },
+  {
+   "marker": "^{35})",
+   "text": "Bavli Bava Batra 21a, ואי מפסק נהרא כו׳ [but if a river lies between, etc.] (this is set in Babylonia, where נהרא = canal); ibid.: if there is a bridge (תיתורא), the children are allowed to go across, but not on a plank laid over the water (גמלא).",
+   "page": 338
+  },
+  {
+   "marker": "^{36})",
+   "text": "[p. 339] Bavli Bava Batra 21a, Rava: לא ממטינן ינוקא ממתא למתא [a child is not taken from one town to another].",
+   "page": 339
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In the Talmud the patriarch himself says this of his father's house (Bavli Sotah 49b and Bava Kamma 83a)."
+  },
+  {
+   "id": "b",
+   "text": "In Esther Rabbah 2:3 as printed today, the sages overhear the son asking his father what they will eat that day; nothing is said of teaching."
+  }
+ ],
+ "meta": {
+  "sections": "282-284"
+ }
+}

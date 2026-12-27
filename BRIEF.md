@@ -468,3 +468,4 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - For a rare Aramaic phrase, open Levy before you write the gloss.
 - קפדן "irascible man", ערקתא / רצועה "strap", Synode von Uscha "synod of Usha". Asheri = Rosh.
 - Berurja "Beruriah", REl. Wilna "R. Elijah of Vilna", Oinomaos "Oenomaus of Gadara". Yerushalmi Horayot 3:8, 48b = 3:4:10. Pesikta 121a = Pesikta DeRav Kahana 15:5; 90a = 11:16.
+- One note can have איינים and אייניס (note 96): compare each occurrence on the scan; no "all": true for final mem / samekh.

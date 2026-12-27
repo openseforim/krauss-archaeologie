@@ -9502,5 +9502,29 @@
  {"note": 66, "from": "r=\"Tosefta Bava Metzia 1:13\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 1:13\"", "why": "by the sense"},
  {"note": 67, "from": "r=\"Mishnah Bava Batra 9:8\"", "to": "r=\"Mishnah Bava Batra 10:8\"", "why": "by the sense"},
  {"note": 68, "from": "r=\"Sotah 27b\"", "to": "r=\"Sotah 37b\"", "why": "by the sense"}
+],
+"282-284": [
+ {"para": 5, "from": "[p. 200] Sohn in der Lehre zu", "to": "Sohn in der Lehre [p. 200] zu", "why": "read on the scan"},
+ {"para": 9, "from": "מְרבבתא", "to": "מרבבתא", "why": "read on the scan"},
+ {"para": 9, "from": "קִרייתא", "to": "קרייתא", "why": "read on the scan"},
+ {"para": 11, "from": "רֵיקָן", "to": "רַוָּק", "why": "read on the scan"},
+ {"note": 2, "from": "Šemaʿ", "to": "Šĕmaʿ", "why": "read on the scan"},
+ {"note": 3, "from": "r=\"Jerusalem Talmud Kiddushin 1:7\"", "to": "r=\"Jerusalem Talmud Kiddushin 1:7:2\"", "why": "by the sense"},
+ {"note": 3, "from": "r=\"Tosefta Kiddushin 1:11\"", "to": "r=\"Tosefta Kiddushin (Lieberman) 1:11\"", "why": "by the sense"},
+ {"note": 4, "from": "r=\"Jerusalem Talmud Shabbat 1:1\"", "to": "r=\"Jerusalem Talmud Shabbat 1:2:4\"", "why": "by the sense"},
+ {"note": 7, "from": "r=\"Pirkei Avot 1:2\"", "to": "r=\"Pirkei Avot 1:1\"", "why": "by the sense"},
+ {"note": 7, "from": "r=\"Proverbs 6:20\"", "to": "r=\"Midrash Mishlei 6:6\"", "why": "by the sense"},
+ {"note": 11, "from": "r=\"Jerusalem Talmud Ketubot 8:11:4\"", "to": "r=\"Jerusalem Talmud Ketubot 8:11:5\"", "why": "by the sense"},
+ {"note": 14, "from": "r=\"Jerusalem Talmud Ketubot 13:1:1\"", "to": "r=\"Jerusalem Talmud Ketubot 13:1:2\"", "why": "by the sense"},
+ {"note": 14, "from": "r=\"Jerusalem Talmud Megillah 3:1:2\"", "to": "r=\"Jerusalem Talmud Megillah 3:1:4\"", "why": "by the sense"},
+ {"note": 16, "from": "r=\"Jerusalem Talmud Taanit 4:8\"", "to": "r=\"Jerusalem Talmud Taanit 4:5:13\"", "why": "by the sense"},
+ {"note": 17, "from": "r=\"Jerusalem Talmud Chagigah 1:7\"", "to": "r=\"Jerusalem Talmud Chagigah 1:7:2\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Shabbat 49b\"", "to": "r=\"Sotah 49b\"", "why": "by the sense"},
+ {"note": 25, "from": "r=\"Jerusalem Talmud Sheviit 6:1:18\"", "to": "r=\"Jerusalem Talmud Sheviit 6:1:19\"", "why": "by the sense"},
+ {"note": 27, "from": "r=\"Vayikra Rabbah 30\"", "to": "r=\"Vayikra Rabbah 30:1\"", "why": "by the sense"},
+ {"note": 29, "from": "r=\"Pesachim 113b\"", "to": "r=\"Pesachim 113a\"", "why": "by the sense"},
+ {"note": 3, "from": "Folgt aus <a r=\"Bava Batra 21a\">bBb", "to": "[p. 337] Folgt aus <a r=\"Bava Batra 21a\">bBb", "why": "read on the scan"},
+ {"note": 17, "from": "RSim. bJochai in", "to": "[p. 338] RSim. bJochai in", "why": "read on the scan"},
+ {"note": 36, "from": "<a r=\"Bava Batra 21a\">bBb 21ᵃ</a> Raba", "to": "[p. 339] <a r=\"Bava Batra 21a\">bBb 21ᵃ</a> Raba", "why": "read on the scan"}
 ]
 }
