@@ -463,3 +463,8 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - "unten" after a leaf is "bottom of the page", never "below". The gloss of a loanword: Lehnwörter, vol. II. Teachers (§§ 288-290): <i>ḥazzan</i>, "compensation for loss of time", "division of the verses", "communal burdens". Yalkut Isaiah § 355 = Yalkut Shimoni on Nach 495:4.
 - Rod of a scroll (עמוד) "roller". מחי ליה על מוחא "refuted it". A page mark goes before the first word of the page.
 - קנאת סופרים "the rivalry of teachers" (§ 282), of scholars § 191 (Schriftgelehrte). Look for a missing [p. N] where a page of notes begins with a new note.
+- Teaching (§§ 291-293): Schulbesuch "school attendance", Ferien "holidays", Zuchtriemen "strap", מנודה "cast out", מוחרם "under the full ban", Vielwisser "man of wide knowledge". RN = Nathan of Rome.
+- Look up the back-references of Krauss ("Bd. I, S. 186") for the settled term. כפה של זקנה "old woman's headcloth".
+- For a rare Aramaic phrase, open Levy before you write the gloss.
+- קפדן "irascible man", ערקתא / רצועה "strap", Synode von Uscha "synod of Usha". Asheri = Rosh.
+- Berurja "Beruriah", REl. Wilna "R. Elijah of Vilna", Oinomaos "Oenomaus of Gadara". Yerushalmi Horayot 3:8, 48b = 3:4:10. Pesikta 121a = Pesikta DeRav Kahana 15:5; 90a = 11:16.
