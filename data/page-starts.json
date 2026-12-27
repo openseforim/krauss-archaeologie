@@ -1590,7 +1590,7 @@
  {"vol": 3, "page": 149, "in": "text", "sec": 263, "words": "geschnitten werden konnt"},
  {"vol": 3, "page": 150, "in": "text", "sec": 263, "words": "zurücklassenden Schreibm"},
  {"vol": 3, "page": 151, "in": "text", "sec": 263, "words": "Kupfervitriol im rabbini"},
- {"vol": 3, "page": 152, "in": "text", "sec": 263, "words": "In babylonischen Schulen"},
+ {"vol": 3, "page": 152, "in": "text", "sec": 263, "words": "In babylonischen Schulen", "join": true},
  {"vol": 3, "page": 153, "in": "text", "sec": 263, "words": "Art bekundete, so schwie"},
  {"vol": 3, "page": 154, "in": "text", "sec": 264, "words": "„eingeätzte Inschrift“ h"},
  {"vol": 3, "page": 155, "in": "text", "sec": 264, "words": "usw. auch als dasjenige "},

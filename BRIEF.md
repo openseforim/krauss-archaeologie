@@ -447,3 +447,11 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Writing materials (§ 262): Schreibtafel "writing tablet", פינקס "wax tablet", דף "board, leaf", <i>neyar</i>, <i>charta</i>, <i>diphthera</i>, סירוגין "abbreviated text", כתב מפרש "distinct writing", Stirnblech "forehead plate". Avot 4:27 = 4:20.
 - Writing tools (§§ 264-265): "stylus", "reed pen", <i>calamus</i>, "inkwell", אולר "penknife", אטבא "clamp", כנה "ruler", פרגול "compasses", Siegelerde "sealing clay".
 - "oben" in a note can mean the main text (the notes stand at the end of the volume): no slip. Compare זיון and זיין on the scan.
+- Shorthand, secret writing (§§ 268-270): Kurzschrift "shorthand", <i>libellarius</i>, <i>sofer</i>, <i>notarikon</i>, <i>gematria</i>, "sigla", "obelus". Yerushalmi Sotah 21d, line 40 = 7:5:2; Megillah 74a, line 50 = 3:2:6.
+- The book (§ 271): Rolle "scroll", Kolumne "column", יריעה "skin", Rand "margin", Leim "glue". Yerushalmi Megillah 71d, line 11 = 1:9:11, line 27 = 1:9:12; Tosefta Eruvin 11 = (Lieberman) 8.
+- Hired scribes (§§ 267-268): Lohnschreiber "hired scribe", סופרים "scholars of Scripture" or <i>soferim</i>, "correctors", "model codex", "scroll of the Temple court", "receipt", "bond of debt".
+- The writing (§ 266): Handzeichen "personal mark", Vorlage "exemplar", תלה "hang above the line", Auspunktierung "deletion by dots", תקון סופרים "correction of the scribes", סימפון "added note", Schuldschein "promissory note". He and ḥet are nearly alike in this type; Krauss often transposes the digits of a leaf.
+- Deeds (§§ 275-276): "promissory note", "receipt", "deed of sale", "deed of gift", "mortgage deed", "power of attorney", <i>prosbol</i>, קיום "validation", תורף "the blank", "guarantor". Mishnah Bava Batra 10:7 in Krauss = 10:4, 10:9 = 10:6.
+- Sefaria's verse count in 1-2 Maccabees differs from the usual one: read the verse before linking.
+- "Rav" (not "Rab") for the Amora. "Men of the Great Assembly" (not "Great Synagogue").
+- Schools (§§ 282 ff.): סופר, ספרא "schoolteacher", Kinderlehrer "teachers of children", Landgemeinde "rural community", Ortschaft "locality", Gemeindeschule "community school". Offices (§ 274): "crier", "herald", "decree".
