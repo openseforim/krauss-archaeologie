@@ -288,3 +288,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - A bare "III A. N" in volume II means chapter III, note N, in volume I.
 - Wedding (§ 121): אפיריון "litter"; עטרה "wreath"; Hochzeitszug "wedding procession"; סבלונות "presents"; קליות "parched ears"; בית חתנות "wedding house"; אירוס "metal bell"; טבלא "drum". Mishnah Sotah 9:17 = 9:14 in Sefaria.
 - If a cited page lacks the name, try a tractate with a similar abbreviation (Berakh / Bekhor). דרכי האמורי "ways of the Amorites".
+- Marriage deed (§§ 122-125): Mitgift "dowry"; Heiratsgut "marriage settlement"; Heiratsurkunde "marriage deed"; מלוג "of usufruct"; צאן ברזל "iron flock"; Rechtsbuch "Syro-Roman lawbook"; גננא "bridal bower"; צניעות "modesty"; Chaberim *ḥaverim*. עדים in Niddah are examination cloths.
+- Search an Aramaic phrase also by single words and in other spellings. If a halakhah number is wrong, test the leaf too.
+- "Sifre Deuteronomy § N", not "Sifrei". Read on past a quoted parable: its application can reverse the sense. Descent: ממזרים "bastards [*mamzerim*]"; חללים "profaned [*ḥalalim*]"; שתוקי "silenced ones"; "Beram".
+- `<a r="plain:...">` gives a reference without a link (for a passage that Sefaria does not have). Test "o. S." in volume II: the page can come later.
