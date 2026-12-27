@@ -811,7 +811,7 @@
  {"vol": 2, "page": 90, "in": "text", "sec": 135, "words": "jeden Augenblick loskauf"},
  {"vol": 2, "page": 91, "in": "text", "sec": 135, "words": "Sklaven nicht zu aliment"},
  {"vol": 2, "page": 92, "in": "text", "sec": 135, "words": "nannte^{624}). Recht bit"},
- {"vol": 2, "page": 93, "in": "text", "sec": 135, "words": "Daß eine Sklavin ihre Fr"},
+ {"vol": 2, "page": 93, "in": "text", "sec": 135, "words": "Daß eine Sklavin ihre Fr", "join": true},
  {"vol": 2, "page": 94, "in": "text", "sec": 135, "words": "nicht Bastarde^{645}). K"},
  {"vol": 2, "page": 95, "in": "text", "sec": 135, "words": "Namen (Hirsch, Hirschkuh"},
  {"vol": 2, "page": 96, "in": "text", "sec": 135, "words": "geschildert, dem Namen n"},

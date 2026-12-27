@@ -306,3 +306,10 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Labor (§§ 136-140): Wirt "farmer" (§ 138: the landowner who works his land), Gutsherr "landowner", Großbauer "large farmer", Hausherr "householder", Kleinpächter "small tenant", Kolone "tenant farmer", קבלן "contractor", Tagelöhner "day laborer", Lohnarbeiter "hired worker", Freibrief "deed of manumission". "bh." = biblical Hebrew.
 - Morgengabe "morning gift"; biblical מהר "bride price"; סבלונות "presents"; Rivalin "rival wife". Look for number ranges in the notes ("351-5") before you report missing notes.
 - "L. LÖW" is Leopold Löw, not Levy (L). An impossible Yerushalmi leaf may be repeated from the neighboring reference.
+- "sehr zahlreich" is no superlative ("in very large numbers"). Read Zuckermandel before a note names only Lieberman.
+- The digital text confuses final pe and qof, and vowel points: check names on the scan.
+- Sefaria's Genesis Rabbah can join sections: read the section before too. If a page seems not to fit, open Rashi and the *Arukh* entry that Krauss cites. "Shekhantziv", "Harpanya".
+- Sklavin "slave woman"; "male and female slaves" only for the pair. Read the passage before you gloss a Hebrew fragment.
+- "corr." before a Hebrew form can mean "corrupted". `corpora\pesikta-buber\buber_page_map.csv` turns Pesikta leaves into sections; test Tosefta words in Zuckermandel at the printed page and line.
+- "16,1" or "17,1" can have lost its last digit: check Zuckermandel's page and line (the PDF shows halakhah numbers that its text file garbles). A page number that does not fit may lack "vol. I": search by subject.
+- Harness (§ 150): קטרב "carriage bar"; אפסר "halter"; טרסקל "nosebag"; מרדעת "coarse blanket"; חבק "girth"; אוכף "packsaddle/saddle"; זוג "bell"; לוגדקוס (λυκαονικός, final samekh).

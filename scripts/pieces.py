@@ -76,7 +76,7 @@ def set_pages(group: list[dict], starts: list[dict], first: int) -> None:
 
 
 SPLIT_NOTES = {"112-113": [("102", "103"), ("114", "115")]}           # section key: (note, the note printed inside it as "[103] ...")
-NOTE_NUMBERS = {(35, 15): "688", (56, 8): "299", (90, 12): "36", (113, 3): "115a", (120, 1): "289"}  # (section, place of the note in it): the right number (698 stood there twice; 399; 63)
+NOTE_NUMBERS = {(35, 15): "688", (56, 8): "299", (90, 12): "36", (113, 3): "115a", (120, 1): "289", (129, 11): "451"}  # (section, place of the note in it): the right number (698 stood there twice; 399; 63)
 
 
 def source(key: str) -> dict:
