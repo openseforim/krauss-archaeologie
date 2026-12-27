@@ -439,3 +439,6 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Script (§ 261): Quadratschrift "square script", althebräisch "Old Hebrew", כתב ליבונאה "brick script", <i>notarikon</i> script, "Cutheans", "phylacteries", "ritual fringes". Tosefta Sanhedrin 4:7 = Sefaria 4:5; Yerushalmi Megillah 1:11 = 1:9:4.
 - Avot 1:13 and 3:9 in Krauss = 1:15 and 3:12. Test Tosefta numbers by the page and line of Zuckermandel.
 - The art of writing (§ 260): "final letters", "little horn" (κεραία), "little thorn" (קוצה), "little crown" (תגא), "calligrapher", "professional scribe", "hired scribe", "court scribe", "stylus" (מכתב); letter names in italics (<i>yod</i>, <i>vav</i>, <i>tsadi</i>). The Ḥagira family.
+- When Krauss translates a source, open it: it can prove a slip.
+- Levy's dictionary of the Targums (corpora\levy-itkin\levy-targumim.dsl) also explains words of the Midrash. Read the end of the leaf before, too, before you call a leaf a slip.
+- פיס and פייס: check on the scan which one the print has.
