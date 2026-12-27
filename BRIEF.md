@@ -380,3 +380,10 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Roads (§§ 209-213): Landstraße "road", in towns "street", אטליז "hostelry", Herberge "inn", בורגנין "forts", Eilboten "couriers", "public domain / private domain", "Ladder of Tyre". Tiberias, Acre, Ecdippa.
 - תמחוי המזנון "large dish with compartments"; Metzen beside סאה "seah measure"; אוגן "rim", Ringwall "ring wall".
 - Lines of Zuckermandel are counted from the margin numerals before a line number is corrected. רעפים "tiles", לבנים "bricks". A word is not left untranslated before Levy and R. Samson of Sens are opened.
+- When a Tosefta reference has page and line, these count more than the halakhah number. A midrash is read to its conclusion.
+- Vessels (§ 203): גיגית "round tub", קדרה "cooking pot", יורה "cauldron", לפס "stewpan", דודא "kettle", קערה "bowl", ספל "basin", לגין and צלוחית "flask", עביט "trough / wine vat".
+- Smith (§ 205): Amboß "anvil", Blasebalg "bellows", Zange "tongs", Schlacke "slag", Luppe "iron bloom", löten "solder", schweißen "weld", Dreifuß "trivet".
+- Bridges and litters (§§ 211-212): Furt "ford", Fähre "ferry", Steg "plank", Sänfte "litter", Tragstuhl "carrying chair", Lehnstuhl "armchair". Yoma 72b in Krauss = 77b, 87b = 87a. Sefaria: Tosefta Parah 9:9 = 9:6; Kelim Metzia 8:3 = 8:1.
+- Tools and weapons (§ 208): Meißel "chisel", Beil "hatchet / ax", Säge "saw", Hobel "plane", צבת "tongs", חולץ "pincers", Streitaxt "battle-ax", Beinschienen "greaves", Panzer "coat of mail". Mishnah Kelim 13:17, 29:14, 29:8 in Krauss = 13:7, 29:7, 29:5; Tosefta Kelim Metzia 3:8, 3:9, 3:12 = 3:6.
+- Travel (§ 209): שיירה "caravan", גייס "raiding band", תרמיל "knapsack", קפנדריא "shortcut / most direct route", דרך רחוקה "distant way". Mishnah Berakhot 9:4 in Krauss = 9:5; Pesachim 9:10 = 9:2.
+- Krauss copies wrong leaves from Levy: open Levy at the cited page. צורף is "refiner" only for "Läuterer", else "goldsmith".
