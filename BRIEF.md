@@ -315,3 +315,17 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Harness (§ 150): קטרב "carriage bar"; אפסר "halter"; טרסקל "nosebag"; מרדעת "coarse blanket"; חבק "girth"; אוכף "packsaddle/saddle"; זוג "bell"; לוגדקוס (λυκαονικός, final samekh).
 - Hebrew items separated by a stop in a German line are read left to right, item by item. Check an unknown כפר as a place name.
 - "Reibwunde" is a chafing sore. ח/ה: check חתול/התול on the scan. A gematria or gloss "in the Talmud" may be in Tosafot.
+- Hunting (§§ 154-157): מדף "drop board"; ביברין "enclosure"; Reuse "fish trap"; Schlagnetz "clap net"; Leimrute "limed twig"; Lockvogel "decoy bird"; "Sea of Tiberias"; "Acre".
+- Stables, dairy, bees (§§ 152-153): רפת "cattle shed"; דיר "fold"; סהר "enclosure"; רבקה "fattening stall"; אבוס "manger" (final samekh); מסו "rennet"; קים "whey"; כוורת "beehive"; נחיל "swarm".
+- Herds, poultry (§§ 154-155): Hirt "herdsman" ("shepherd" with sheep), Leithammel "bellwether", Trift "open pasture", Taubenschlag "dovecote", Hühnersteige "poultry roost", Brieftauben "carrier pigeons", Marder "marten".
+- סימלונין "yoke bars" (Jochstangen). Test whose words a Hebrew phrase after "s. Bert." is. Lamentations Rabbah links have two levels (1:14).
+- Fields (§§ 162-167): חריץ "trench"; נעיצין "ditches"; תל "mound"; מדרגות "terraces"; נקעים "fissures"; סקל "clear away stones"; קוץ "clear of thorns"; Humus "humus". Yerushalmi Shabbat 9d-10a (labors under "plowing") = 7:2:19.
+- Festivals: Wochenfest, Pfingsten "Shavuot"; Laubhüttenfest "Sukkot"; Passah "Passover". Rain: רביעה / Erguß "soaking rain" (first, second, third soaking rain), Berieselung "watering", שטף "rain that rushes over the earth", Frühregen "early rain". A Bavli "parallel" to the Tosefta may lack the quoted term: open it.
+- Land (§§ 158-164): הר "hill country"; שפלה "low hills"; בקעה "valley plain"; טרשים "stony fields"; עידית/בינונית/זיבורית "excellent/medium/poor"; אנטליא "pumping machine"; קילון "well sweep"; "rain-fed field", "irrigated field", "water channel".
+- A bare Hebrew word may be a verb: search its inflected forms before you gloss it. Before a note against Krauss, read the Yerushalmi parallel. Tosefta Demai: match the words, not the number.
+- Manure (§ 165): Dünger "manure"; Mist, Dung "dung"; אשפתות "dung heaps"; Mergel "marl"; Ölschaum "scum of oil"; Häcksel "chaff"; tools after the German: Karst "hoe", Hacke "mattock", Schaufel "shovel", Spaten "spade". Tosefta Avodah Zarah 6 = 7 in Sefaria.
+- Yerushalmi Berakhot 14a (rain) = 9:2:20-24 in Sefaria.
+- Test that a corrected link address exists in the text on disk. "Esth R" can be cited by verse or by section.
+- Before you guess at an impossible leaf, search the other places where Krauss cites it ("bNedar 96b" stands in § 162 and § 182). Vowel points in the digital text can turn a noun into a verb: compare them with the scan.
+- When Sefaria lacks a Tosefta word, search the text of Zuckermandel. חיה beside בהמה is "wild animals".
+- A bare "II A. 59" is "chapter II, note 59".
