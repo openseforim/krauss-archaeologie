@@ -413,3 +413,4 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Greeting, gifts, guests (§§ 237-240): Geselligkeit "sociability", חבר "companion", מכר "acquaintance", Brautgeschenke "bridegroom's presents", Hebe "heave offering", תרמל "bag", אריס "small tenant". Yerushalmi links often need the third number.
 - "[print: ...]" only for a PROVED slip; for another numbering change only the link; for a probable slip "[perhaps a slip for ...]".
 - Meals (§ 241): Morgenbrot / Abendbrot "morning bread" / "evening bread", אסתניס "delicate person" (samekh), Zukost "relish", <i>ariston</i>, <i>prandium</i>, <i>cena</i> stay.
+- "b" after a Yerushalmi reference can mean another tractate (Bava Batra). Printed numbers stay in the German. Search defective spellings before "not found".
