@@ -342,6 +342,7 @@ class Reader:
                            "open": any(p["done"] for p in self.layout if p["chapter"] is c), "sections": sections})
         note = "" if len(self.pages) == len(self.layout) else f"{len(self.pages)} of {len(self.layout)} pages are translated. About {self.percent()}% of the work is done, counted in words."
         contents = re.sub(r'<a href="">(.*?)</a>', r'<span class="todo">\1</span>', toc.render(groups, extras=("Lists", [("abbreviations.html", "Abbreviations and works cited")]), note=note))
+        about = '<p class="about-link"><a href="background.html">Background for the reader →</a></p>\n' if (ROOT / "BACKGROUND.md").exists() else ""
         write("index.html", f"Samuel Krauss, {GERMAN}: German and English", f"""<header class="home">
 <h1>Talmudic Archaeology</h1>
 <p class="title-he src" lang="de">{GERMAN}</p>
@@ -352,7 +353,7 @@ class Reader:
 body, the family, agriculture, crafts, trade, social life, entertainment, books and school. The German text, with Krauss’s notes, stands beside an
 English translation.</p>
 <p>By the same author on this site: <a href="/krauss-lehnwoerter/">Greek and Latin Loanwords in the Talmud, Midrash and Targum</a>.</p>
-{contents}
+{about}{contents}
 <p class="source-attrib">Scans: Internet Archive, <a href="{ITEM.format(vol=1)}">vol. I</a>, <a href="{ITEM.format(vol=2)}">II</a>, <a href="{ITEM.format(vol=3)}">III</a>.
 German text: {ITKIN}.</p>
 </article>
