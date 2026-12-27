@@ -212,7 +212,10 @@
  {"note": 24, "from": "r=\"Job 38:3\"", "to": "r=\"Job 28:3\"", "why": "by the sense"},
  {"note": 28, "from": "r=\"Bava Batra 10b\"", "to": "r=\"Bava Batra 16b\"", "why": "by the sense"},
  {"note": 29, "from": "r=\"Esther Rabbah 1:6\"", "to": "r=\"Esther Rabbah 2:7\"", "why": "by the sense"},
- {"note": 29, "from": "r=\"Jerusalem Talmud Terumot 8:5\"", "to": "r=\"Jerusalem Talmud Terumot 8:3:25\"", "why": "by the sense"}
+ {"note": 29, "from": "r=\"Jerusalem Talmud Terumot 8:5\"", "to": "r=\"Jerusalem Talmud Terumot 8:3:25\"", "why": "by the sense"},
+ {"para": 2, "from": "r=\"Exodus 20:25\"", "to": "r=\"Exodus 20:22\"", "why": "by the sense"},
+ {"note": 15, "from": "r=\"Tamid 36a\"", "to": "r=\"Mishnah Middot 3:4\"", "why": "by the sense"},
+ {"note": 15, "from": "r=\"Exodus 20:25\"", "to": "r=\"Exodus 20:22\"", "why": "by the sense"}
 ],
 "9-10": [
  {"para": 5, "from": "(כְּפִים pl.", "to": "(כָּפִיס pl.", "why": "by the sense"},
@@ -462,7 +465,8 @@
  {"note": 14, "from": "r=\"Tosefta Kelim Bava Kamma 4:18\"", "to": "r=\"Tosefta Kelim Kamma 4:10\"", "why": "by the sense"},
  {"note": 14, "from": "r=\"Ben Sira 22:15\"", "to": "r=\"Ben Sira 22:17\"", "why": "by the sense"},
  {"note": 17, "from": "r=\"Tosefta Oholot 7:4\"", "to": "r=\"Tosefta Oholot 7:3\"", "why": "by the sense"},
- {"note": 17, "from": "הִטֵּהָן", "to": "הִטֹּחָן", "why": "by the sense"}
+ {"note": 17, "from": "הִטֵּהָן", "to": "הִטֹּחָן", "why": "by the sense"},
+ {"note": 14, "from": "<a r=\"Ben Sira 22:17\">Sir 22,15</a>", "to": "Sir 22,15", "why": "by the sense"}
 ],
 "18": [
  {"note": 3, "from": "r=\"Mishnah Oholot 13:3\"", "to": "r=\"Mishnah Oholot 13:2\"", "why": "by the sense"},
@@ -781,7 +785,8 @@
  {"note": 62, "from": "Hai = פרגוד", "to": "Hai = פרכת", "why": "read on the scan"},
  {"note": 62, "from": "סתר (l. סתארה) חיגאן", "to": "חיגאן (l. חיגאב) סתר", "why": "read on the scan"},
  {"note": 62, "from": "حِجَاب سِتَارَة", "to": "حجاب ستارة", "why": "read on the scan"},
- {"note": 62, "from": "gebraucht سِتَارَة", "to": "gebraucht ستارة", "why": "read on the scan"}
+ {"note": 62, "from": "gebraucht سِتَارَة", "to": "gebraucht ستارة", "why": "read on the scan"},
+ {"note": 42, "from": "<a r=\"Graetz, Geschichte der Juden 111:69\">3⁴ 226</a>", "to": "3⁴ 226", "why": "by the sense"}
 ],
 "26": [
  {"para": 1, "from": "נֶגֶר", "to": "נַגָּר", "why": "read on the scan"},
@@ -1166,7 +1171,9 @@
  {"note": 44, "from": "r=\"Jerusalem Talmud Pesachim 7:7\"", "to": "r=\"Jerusalem Talmud Pesachim 7:8:2\"", "why": "by the sense"},
  {"note": 44, "from": "r=\"Tosefta Sanhedrin 10:3\"", "to": "r=\"Tosefta Sanhedrin 12:2\"", "why": "by the sense"},
  {"note": 46, "from": "padanim", "to": "padanin", "why": "read on the scan"},
- {"note": 47, "from": "טרבנא", "to": "טרבונא", "why": "read on the scan"}
+ {"note": 47, "from": "טרבנא", "to": "טרבונא", "why": "read on the scan"},
+ {"para": 4, "from": "r=\"Exodus 20:26\"", "to": "r=\"Exodus 20:23\"", "why": "by the sense"},
+ {"note": 5, "from": "r=\"Exodus 20:26\"", "to": "r=\"Exodus 20:23\"", "why": "by the sense"}
 ],
 "36-38": [
  {"note": 4, "from": "Aber כיר dürfte nur Erhärtung von גיר sein", "to": "Aber כור dürfte nur Erhärtung von גור sein", "why": "read on the scan"},
@@ -1497,7 +1504,10 @@
  {"note": 72, "from": "r=\"Tosefta Kelim Bava Metzia 8:6\"", "to": "r=\"Tosefta Kelim Bava Metzia 8:2\"", "why": "by the sense"},
  {"note": 11, "from": "r=\"Esther Rabbah 2:7\"", "to": "r=\"Esther Rabbah 2:8\"", "why": "by the sense"},
  {"note": 21, "from": "παρεοικὼς", "to": "παρεοικώς", "why": "read on the scan"},
- {"note": 55, "from": "r=\"Bereshit Rabbah 61\"", "to": "r=\"Bereshit Rabbah 69:3\"", "why": "by the sense"}
+ {"note": 55, "from": "r=\"Bereshit Rabbah 61\"", "to": "r=\"Bereshit Rabbah 69:3\"", "why": "by the sense"},
+ {"note": 36, "from": "r=\"Tosefta Sheviit 5:17\"", "to": "r=\"Tosefta Sheviit (Lieberman) 5:17\"", "why": "by the sense"},
+ {"note": 40, "from": "r=\"Tosefta Shabbat 12:17\"", "to": "r=\"Tosefta Shabbat (Lieberman) 12:17\"", "why": "by the sense"},
+ {"note": 55, "from": "r=\"Tosefta Makkot 2:4\"", "to": "r=\"plain:Tosefta Makkot 2:4\"", "why": "by the sense"}
 ],
 "42-43": [
  {"para": 3, "from": "ארנו", "to": "ארגז", "why": "read on the scan"},
@@ -1654,7 +1664,8 @@
  {"note": 77, "from": "r=\"Jerusalem Talmud Berakhot 8:3:5\"", "to": "r=\"Jerusalem Talmud Berakhot 8:6:3\"", "why": "by the sense"},
  {"note": 78, "from": "r=\"Tosefta Kelim Bava Batra 7:11\"", "to": "r=\"Tosefta Kelim Batra 7:4\"", "why": "by the sense"},
  {"note": 79, "from": "r=\"Tosefta Kelim Bava Batra 7:11\"", "to": "r=\"Tosefta Kelim Batra 7:4\"", "why": "by the sense"},
- {"note": 80, "from": "r=\"Sifrei Bamidbar 83\"", "to": "r=\"Sifrei Bamidbar 83:3\"", "why": "by the sense"}
+ {"note": 80, "from": "r=\"Sifrei Bamidbar 83\"", "to": "r=\"Sifrei Bamidbar 83:3\"", "why": "by the sense"},
+ {"note": 3, "from": "<a r=\"Graetz, Geschichte der Juden 118:28\">3³, 533</a>", "to": "3³, 533", "why": "by the sense"}
 ],
 "45-47": [
  {"note": 3, "from": "r=\"Tosefta Beitzah 3:20\"", "to": "r=\"Tosefta Beitzah (Lieberman) 3:20\"", "why": "by the sense"},
@@ -1798,7 +1809,37 @@
  {"note": 79, "from": "ממתינין", "to": "ימתין", "why": "read on the scan"},
  {"note": 17, "from": "r=\"Bava Metzia 106b\"", "to": "r=\"Bava Batra 8a\"", "why": "read on the scan"},
  {"note": 18, "from": "r=\"Bava Metzia 106b\"", "to": "r=\"Bava Batra 8a\"", "why": "read on the scan"},
- {"note": 37, "from": "r=\"Zevachim 28b\"", "to": "r=\"Zevachim 21b\"", "why": "read on the scan"}
+ {"note": 37, "from": "r=\"Zevachim 28b\"", "to": "r=\"Zevachim 21b\"", "why": "read on the scan"},
+ {"note": 1, "from": "r=\"Tosefta Bava Metzia 11:33\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:33\"", "why": "by the sense"},
+ {"note": 9, "from": "r=\"Tosefta Bava Kamma 6:15\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:15\"", "why": "by the sense"},
+ {"note": 11, "from": "r=\"Tosefta Eruvin 11:22\"", "to": "r=\"Tosefta Eruvin (Lieberman) 8:22\"", "why": "by the sense"},
+ {"note": 13, "from": "r=\"Tosefta Eruvin 11:22\"", "to": "r=\"Tosefta Eruvin (Lieberman) 8:22\"", "why": "by the sense"},
+ {"note": 13, "from": "r=\"Tosefta Bava Kamma 6:15\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:15\"", "why": "by the sense", "all": true},
+ {"note": 17, "from": "r=\"Tosefta Bava Metzia 11:30\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:30\"", "why": "by the sense"},
+ {"note": 19, "from": "r=\"Tosefta Bava Metzia 11:15\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:15\"", "why": "by the sense"},
+ {"note": 21, "from": "r=\"Tosefta Bava Metzia 11:15\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:15\"", "why": "by the sense"},
+ {"note": 24, "from": "r=\"Tosefta Bava Kamma 6:15\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:15\"", "why": "by the sense"},
+ {"note": 25, "from": "r=\"Tosefta Eruvin 11:18\"", "to": "r=\"Tosefta Eruvin (Lieberman) 8:18\"", "why": "by the sense"},
+ {"note": 26, "from": "r=\"Tosefta Eruvin 10:4\"", "to": "r=\"Tosefta Eruvin (Lieberman) 7:3\"", "why": "by the sense"},
+ {"note": 28, "from": "r=\"Tosefta Avodah Zarah 6:5\"", "to": "r=\"Tosefta Avodah Zarah 7:3\"", "why": "by the sense"},
+ {"note": 29, "from": "r=\"Tosefta Tahorot 7:9\"", "to": "r=\"Tosefta Tahorot 7:4\"", "why": "by the sense"},
+ {"note": 33, "from": "r=\"Tosefta Makhshirin 2:15\"", "to": "r=\"Tosefta Makhshirin 2:6\"", "why": "by the sense"},
+ {"note": 34, "from": "r=\"Tosefta Kelim Bava Metzia 4:9\"", "to": "r=\"Tosefta Kelim Metzia 4:3\"", "why": "by the sense"},
+ {"note": 34, "from": "r=\"Tosefta Shabbat 12:16\"", "to": "r=\"Tosefta Shabbat (Lieberman) 12:16\"", "why": "by the sense"},
+ {"note": 34, "from": "r=\"Tosefta Tahorot 9:12\"", "to": "r=\"Tosefta Tahorot 9:7\"", "why": "by the sense"},
+ {"note": 36, "from": "r=\"Tosefta Makhshirin 2:15\"", "to": "r=\"Tosefta Makhshirin 2:6\"", "why": "by the sense"},
+ {"note": 63, "from": "r=\"Tosefta Parah 5:9\"", "to": "r=\"Tosefta Parah 5:7\"", "why": "by the sense"},
+ {"note": 65, "from": "r=\"Tosefta Parah 5:9\"", "to": "r=\"Tosefta Parah 5:7\"", "why": "by the sense"},
+ {"note": 68, "from": "r=\"Tosefta Parah 5:9\"", "to": "r=\"Tosefta Parah 5:7\"", "why": "by the sense"},
+ {"note": 68, "from": "r=\"Tosefta Bava Batra 1:10\"", "to": "r=\"Tosefta Bava Batra (Lieberman) 1:10\"", "why": "by the sense"},
+ {"note": 69, "from": "r=\"Tosefta Bava Metzia 11:31\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:31\"", "why": "by the sense"},
+ {"note": 74, "from": "r=\"Tosefta Kelim Bava Batra 1:7\"", "to": "r=\"Tosefta Kelim Batra 1:2\"", "why": "by the sense"},
+ {"note": 76, "from": "r=\"Tosefta Makhshirin 2:14\"", "to": "r=\"Tosefta Makhshirin 2:5\"", "why": "by the sense"},
+ {"note": 86, "from": "r=\"Tosefta Sheviit 6:25\"", "to": "r=\"Tosefta Sheviit (Lieberman) 6:25\"", "why": "by the sense"},
+ {"note": 19, "from": "r=\"Jerusalem Talmud Bava Batra 1:7\"", "to": "r=\"Jerusalem Talmud Bava Batra 1:5:2\"", "why": "by the sense"},
+ {"note": 21, "from": "r=\"Jerusalem Talmud Bava Batra 1:7\"", "to": "r=\"Jerusalem Talmud Bava Batra 1:5:2\"", "why": "by the sense"},
+ {"note": 36, "from": "r=\"Mishnah Kelim 13:9\"", "to": "r=\"Mishnah Kelim 13:7\"", "why": "by the sense"},
+ {"note": 82, "from": "r=\"Jerusalem Talmud Ketubot 9:11\"", "to": "r=\"Jerusalem Talmud Ketubot 9:9:2\"", "why": "by the sense"}
 ],
 "51": [
  {"para": 2, "from": "(סְלַת)", "to": "(סִלֵּת)", "why": "read on the scan"},
@@ -1885,7 +1926,12 @@
  {"note": 20, "from": "אחוה = Gemeinschaft", "to": "אחווה = Gemeinschaft", "why": "read on the scan"},
  {"note": 70, "from": "הפך בצ׳", "to": "הִפֵּךְ בצ׳", "why": "read on the scan"},
  {"note": 49, "from": "r=\"Mishnah Beitzah 4:4\"", "to": "r=\"Mishnah Beitzah 4:3\"", "why": "by the sense"},
- {"note": 14, "from": "כאכא = זאזא", "to": "סאסא = זאזא", "why": "read on the scan"}
+ {"note": 14, "from": "כאכא = זאזא", "to": "סאסא = זאזא", "why": "read on the scan"},
+ {"note": 30, "from": "r=\"Tosefta Sheviit 5:19\"", "to": "r=\"Tosefta Sheviit (Lieberman) 5:19\"", "why": "by the sense"},
+ {"note": 31, "from": "r=\"Tosefta Sheviit 5:19\"", "to": "r=\"Tosefta Sheviit (Lieberman) 5:19\"", "why": "by the sense"},
+ {"note": 32, "from": "r=\"Tosefta Sheviit 5:19\"", "to": "r=\"Tosefta Sheviit (Lieberman) 5:19\"", "why": "by the sense"},
+ {"note": 51, "from": "r=\"Tosefta Bava Metzia 2:22\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 2:22\"", "why": "by the sense"},
+ {"note": 57, "from": "r=\"Tosefta Beitzah 3:15\"", "to": "r=\"Tosefta Beitzah (Lieberman) 3:15\"", "why": "by the sense"}
 ],
 "52": [
  {"para": 2, "from": "(גרד)", "to": "(גרר)", "why": "read on the scan"},
@@ -2165,7 +2211,10 @@
  {"note": 18, "from": "מְלַאי", "to": "מַלַאי", "why": "read on the scan"},
  {"note": 25, "from": "(גיבול)", "to": "(גִבּוּל)", "why": "read on the scan"},
  {"note": 34, "from": "r=\"Tosefta Eruvin 9:18\"", "to": "r=\"Tosefta Eruvin (Lieberman) 6:18\"", "why": "by the sense"},
- {"para": 4, "from": "מגים", "to": "מגיס", "why": "read on the scan"}
+ {"para": 4, "from": "מגים", "to": "מגיס", "why": "read on the scan"},
+ {"note": 19, "from": "r=\"Tosefta Bava Metzia 11:30\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:30\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Tosefta Demai 4:31\"", "to": "r=\"Tosefta Demai (Lieberman) 4:31\"", "why": "by the sense"},
+ {"note": 27, "from": "r=\"Tosefta Demai 4:31\"", "to": "r=\"Tosefta Demai (Lieberman) 4:31\"", "why": "by the sense"}
 ],
 "58": [
  {"para": 2, "from": "aram. נסה", "to": "aram. נסח", "why": "read on the scan"},
@@ -2241,7 +2290,10 @@
  {"note": 29, "from": "r=\"Jerusalem Talmud Pesachim 2:3:6\"", "to": "r=\"Jerusalem Talmud Pesachim 2:4:10\"", "why": "by the sense"},
  {"note": 39, "from": "r=\"Jerusalem Talmud Shabbat 1:6\"", "to": "r=\"Jerusalem Talmud Shabbat 1:10\"", "why": "by the sense"},
  {"note": 46, "from": "r=\"Tosefta Niddah 6:11\"", "to": "r=\"Tosefta Niddah 6:8\"", "why": "by the sense"},
- {"note": 56, "from": "r=\"Jerusalem Talmud Taanit 4:7\"", "to": "r=\"Jerusalem Talmud Taanit 4:5\"", "why": "by the sense"}
+ {"note": 56, "from": "r=\"Jerusalem Talmud Taanit 4:7\"", "to": "r=\"Jerusalem Talmud Taanit 4:5\"", "why": "by the sense"},
+ {"note": 2, "from": "r=\"Tosefta Demai 2:20\"", "to": "r=\"Tosefta Demai (Lieberman) 2:20\"", "why": "by the sense"},
+ {"note": 9, "from": "r=\"Tosefta Terumot 8:21\"", "to": "r=\"Tosefta Terumot (Lieberman) 8:21\"", "why": "by the sense"},
+ {"note": 44, "from": "<a r=\"Graetz, Geschichte der Juden 189:10\">4³, 314</a>", "to": "4³, 314", "why": "by the sense"}
 ],
 "60-61": [
  {"para": 1, "from": "(טיגן = ", "to": "(טיגין = ", "why": "read on the scan"},
@@ -2355,7 +2407,8 @@
  {"note": 37, "from": "r=\"Jerusalem Talmud Peah 8:5\"", "to": "r=\"Jerusalem Talmud Peah 8:4:4\"", "why": "by the sense"},
  {"note": 38, "from": "r=\"Jerusalem Talmud Shabbat 7:2:30\"", "to": "r=\"Jerusalem Talmud Shabbat 7:2:39\"", "why": "by the sense"},
  {"note": 39, "from": "r=\"Jerusalem Talmud Peah 8:5\"", "to": "r=\"Jerusalem Talmud Peah 8:4:4\"", "why": "by the sense"},
- {"note": 40, "from": "בניתא", "to": "בוניתא", "why": "read on the scan"}
+ {"note": 40, "from": "בניתא", "to": "בוניתא", "why": "read on the scan"},
+ {"note": 3, "from": "r=\"Tosefta Bava Kamma 8:11\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 8:11\"", "why": "by the sense"}
 ],
 "63-64": [
  {"para": 2, "from": "כלבית (כלכיד)", "to": "כלכית (כלכיד)", "why": "read on the scan"},
@@ -2455,7 +2508,12 @@
  {"note": 37, "from": "r=\"Tosefta Oktzin 3:9\"", "to": "r=\"Tosefta Oktsin 3:5\"", "why": "by the sense"},
  {"note": 39, "from": "עספית", "to": "עססית", "why": "read on the scan"},
  {"note": 39, "from": "פסולים", "to": "פלוסלוס", "why": "read on the scan"},
- {"note": 32, "from": "قطاني", "to": "قطانيّ", "why": "read on the scan"}
+ {"note": 32, "from": "قطاني", "to": "قطانيّ", "why": "read on the scan"},
+ {"note": 23, "from": "r=\"Tosefta Beitzah 3:16\"", "to": "r=\"Tosefta Beitzah (Lieberman) 3:16\"", "why": "by the sense"},
+ {"note": 24, "from": "r=\"Tosefta Shabbat 12:15\"", "to": "r=\"Tosefta Shabbat (Lieberman) 12:15\"", "why": "by the sense"},
+ {"note": 26, "from": "r=\"Tosefta Shabbat 12:16\"", "to": "r=\"Tosefta Shabbat (Lieberman) 12:17\"", "why": "by the sense"},
+ {"note": 37, "from": "r=\"Tosefta Beitzah 3:15\"", "to": "r=\"Tosefta Beitzah (Lieberman) 3:15\"", "why": "by the sense"},
+ {"note": 42, "from": "r=\"Tosefta Demai 1:24\"", "to": "r=\"Tosefta Demai (Lieberman) 1:24\"", "why": "by the sense"}
 ],
 "67-68": [
  {"para": 6, "from": "13. חלתן", "to": "13. תלתן", "why": "read on the scan"},
@@ -2587,7 +2645,9 @@
  {"note": 15, "from": "r=\"Jerusalem Talmud Bava Kamma 9:4\"", "to": "r=\"Jerusalem Talmud Bava Kamma 9:5:2\"", "why": "by the sense"},
  {"note": 29, "from": "nur gebratenes Fleisch gemeint", "to": "nur gebratenes <b>Fleisch</b> gemeint", "why": "read on the scan"},
  {"note": 3, "from": "dem סלקונדרים", "to": "dem סלקונדריס", "why": "by the sense"},
- {"note": 3, "from": "werden סלקונדרים", "to": "werden סלקונדריס", "why": "by the sense"}
+ {"note": 3, "from": "werden סלקונדרים", "to": "werden סלקונדריס", "why": "by the sense"},
+ {"note": 41, "from": "r=\"Tosefta Beitzah 2:15\"", "to": "r=\"Tosefta Beitzah (Lieberman) 2:15\"", "why": "by the sense"},
+ {"note": 43, "from": "r=\"Tosefta Beitzah 3:19\"", "to": "r=\"Tosefta Beitzah (Lieberman) 3:19\"", "why": "by the sense"}
 ],
 "71-72": [
  {"note": 10, "from": "מגירום", "to": "מגירוס", "why": "read on the scan"},
@@ -3135,7 +3195,69 @@
  {"note": 193, "from": "A. 248", "to": "A. 348", "why": "read on the scan"},
  {"note": 153, "from": "קצרא = קסטרא", "to": "קסטרא = קצרא", "why": "read on the scan"},
  {"note": 158, "from": "בר גיהא = שפת מחמצן", "to": "שפת מחמצן = בר גיהא", "why": "read on the scan"},
- {"note": 164, "from": "ספה = ספא", "to": "ספא = ספה", "why": "read on the scan"}
+ {"note": 164, "from": "ספה = ספא", "to": "ספא = ספה", "why": "read on the scan"},
+ {"note": 1, "from": "r=\"Tosefta Kilayim 5:21\"", "to": "r=\"Tosefta Kilayim (Lieberman) 5:21\"", "why": "by the sense"},
+ {"note": 19, "from": "r=\"Tosefta Chullin 10:6\"", "to": "r=\"Tosefta Chullin 10:1\"", "why": "by the sense"},
+ {"note": 19, "from": "r=\"Tosefta Kelim Bava Batra 6:6\"", "to": "r=\"Tosefta Kelim Batra 6:2\"", "why": "by the sense"},
+ {"note": 20, "from": "r=\"Tosefta Chullin 10:6\"", "to": "r=\"Tosefta Chullin 10:1\"", "why": "by the sense"},
+ {"note": 20, "from": "r=\"Tosefta Bava Kamma 11:12\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 11:12\"", "why": "by the sense"},
+ {"note": 20, "from": "r=\"Tosefta Avodah Zarah 7:11\"", "to": "r=\"Tosefta Avodah Zarah 8:4\"", "why": "by the sense"},
+ {"note": 21, "from": "r=\"Tosefta Avodah Zarah 7:11\"", "to": "r=\"Tosefta Avodah Zarah 8:4\"", "why": "by the sense"},
+ {"note": 21, "from": "r=\"Tosefta Bava Metzia 8:27\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 8:27\"", "why": "by the sense", "all": true},
+ {"note": 22, "from": "r=\"Tosefta Bava Kamma 11:12\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 11:12\"", "why": "by the sense"},
+ {"note": 23, "from": "r=\"Tosefta Avodah Zarah 7:11\"", "to": "r=\"Tosefta Avodah Zarah 8:4\"", "why": "by the sense"},
+ {"note": 23, "from": "r=\"Tosefta Bava Metzia 11:24\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:24\"", "why": "by the sense"},
+ {"note": 24, "from": "r=\"Tosefta Bava Kamma 11:12\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 11:12\"", "why": "by the sense"},
+ {"note": 26, "from": "r=\"Tosefta Bava Kamma 11:12\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 11:12\"", "why": "by the sense"},
+ {"note": 33, "from": "r=\"Tosefta Chagigah 2:9\"", "to": "r=\"Tosefta Chagigah (Lieberman) 2:9\"", "why": "by the sense"},
+ {"note": 40, "from": "r=\"Tosefta Demai 7:15\"", "to": "r=\"Tosefta Demai (Lieberman) 7:15\"", "why": "by the sense"},
+ {"note": 40, "from": "r=\"Tosefta Bava Metzia 9:32\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 9:32\"", "why": "by the sense"},
+ {"note": 47, "from": "r=\"Tosefta Avodah Zarah 7:11\"", "to": "r=\"Tosefta Avodah Zarah 8:4\"", "why": "by the sense"},
+ {"note": 51, "from": "r=\"Tosefta Menachot 9:16\"", "to": "r=\"Tosefta Menachot 9:6\"", "why": "by the sense"},
+ {"note": 65, "from": "r=\"Tosefta Kilayim 5:24\"", "to": "r=\"Tosefta Kilayim (Lieberman) 5:24\"", "why": "by the sense"},
+ {"note": 80, "from": "r=\"Tosefta Sotah 5:9\"", "to": "r=\"Tosefta Sotah (Lieberman) 5:9\"", "why": "by the sense"},
+ {"note": 82, "from": "r=\"Tosefta Kelim Bava Batra 4:8\"", "to": "r=\"Tosefta Kelim Batra 4:3\"", "why": "by the sense"},
+ {"note": 83, "from": "r=\"Tosefta Kelim Bava Batra 1:6\"", "to": "r=\"Tosefta Kelim Batra 1:2\"", "why": "by the sense", "all": true},
+ {"note": 91, "from": "r=\"Tosefta Kelim Bava Batra 6:7\"", "to": "r=\"Tosefta Kelim Batra 6:3\"", "why": "by the sense"},
+ {"note": 100, "from": "r=\"Tosefta Bava Metzia 7:15\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 7:15\"", "why": "by the sense"},
+ {"note": 106, "from": "r=\"Tosefta Bava Metzia 11:16\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:16\"", "why": "by the sense"},
+ {"note": 109, "from": "r=\"Tosefta Kilayim 5:21\"", "to": "r=\"Tosefta Kilayim (Lieberman) 5:21\"", "why": "by the sense"},
+ {"note": 109, "from": "r=\"Tosefta Bava Metzia 7:15\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 7:15\"", "why": "by the sense"},
+ {"note": 118, "from": "r=\"Tosefta Bava Kamma 11:11\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 11:11\"", "why": "by the sense"},
+ {"note": 121, "from": "r=\"Tosefta Kelim Bava Batra 1:5\"", "to": "r=\"Tosefta Kelim Batra 1:2\"", "why": "by the sense"},
+ {"note": 130, "from": "r=\"Tosefta Kelim Bava Metzia 10:15\"", "to": "r=\"Tosefta Kelim Metzia 11:2\"", "why": "by the sense"},
+ {"note": 134, "from": "r=\"Tosefta Kelim Bava Batra 5:7\"", "to": "r=\"Tosefta Kelim Batra 5:2\"", "why": "by the sense"},
+ {"note": 135, "from": "r=\"Tosefta Kelim Bava Batra 1:5\"", "to": "r=\"Tosefta Kelim Batra 1:2\"", "why": "by the sense"},
+ {"note": 137, "from": "r=\"Tosefta Demai 1:29\"", "to": "r=\"Tosefta Demai (Lieberman) 1:29\"", "why": "by the sense"},
+ {"note": 138, "from": "r=\"Tosefta Berakhot 7:18\"", "to": "r=\"Tosefta Berakhot 6:23\"", "why": "by the sense"},
+ {"note": 141, "from": "r=\"Tosefta Bava Kamma 11:11\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 11:11\"", "why": "by the sense"},
+ {"note": 151, "from": "r=\"Tosefta Bava Kamma 11:14\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 11:14\"", "why": "by the sense"},
+ {"note": 158, "from": "r=\"Tosefta Sheviit 6:25\"", "to": "r=\"Tosefta Sheviit (Lieberman) 6:25\"", "why": "by the sense"},
+ {"note": 158, "from": "r=\"Tosefta Moed Katan 1:9\"", "to": "r=\"Tosefta Moed Katan (Lieberman) 1:9\"", "why": "by the sense"},
+ {"note": 163, "from": "r=\"Tosefta Demai 1:29\"", "to": "r=\"Tosefta Demai (Lieberman) 1:29\"", "why": "by the sense"},
+ {"note": 163, "from": "r=\"Tosefta Bava Kamma 11:13\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 11:13\"", "why": "by the sense"},
+ {"note": 164, "from": "r=\"Tosefta Chullin 6:11\"", "to": "r=\"Tosefta Chullin 6:2\"", "why": "by the sense"},
+ {"note": 164, "from": "<a r=\"Tosefta Bava Kamma 11:13\">T 11,13, 371", "to": "<a r=\"Tosefta Bava Kamma (Lieberman) 11:13\">T 11,13, 371", "why": "by the sense"},
+ {"note": 164, "from": "<a r=\"Tosefta Bava Kamma 11:13\">TBḳ 11,13", "to": "<a r=\"Tosefta Bava Kamma (Lieberman) 11:12\">TBḳ 11,13", "why": "by the sense"},
+ {"note": 168, "from": "r=\"Tosefta Kelim Bava Metzia 3:14\"", "to": "r=\"Tosefta Kelim Metzia 3:8\"", "why": "by the sense"},
+ {"note": 169, "from": "r=\"Tosefta Zavim 4:9\"", "to": "r=\"Tosefta Zavim 4:7\"", "why": "by the sense"},
+ {"note": 169, "from": "r=\"Tosefta Moed Katan 2:12\"", "to": "r=\"Tosefta Moed Katan (Lieberman) 2:12\"", "why": "by the sense", "all": true},
+ {"note": 171, "from": "r=\"Tosefta Niddah 8:11\"", "to": "r=\"Tosefta Niddah 8:6\"", "why": "by the sense"},
+ {"note": 172, "from": "r=\"Tosefta Niddah 8:9\"", "to": "r=\"Tosefta Niddah 8:5\"", "why": "by the sense"},
+ {"note": 174, "from": "r=\"Tosefta Niddah 8:10\"", "to": "r=\"Tosefta Niddah 8:5\"", "why": "by the sense"},
+ {"note": 174, "from": "r=\"Tosefta Bava Metzia 11:32\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:32\"", "why": "by the sense"},
+ {"note": 176, "from": "r=\"Tosefta Niddah 8:10\"", "to": "r=\"Tosefta Niddah 8:5\"", "why": "by the sense"},
+ {"note": 179, "from": "r=\"Tosefta Niddah 8:10\"", "to": "r=\"Tosefta Niddah 8:5\"", "why": "by the sense"},
+ {"note": 182, "from": "r=\"Tosefta Niddah 8:8\"", "to": "r=\"Tosefta Niddah 8:4\"", "why": "by the sense"},
+ {"note": 185, "from": "r=\"Tosefta Niddah 8:11\"", "to": "r=\"Tosefta Niddah 8:6\"", "why": "by the sense"},
+ {"note": 188, "from": "r=\"Tosefta Bava Metzia 11:35\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:35\"", "why": "by the sense"},
+ {"note": 190, "from": "r=\"Tosefta Mikvaot 4:10\"", "to": "r=\"Tosefta Mikvaot 4:6\"", "why": "by the sense"},
+ {"note": 190, "from": "r=\"Tosefta Makhshirin 1:8\"", "to": "r=\"Tosefta Makhshirin 1:6\"", "why": "by the sense"},
+ {"note": 200, "from": "r=\"Tosefta Shabbat 1:22\"", "to": "r=\"Tosefta Shabbat (Lieberman) 1:22\"", "why": "by the sense"},
+ {"note": 203, "from": "r=\"Tosefta Moed Katan 2:12\"", "to": "r=\"Tosefta Moed Katan (Lieberman) 2:12\"", "why": "by the sense"},
+ {"note": 98, "from": "<a r=\"Graetz, Geschichte der Juden 180:10\">4³ 177</a>", "to": "4³ 177", "why": "by the sense"},
+ {"note": 165, "from": "r=\"Jerusalem Talmud Taanit 1:9\"", "to": "r=\"Jerusalem Talmud Taanit 4:6:3\"", "why": "read on the scan"},
+ {"note": 189, "from": "r=\"Jerusalem Talmud Bava Batra 1:7\"", "to": "r=\"Jerusalem Talmud Bava Batra 1:5:3\"", "why": "by the sense"}
 ],
 "78": [
  {"para": 3, "from": "Die Nadel (מחט)", "to": "[p. 157] Die Nadel (מחט)", "why": "read on the scan"},
@@ -3533,7 +3655,13 @@
  {"note": 30, "from": "<i>ś</i>", "to": "<i>ŝ</i>", "why": "read on the scan"},
  {"note": 30, "from": "حزام", "to": "خزام", "why": "read on the scan"},
  {"note": 35, "from": "שבים של סבכה", "to": "שביס של סבכה", "why": "by the sense"},
- {"note": 40, "from": "רוקתא = מטלית", "to": "מטלית = רוקתא", "why": "read on the scan"}
+ {"note": 40, "from": "רוקתא = מטלית", "to": "מטלית = רוקתא", "why": "read on the scan"},
+ {"note": 25, "from": "r=\"Tosefta Niddah 6:19\"", "to": "r=\"Tosefta Niddah 6:12\"", "why": "by the sense"},
+ {"note": 32, "from": "r=\"Tosefta Kelim Bava Batra 5:5\"", "to": "r=\"Tosefta Kelim Batra 5:2\"", "why": "by the sense"},
+ {"note": 33, "from": "r=\"Tosefta Kelim Bava Batra 5:7\"", "to": "r=\"Tosefta Kelim Batra 5:2\"", "why": "by the sense"},
+ {"note": 34, "from": "r=\"Tosefta Kelim Bava Batra 5:9\"", "to": "r=\"Tosefta Kelim Batra 5:2\"", "why": "by the sense"},
+ {"note": 43, "from": "r=\"Tosefta Niddah 6:19\"", "to": "r=\"Tosefta Niddah 6:12\"", "why": "by the sense"},
+ {"note": 45, "from": "r=\"Tosefta Kelim Bava Batra 5:9\"", "to": "r=\"Tosefta Kelim Batra 5:2\"", "why": "by the sense"}
 ],
 "84": [
  {"para": 2, "from": "sich [p. 176] denken, waren", "to": "sich denken, [p. 176] waren", "why": "read on the scan"},
@@ -3722,7 +3850,8 @@
  {"note": 106, "from": "פוזמקייכו", "to": "פוזמקייכון", "why": "read on the scan"},
  {"note": 45, "from": "עקב [p. 625] ", "to": "[p. 625] עקב ", "why": "read on the scan"},
  {"note": 72, "from": "Siehe A. 672.", "to": "[p. 627] Siehe A. 672.", "why": "read on the scan"},
- {"note": 110, "from": "<i>madas</i>", "to": "<i>mudas</i>", "why": "read on the scan"}
+ {"note": 110, "from": "<i>madas</i>", "to": "<i>mudas</i>", "why": "read on the scan"},
+ {"note": 46, "from": "r=\"Tosefta Kelim Bava Batra 4:8\"", "to": "r=\"Tosefta Kelim Batra 4:2\"", "why": "by the sense"}
 ],
 "85": [
  {"para": 2, "from": "(קולם acc.", "to": "(קולס acc.", "why": "read on the scan"},
@@ -3800,7 +3929,18 @@
  {"note": 55, "from": "<a r=\"Exodus 12:8\">", "to": "<a r=\"Exodus 14:8\">", "why": "by the sense"},
  {"note": 4, "from": "ר׳ ירמיה שַׁבְשֵׁב", "to": "ר׳ ירמיה שִׁבְשֵׁב", "why": "read on the scan"},
  {"note": 16, "from": "mit קפיל j.", "to": "mit קפילז j.", "why": "read on the scan"},
- {"note": 21, "from": "von כפין „", "to": "von כּפִּין „", "why": "read on the scan"}
+ {"note": 21, "from": "von כפין „", "to": "von כּפִּין „", "why": "read on the scan"},
+ {"note": 5, "from": "r=\"Tosefta Sotah 15:8\"", "to": "r=\"Tosefta Sotah (Lieberman) 15:8\"", "why": "by the sense"},
+ {"note": 20, "from": "r=\"Tosefta Kelim Bava Batra 6:10\"", "to": "r=\"Tosefta Kelim Batra 6:5\"", "why": "by the sense"},
+ {"note": 21, "from": "r=\"Tosefta Kelim Bava Batra 6:10\"", "to": "r=\"Tosefta Kelim Batra 6:5\"", "why": "by the sense"},
+ {"note": 25, "from": "r=\"Tosefta Kelim Bava Batra 5:11\"", "to": "r=\"Tosefta Kelim Batra 5:3\"", "why": "by the sense"},
+ {"note": 30, "from": "r=\"Tosefta Kelim Bava Batra 2:10\"", "to": "r=\"Tosefta Kelim Batra 2:4\"", "why": "by the sense"},
+ {"note": 30, "from": "r=\"Tosefta Kelim Bava Batra 5:14\"", "to": "r=\"Tosefta Kelim Batra 5:4\"", "why": "by the sense"},
+ {"note": 33, "from": "r=\"Tosefta Kelim Bava Batra 5:15\"", "to": "r=\"Tosefta Kelim Batra 5:4\"", "why": "by the sense"},
+ {"note": 36, "from": "r=\"Tosefta Kelim Bava Batra 5:15\"", "to": "r=\"Tosefta Kelim Batra 5:4\"", "why": "by the sense"},
+ {"note": 38, "from": "r=\"Tosefta Kilayim 5:26\"", "to": "r=\"Tosefta Kilayim (Lieberman) 5:26\"", "why": "by the sense"},
+ {"note": 8, "from": "r=\"Jerusalem Talmud Maaser Sheni 4:9\"", "to": "r=\"Jerusalem Talmud Maaser Sheni 4:6:8\"", "why": "by the sense"},
+ {"note": 60, "from": "<a r=\"Graetz, Geschichte der Juden 175:17\">4,87</a>", "to": "4,87", "why": "by the sense"}
 ],
 "86": [
  {"para": 3, "from": "Vollhaarige (קָוֵץ)", "to": "Vollhaarige (קִוֵּץ)", "why": "read on the scan"},
@@ -3904,7 +4044,13 @@
  {"note": 34, "from": "in החיטום χαίτας", "to": "in החיטוס χαίτας", "why": "by the sense"},
  {"note": 34, "from": "durch תרים ersetzt", "to": "durch תריס ersetzt", "why": "by the sense"},
  {"note": 13, "from": "קֵרַחַת von einer Frau", "to": "קֵרֵחֶת von einer Frau", "why": "read on the scan"},
- {"note": 68, "from": "מנוולת = אשה מגלחת", "to": "אשה מגלחת = מנוולת", "why": "read on the scan"}
+ {"note": 68, "from": "מנוולת = אשה מגלחת", "to": "אשה מגלחת = מנוולת", "why": "read on the scan"},
+ {"note": 18, "from": "r=\"Tosefta Bava Kamma 9:31\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 9:31\"", "why": "by the sense"},
+ {"note": 20, "from": "r=\"Tosefta Sotah 3:16\"", "to": "r=\"Tosefta Sotah (Lieberman) 3:16\"", "why": "by the sense"},
+ {"note": 28, "from": "r=\"Tosefta Sotah 3:15\"", "to": "r=\"Tosefta Sotah (Lieberman) 3:15\"", "why": "by the sense"},
+ {"note": 60, "from": "r=\"Tosefta Sotah 5:9\"", "to": "r=\"Tosefta Sotah (Lieberman) 5:9\"", "why": "by the sense"},
+ {"note": 93, "from": "r=\"Tosefta Bava Metzia 10:11\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 10:11\"", "why": "by the sense"},
+ {"note": 97, "from": "r=\"Tosefta Bava Metzia 11:32\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 11:32\"", "why": "by the sense"}
 ],
 "87": [
  {"para": 6, "from": "ספרגים = σφραγίς", "to": "ספרגיס = σφραγίς", "why": "by the sense"},
@@ -4057,7 +4203,8 @@
  {"note": 36, "from": "r=\"Tosefta Mikvaot 4:8\"", "to": "r=\"Tosefta Mikvaot 4:5\"", "why": "by the sense"},
  {"note": 37, "from": "r=\"Jerusalem Talmud Berakhot 1:1\">jBerakh 1,1, 1ᵇ", "to": "r=\"Jerusalem Talmud Berakhot 1:1:13\">jBerakh 1,1, 1ᵇ", "why": "by the sense"},
  {"note": 37, "from": "r=\"Jerusalem Talmud Berakhot 1:1\">jBerakh 1,1 <", "to": "r=\"Jerusalem Talmud Berakhot 1:1:13\">jBerakh 1,1 <", "why": "by the sense"},
- {"note": 38, "from": "r=\"Jerusalem Talmud Berakhot 3:4:3\"", "to": "r=\"Jerusalem Talmud Berakhot 3:4:15\"", "why": "by the sense"}
+ {"note": 38, "from": "r=\"Jerusalem Talmud Berakhot 3:4:3\"", "to": "r=\"Jerusalem Talmud Berakhot 3:4:15\"", "why": "by the sense"},
+ {"note": 8, "from": "<a r=\"Graetz, Geschichte der Juden 181:6\">4³ 191</a>", "to": "4³ 191", "why": "by the sense"}
 ],
 "91": [
  {"para": 2, "from": "geradezu מי דמוקד", "to": "geradezu מוי דמוקד", "why": "read on the scan"},
@@ -4197,7 +4344,8 @@
  {"note": 24, "from": "r=\"Tosefta Berakhot 2:20\"", "to": "r=\"Tosefta Berakhot (Lieberman) 2:20\"", "why": "by the sense"},
  {"note": 24, "from": "r=\"Jerusalem Talmud Berakhot 2:3:2\"", "to": "r=\"Jerusalem Talmud Berakhot 2:3:10\"", "why": "by the sense"},
  {"note": 25, "from": "r=\"Jerusalem Talmud Kilayim 9:4\"", "to": "r=\"Jerusalem Talmud Kilayim 9:3:8\"", "why": "by the sense"},
- {"note": 27, "from": "r=\"Tosefta Avodah Zarah 3:4\"", "to": "r=\"Tosefta Avodah Zarah 3:1\"", "why": "by the sense"}
+ {"note": 27, "from": "r=\"Tosefta Avodah Zarah 3:4\"", "to": "r=\"Tosefta Avodah Zarah 3:1\"", "why": "by the sense"},
+ {"note": 19, "from": "<a r=\"Graetz, Geschichte der Juden 187:5\">4³,279</a>", "to": "4³,279", "why": "by the sense"}
 ],
 "94": [
  {"para": 3, "from": "(טַיֵּל)", "to": "(טִיֵּיל)", "why": "read on the scan"},
@@ -4296,7 +4444,8 @@
  {"note": 12, "from": "r=\"Jerusalem Talmud Shabbat 3:1\"", "to": "r=\"Jerusalem Talmud Shabbat 3:3:11\"", "why": "by the sense"},
  {"note": 13, "from": "Die beiden Orte ähnlich", "to": "[p. 686] Die beiden Orte ähnlich", "why": "read on the scan"},
  {"note": 13, "from": "r=\"Jerusalem Talmud Bava Kamma 3:4:5\"", "to": "r=\"Jerusalem Talmud Bava Kamma 3:5:2\"", "why": "by the sense"},
- {"note": 13, "from": "r=\"Jerusalem Talmud Avodah Zarah 3:6\"", "to": "r=\"Jerusalem Talmud Avodah Zarah 3:4:2\"", "why": "by the sense"}
+ {"note": 13, "from": "r=\"Jerusalem Talmud Avodah Zarah 3:6\"", "to": "r=\"Jerusalem Talmud Avodah Zarah 3:4:2\"", "why": "by the sense"},
+ {"note": 10, "from": "<a r=\"Graetz, Geschichte der Juden 181:6\">4³ 191</a>", "to": "4³ 191", "why": "by the sense"}
 ],
 "96": [
  {"para": 5, "from": "oder בֶּשֶׂם", "to": "oder בָּשָׂם", "why": "read on the scan"},
@@ -4488,7 +4637,8 @@
  {"note": 43, "from": "r=\"Jerusalem Talmud Gittin 1\"", "to": "r=\"Jerusalem Talmud Gittin 1:5:6\"", "why": "by the sense"},
  {"note": 43, "from": "r=\"Jerusalem Talmud Kiddushin 3:3:3\"", "to": "r=\"Jerusalem Talmud Kiddushin 3:4:7\"", "why": "by the sense"},
  {"note": 44, "from": "אדם של צורה [p. 702] <a", "to": "[p. 702] אדם של צורה <a", "why": "read on the scan"},
- {"note": 44, "from": "r=\"Jerusalem Talmud Sheviit 8:11\"", "to": "r=\"Jerusalem Talmud Sheviit 8:8:7\"", "why": "read on the scan"}
+ {"note": 44, "from": "r=\"Jerusalem Talmud Sheviit 8:11\"", "to": "r=\"Jerusalem Talmud Sheviit 8:8:7\"", "why": "read on the scan"},
+ {"note": 40, "from": "<a r=\"Graetz, Geschichte der Juden 184:7\">4,3. Aufl., 240</a>", "to": "4,3. Aufl., 240", "why": "by the sense"}
 ],
 "102-103": [
  {"para": 3, "from": "<b>Schöne Augen</b>", "to": "Schöne <b>Augen</b>", "why": "read on the scan"},
@@ -4649,7 +4799,13 @@
  {"note": 52, "from": "שיף ", "to": "שוף ", "why": "read on the scan"},
  {"note": 52, "from": "r=\"Jerusalem Talmud Shabbat 7:1\"", "to": "r=\"Jerusalem Talmud Shabbat 7:2:38\"", "why": "by the sense"},
  {"note": 52, "from": "r=\"Jerusalem Talmud Shabbat 1:1\"", "to": "r=\"Jerusalem Talmud Shabbat 1:5:2\"", "why": "by the sense"},
- {"note": 52, "from": "r=\"Jerusalem Talmud Avodah Zarah 2:2:2\"", "to": "r=\"Jerusalem Talmud Avodah Zarah 2:2:3\"", "why": "by the sense"}
+ {"note": 52, "from": "r=\"Jerusalem Talmud Avodah Zarah 2:2:2\"", "to": "r=\"Jerusalem Talmud Avodah Zarah 2:2:3\"", "why": "by the sense"},
+ {"note": 8, "from": "r=\"Tosefta Demai 1:25\"", "to": "r=\"Tosefta Demai (Lieberman) 1:25\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Tosefta Shabbat 12:13\"", "to": "r=\"Tosefta Shabbat (Lieberman) 12:13\"", "why": "by the sense"},
+ {"note": 36, "from": "r=\"Tosefta Sanhedrin 12:10\"", "to": "r=\"Tosefta Sanhedrin 12:5\"", "why": "by the sense"},
+ {"note": 52, "from": "r=\"Tosefta Demai 1:25\"", "to": "r=\"Tosefta Demai (Lieberman) 1:25\"", "why": "by the sense"},
+ {"note": 52, "from": "r=\"Tosefta Kelim Bava Batra 6:9\"", "to": "r=\"Tosefta Kelim Batra 6:4\"", "why": "by the sense"},
+ {"note": 12, "from": "r=\"Jerusalem Talmud Nedarim 6:13\"", "to": "r=\"Jerusalem Talmud Nedarim 6:8:8\"", "why": "by the sense"}
 ],
 "106-108": [
  {"para": 4, "from": "(קַנַּח)", "to": "(קַנֵּחַ)", "why": "read on the scan"},
@@ -4716,7 +4872,10 @@
  {"note": 79, "from": "r=\"Jerusalem Talmud Shabbat 14:4:3\"", "to": "r=\"Jerusalem Talmud Shabbat 14:4:6\"", "why": "by the sense"},
  {"note": 79, "from": "r=\"Jerusalem Talmud Eruvin 10:9:2\"", "to": "r=\"Jerusalem Talmud Eruvin 10:11:6\"", "why": "by the sense"},
  {"note": 81, "from": "r=\"Jerusalem Talmud Shabbat 6:2:10\"", "to": "r=\"Jerusalem Talmud Shabbat 6:2:12\"", "why": "by the sense"},
- {"note": 41, "from": "בועתא = כוותא", "to": "כוותא = בועתא", "why": "read on the scan"}
+ {"note": 41, "from": "בועתא = כוותא", "to": "כוותא = בועתא", "why": "read on the scan"},
+ {"note": 15, "from": "r=\"Tosefta Demai 1:25\"", "to": "r=\"Tosefta Demai (Lieberman) 1:25\"", "why": "by the sense"},
+ {"note": 24, "from": "r=\"Tosefta Terumot 9:13\"", "to": "r=\"Tosefta Terumot (Lieberman) 9:13\"", "why": "by the sense"},
+ {"note": 61, "from": "r=\"Tosefta Bava Kamma 8:13\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 8:13\"", "why": "by the sense"}
 ],
 "109": [
  {"para": 4, "from": "Gesetzen. in", "to": "Gesetzen, in", "why": "read on the scan"},
@@ -4922,7 +5081,9 @@
  {"note": 40, "from": "קטינא = זעירא", "to": "זעירא = קטינא", "why": "read on the scan"},
  {"note": 50, "from": "r=\"Yoma 83a\"", "to": "r=\"Yoma 83b\"", "why": "by the sense"},
  {"note": 53, "from": "הפות להם", "to": "חפות להם", "why": "by the sense"},
- {"note": 55, "from": "L. <abbr t=\"L. LÖW", "to": "[p. 445] L. <abbr t=\"L. LÖW", "why": "read on the scan"}
+ {"note": 55, "from": "L. <abbr t=\"L. LÖW", "to": "[p. 445] L. <abbr t=\"L. LÖW", "why": "read on the scan"},
+ {"note": 3, "from": "<a r=\"Graetz, Geschichte der Juden 215:2\">4³, 445</a>", "to": "4³, 445", "why": "by the sense"},
+ {"note": 37, "from": "<a r=\"Graetz, Geschichte der Juden 187:8\">4³282</a>", "to": "4³282", "why": "by the sense"}
 ],
 "115": [
  {"para": 1, "from": "(טפול)", "to": "(טפּוּל)", "why": "read on the scan"},
@@ -5055,7 +5216,8 @@
  {"note": 35, "from": "r=\"Jerusalem Talmud Ketubot 5:1:6\"", "to": "r=\"Jerusalem Talmud Ketubot 5:3:2\"", "why": "by the sense"},
  {"note": 35, "from": "bBekhor 45ᵉ", "to": "<a r=\"Bekhorot 45b\">bBekhor 45ᵉ</a>", "why": "read on the scan"},
  {"note": 36, "from": "r=\"Tosefta Kiddushin 1:4\"", "to": "r=\"Tosefta Kiddushin (Lieberman) 1:4\"", "why": "by the sense"},
- {"note": 36, "from": "r=\"Jerusalem Talmud Yevamot 4:11:6\"", "to": "r=\"Jerusalem Talmud Yevamot 4:11:10\"", "why": "by the sense"}
+ {"note": 36, "from": "r=\"Jerusalem Talmud Yevamot 4:11:6\"", "to": "r=\"Jerusalem Talmud Yevamot 4:11:10\"", "why": "by the sense"},
+ {"note": 21, "from": "r=\"Devarim Rabbah 2:27\"", "to": "r=\"Devarim Rabbah 2:15\"", "why": "by the sense"}
 ],
 "120": [
  {"para": 2, "from": "אֵרוּסִין)^{299})", "to": "אֵרוּסִין)^{289})", "why": "read on the scan"},
@@ -5124,7 +5286,10 @@
  {"note": 26, "from": "r=\"Tosefta Sanhedrin 12:10\"", "to": "r=\"Tosefta Sanhedrin 12:5\"", "why": "by the sense"},
  {"note": 27, "from": "r=\"Jerusalem Talmud Berakhot 3:1:1\"", "to": "r=\"Jerusalem Talmud Berakhot 3:1:2\"", "why": "by the sense"},
  {"note": 27, "from": "r=\"Jerusalem Talmud Moed Katan 3:5:3\"", "to": "r=\"Jerusalem Talmud Moed Katan 3:5:6\"", "why": "by the sense"},
- {"note": 27, "from": "r=\"Jerusalem Talmud Ketubot 1:1:9\"", "to": "r=\"Jerusalem Talmud Ketubot 1:1:12\"", "why": "by the sense"}
+ {"note": 27, "from": "r=\"Jerusalem Talmud Ketubot 1:1:9\"", "to": "r=\"Jerusalem Talmud Ketubot 1:1:12\"", "why": "by the sense"},
+ {"note": 5, "from": "r=\"Tosefta Sotah 15:9\"", "to": "r=\"Tosefta Sotah (Lieberman) 15:9\"", "why": "by the sense"},
+ {"note": 15, "from": "r=\"Tosefta Shabbat 7:16\"", "to": "r=\"Tosefta Shabbat (Lieberman) 7:16\"", "why": "by the sense"},
+ {"note": 26, "from": "<a r=\"Book of Tobit 11:19\">Tob 11,19</a>", "to": "Tob 11,19", "why": "by the sense"}
 ],
 "122": [
  {"note": 1, "from": "r=\"Ketubot 25a\"", "to": "r=\"Ketubot 28a\"", "why": "by the sense"},
@@ -5258,7 +5423,8 @@
  {"note": 23, "from": "r=\"Tosefta Terumot 1:10\"", "to": "r=\"Tosefta Terumot (Lieberman) 1:10\"", "why": "by the sense"},
  {"note": 25, "from": "r=\"Tosefta Sanhedrin 4:6\"", "to": "r=\"Tosefta Sanhedrin 4:3\"", "why": "by the sense"},
  {"note": 25, "from": "r=\"Bava Batra 25b\"", "to": "r=\"Bava Batra 125b\"", "why": "by the sense"},
- {"note": 25, "from": "r=\"Sanhedrin 68b\"", "to": "r=\"Sanhedrin 68a\"", "why": "by the sense"}
+ {"note": 25, "from": "r=\"Sanhedrin 68b\"", "to": "r=\"Sanhedrin 68a\"", "why": "by the sense"},
+ {"note": 24, "from": "<a r=\"Graetz, Geschichte der Juden 173:18\">4³56</a>", "to": "4³56", "why": "by the sense"}
 ],
 "126-127": [
  {"para": 10, "from": "Die Kosten (", "to": "[p. 57] Die Kosten (", "why": "read on the scan"},
@@ -5340,7 +5506,9 @@
  {"note": 21, "from": "r=\"Jerusalem Talmud Moed Katan 1:2\"", "to": "r=\"Jerusalem Talmud Moed Katan 1:2:3\"", "why": "by the sense"},
  {"note": 21, "from": "r=\"Yoma 83b\"", "to": "r=\"Yoma 84a\"", "why": "by the sense"},
  {"note": 14, "from": "r=\"Gittin 55b\"", "to": "r=\"Gittin 56b\"", "why": "by the sense"},
- {"note": 11, "from": "r=\"Moed Katan 15b\"", "to": "r=\"Moed Katan 15a\"", "why": "by the sense"}
+ {"note": 11, "from": "r=\"Moed Katan 15b\"", "to": "r=\"Moed Katan 15a\"", "why": "by the sense"},
+ {"note": 15, "from": "<a r=\"Graetz, Geschichte der Juden 185:7\">4³ 255</a>", "to": "4³ 255", "why": "by the sense"},
+ {"note": 16, "from": "<a r=\"Graetz, Geschichte der Juden 186:4\">4³ 268</a>", "to": "4³ 268", "why": "by the sense"}
 ],
 "130": [
  {"para": 8, "from": "קינים ונהי", "to": "קנים ונהי", "why": "read on the scan"},
@@ -5444,7 +5612,21 @@
  {"note": 22, "from": "<a r=\"Jerusalem Talmud Nazir 6:56\">jNazir 6,56</a>b", "to": "<a r=\"Jerusalem Talmud Nazir 7:2:7\">jNazir 6,56b</a>", "why": "by the sense"},
  {"note": 25, "from": "<a r=\"Jerusalem Talmud Nazir 6:56\">jNazir 6,56</a>b", "to": "<a r=\"Jerusalem Talmud Nazir 7:2:7\">jNazir 6,56b</a>", "why": "by the sense"},
  {"note": 35, "from": "ככות und פרעות", "to": "סככות und פרעות", "why": "read on the scan"},
- {"note": 45, "from": "<a r=\"Jerusalem Talmud Berakhot 1:3\">jBerakh 1,3</a>a 18", "to": "<a r=\"Jerusalem Talmud Berakhot 1:1:34\">jBerakh 1,3a</a> 18", "why": "by the sense"}
+ {"note": 45, "from": "<a r=\"Jerusalem Talmud Berakhot 1:3\">jBerakh 1,3</a>a 18", "to": "<a r=\"Jerusalem Talmud Berakhot 1:1:34\">jBerakh 1,3a</a> 18", "why": "by the sense"},
+ {"note": 3, "from": "r=\"Tosefta Oholot 16:9\"", "to": "r=\"Tosefta Oholot 16:5\"", "why": "by the sense"},
+ {"note": 3, "from": "r=\"Tosefta Oholot 16:12\"", "to": "r=\"Tosefta Oholot 16:5\"", "why": "by the sense"},
+ {"note": 4, "from": "r=\"Tosefta Bava Batra 6:22\"", "to": "r=\"Tosefta Bava Batra 6:7\"", "why": "by the sense"},
+ {"note": 6, "from": "r=\"Tosefta Niddah 6:15\"", "to": "r=\"Tosefta Niddah 6:9\"", "why": "by the sense"},
+ {"note": 11, "from": "r=\"Tosefta Bava Batra 1:11\"", "to": "r=\"Tosefta Bava Batra 1:7\"", "why": "by the sense"},
+ {"note": 16, "from": "r=\"Tosefta Bava Batra 6:22\"", "to": "r=\"Tosefta Bava Batra 6:7\"", "why": "by the sense"},
+ {"note": 18, "from": "r=\"Tosefta Bava Batra 6:23\"", "to": "r=\"Tosefta Bava Batra 6:7\"", "why": "by the sense"},
+ {"note": 32, "from": "r=\"Tosefta Oholot 3:9\"", "to": "r=\"Tosefta Oholot 3:4\"", "why": "by the sense"},
+ {"note": 35, "from": "r=\"Tosefta Niddah 6:16\"", "to": "r=\"Tosefta Niddah 6:10\"", "why": "by the sense"},
+ {"note": 42, "from": "r=\"Tosefta Sanhedrin 9:8\"", "to": "r=\"Tosefta Sanhedrin 9:3\"", "why": "by the sense"},
+ {"note": 43, "from": "r=\"Tosefta Megillah 4:15\"", "to": "r=\"Tosefta Megillah (Lieberman) 3:15\"", "why": "by the sense"},
+ {"note": 5, "from": "r=\"Mishnah Sanhedrin 6:7\"", "to": "r=\"Mishnah Sanhedrin 6:5\"", "why": "by the sense"},
+ {"note": 6, "from": "r=\"Mishnah Sanhedrin 6:7\"", "to": "r=\"Mishnah Sanhedrin 6:5\"", "why": "by the sense"},
+ {"note": 20, "from": "r=\"Jerusalem Talmud Bava Batra 6:8\"", "to": "r=\"Jerusalem Talmud Bava Batra 6:4:2\"", "why": "by the sense"}
 ],
 "133": [
  {"para": 3, "from": "Andenken (זכרון)“.", "to": "Andenken (זכרון)“<sup>562</sup>.", "why": "read on the scan"},
@@ -5611,7 +5793,10 @@
  {"note": 46, "from": "<a r=\"Ruth Rabbah 1:19\">", "to": "<a r=\"Ruth Rabbah 3:6\">", "why": "by the sense"},
  {"note": 47, "from": "<a r=\"Jerusalem Talmud Shabbat 5:4:5\">", "to": "<a r=\"Jerusalem Talmud Shabbat 5:4:2\">", "why": "by the sense"},
  {"note": 50, "from": "<a r=\"Jerusalem Talmud Sheviit 5:2:8\">", "to": "<a r=\"Jerusalem Talmud Sheviit 5:3:6\">", "why": "by the sense"},
- {"para": 3, "from": "נִקֵּר", "to": "נַקֵּר", "why": "read on the scan"}
+ {"para": 3, "from": "נִקֵּר", "to": "נַקֵּר", "why": "read on the scan"},
+ {"note": 10, "from": "r=\"Tosefta Shevuot 1:7\"", "to": "r=\"Tosefta Shevuot 1:4\"", "why": "by the sense"},
+ {"note": 31, "from": "r=\"Tosefta Bava Kamma 6:16\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:16\"", "why": "by the sense"},
+ {"note": 44, "from": "r=\"Tosefta Bava Metzia 10:11\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 10:11\"", "why": "by the sense"}
 ],
 "145-149": [
  {"para": 3, "from": "לונדיקום", "to": "לוגדיקוס", "why": "read on the scan"},
@@ -5775,7 +5960,19 @@
  {"note": 24, "from": "<a r=\"Jerusalem Talmud Eruvin 10:3:2\">j", "to": "<a r=\"Jerusalem Talmud Eruvin 10:6:2\">j", "why": "by the sense"},
  {"note": 13, "from": "<a r=\"Jerusalem Talmud Kilayim 2:1:6\">", "to": "<a r=\"Jerusalem Talmud Kilayim 2:2:2\">", "why": "by the sense"},
  {"note": 12, "from": "<a r=\"Jerusalem Talmud Bava Kamma 1:1:2\">", "to": "<a r=\"Jerusalem Talmud Bava Kamma 1:1:7\">", "why": "by the sense"},
- {"note": 25, "from": "מרא = ברא", "to": "ברא = מרא", "why": "read on the scan"}
+ {"note": 25, "from": "מרא = ברא", "to": "ברא = מרא", "why": "read on the scan"},
+ {"note": 2, "from": "r=\"Tosefta Bava Metzia 2:18\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 2:28\"", "why": "by the sense"},
+ {"note": 3, "from": "r=\"Tosefta Bekhorot 1:17\"", "to": "r=\"Tosefta Bekhorot 1:6\"", "why": "by the sense"},
+ {"note": 9, "from": "r=\"Tosefta Bekhorot 1:17\"", "to": "r=\"Tosefta Bekhorot 1:6\"", "why": "by the sense"},
+ {"note": 12, "from": "r=\"Tosefta Sheviit 5:19\"", "to": "r=\"Tosefta Sheviit (Lieberman) 5:19\"", "why": "by the sense"},
+ {"note": 13, "from": "r=\"Tosefta Bava Kamma 1:8\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 1:8\"", "why": "by the sense"},
+ {"note": 13, "from": "r=\"Tosefta Bava Kamma 6:17\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:17\"", "why": "by the sense"},
+ {"note": 13, "from": "r=\"Tosefta Meilah 1:22\"", "to": "r=\"Tosefta Meilah 1:11\"", "why": "by the sense"},
+ {"note": 13, "from": "r=\"Tosefta Oktzin 3:13\"", "to": "r=\"Tosefta Oktsin 3:7\"", "why": "by the sense"},
+ {"note": 13, "from": "r=\"Tosefta Oktzin 3:14\"", "to": "r=\"Tosefta Oktsin 3:8\"", "why": "by the sense"},
+ {"note": 15, "from": "r=\"Tosefta Sheviit 5:20\"", "to": "r=\"Tosefta Sheviit (Lieberman) 5:20\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Tosefta Sheviit 5:20\"", "to": "r=\"Tosefta Sheviit (Lieberman) 5:20\"", "why": "by the sense"},
+ {"note": 27, "from": "r=\"Tosefta Tahorot 3:13\"", "to": "r=\"Tosefta Tahorot 3:7\"", "why": "by the sense"}
 ],
 "152": [
  {"para": 1, "from": "סֻכָּה", "to": "סֻכֹּת", "why": "read on the scan"},
@@ -6201,7 +6398,8 @@
  {"note": 15, "from": "r=\"Tosefta Kilayim 3:7\"", "to": "r=\"Tosefta Kilayim (Lieberman) 3:7\"", "why": "by the sense"},
  {"note": 17, "from": "r=\"Tosefta Sheviit 1:11\"", "to": "r=\"Tosefta Sheviit (Lieberman) 1:11\"", "why": "by the sense"},
  {"note": 17, "from": "r=\"Tosefta Terumot 1:14\"", "to": "r=\"Tosefta Terumot (Lieberman) 1:14\"", "why": "by the sense"},
- {"note": 18, "from": "שלא העלם", "to": "שלא תעלם", "why": "read on the scan"}
+ {"note": 18, "from": "שלא העלם", "to": "שלא תעלם", "why": "read on the scan"},
+ {"note": 12, "from": "r=\"Mishnah Kelim 7:8\"", "to": "r=\"Mishnah Kilayim 7:8\"", "why": "read on the scan"}
 ],
 "164": [
  {"para": 3, "from": "(רושנה של", "to": "(דושנה של", "why": "read on the scan"},
@@ -6616,7 +6814,14 @@
  {"note": 60, "from": "עָקַר", "to": "עִקֵּר", "why": "read on the scan"},
  {"note": 60, "from": "<a r=\"Jerusalem Talmud Berakhot 2:8\">", "to": "<a r=\"Jerusalem Talmud Berakhot 2:8:5\">", "why": "by the sense"},
  {"note": 62, "from": "<a r=\"Tosefta Mikvaot 6:17\">", "to": "<a r=\"Tosefta Mikvaot 7:2\">", "why": "by the sense"},
- {"note": 62, "from": "<a r=\"Mishnah Mikvaot 9:6\">", "to": "<a r=\"Mishnah Mikvaot 9:7\">", "why": "by the sense"}
+ {"note": 62, "from": "<a r=\"Mishnah Mikvaot 9:6\">", "to": "<a r=\"Mishnah Mikvaot 9:7\">", "why": "by the sense"},
+ {"note": 1, "from": "r=\"Tosefta Kilayim 3:15\"", "to": "r=\"Tosefta Kilayim (Lieberman) 3:15\"", "why": "by the sense"},
+ {"note": 21, "from": "r=\"Tosefta Sheviit 3:19\"", "to": "r=\"Tosefta Sheviit (Lieberman) 3:19\"", "why": "by the sense"},
+ {"note": 27, "from": "r=\"Tosefta Bava Metzia 9:22\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 9:22\"", "why": "by the sense"},
+ {"note": 59, "from": "r=\"Tosefta Sheviit 3:20\"", "to": "r=\"Tosefta Sheviit (Lieberman) 3:20\"", "why": "by the sense"},
+ {"note": 60, "from": "r=\"Tosefta Bava Kamma 6:21\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:21\"", "why": "by the sense"},
+ {"note": 60, "from": "r=\"Tosefta Sheviit 3:15\"", "to": "r=\"Tosefta Sheviit (Lieberman) 3:15\"", "why": "by the sense"},
+ {"note": 33, "from": "r=\"Shir HaShirim Rabbah 4:13\"", "to": "r=\"Shir HaShirim Rabbah 4:12:2\"", "why": "by the sense"}
 ],
 "176": [
  {"para": 2, "from": "ברידין", "to": "בדידין", "why": "read on the scan"},
@@ -6695,7 +6900,16 @@
  {"note": 21, "from": "Die Last der", "to": "[p. 591] Die Last der", "why": "read on the scan"},
  {"note": 31, "from": "גמזית [p. 592] ", "to": "[p. 592] גמזית ", "why": "read on the scan"},
  {"note": 51, "from": "מתריעין על האילנות [p. 593] ", "to": "[p. 593] מתריעין על האילנות ", "why": "read on the scan"},
- {"note": 60, "from": "r=\"Jerusalem Talmud Peah 3:2\"", "to": "r=\"Jerusalem Talmud Peah 3:2:3\"", "why": "by the sense"}
+ {"note": 60, "from": "r=\"Jerusalem Talmud Peah 3:2\"", "to": "r=\"Jerusalem Talmud Peah 3:2:3\"", "why": "by the sense"},
+ {"note": 12, "from": "r=\"Tosefta Sheviit 4:20\"", "to": "r=\"Tosefta Sheviit (Lieberman) 4:20\"", "why": "by the sense"},
+ {"note": 15, "from": "r=\"Tosefta Sheviit 4:19\"", "to": "r=\"Tosefta Sheviit (Lieberman) 4:19\"", "why": "by the sense"},
+ {"note": 23, "from": "r=\"Tosefta Bava Metzia 9:18\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 9:18\"", "why": "by the sense"},
+ {"note": 24, "from": "r=\"Tosefta Bava Batra 4:11\"", "to": "r=\"Tosefta Bava Batra (Lieberman) 4:11\"", "why": "by the sense"},
+ {"note": 26, "from": "r=\"Tosefta Bava Metzia 9:18\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 9:18\"", "why": "by the sense"},
+ {"note": 29, "from": "r=\"Tosefta Bava Metzia 9:18\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 9:17\"", "why": "by the sense"},
+ {"note": 31, "from": "r=\"Tosefta Pesachim 2:19\"", "to": "r=\"Tosefta Pesachim 3:15\"", "why": "by the sense"},
+ {"note": 49, "from": "r=\"Tosefta Shabbat 7:15\"", "to": "r=\"Tosefta Shabbat (Lieberman) 7:15\"", "why": "by the sense"},
+ {"note": 56, "from": "r=\"Tosefta Sheviit 4:20\"", "to": "r=\"Tosefta Sheviit (Lieberman) 4:20\"", "why": "by the sense"}
 ],
 "177-178": [
  {"note": 15, "from": "Oben A. 72.", "to": "[p. 595] Oben A. 72.", "why": "read on the scan"},
@@ -6707,7 +6921,11 @@
  {"note": 19, "from": "r=\"Jerusalem Talmud Maaser Sheni 4:55\"", "to": "r=\"Jerusalem Talmud Maaser Sheni 4:6:8\"", "why": "by the sense"},
  {"note": 25, "from": "r=\"Jerusalem Talmud Maasrot 5:51\"", "to": "r=\"Jerusalem Talmud Maasrot 5:1:5\"", "why": "by the sense"},
  {"note": 25, "from": "r=\"Mishnah Bava Batra 3:3\"", "to": "r=\"Mishnah Bava Batra 3:1\"", "why": "by the sense"},
- {"note": 28, "from": "r=\"Jerusalem Talmud Maaser Sheni 4:55\"", "to": "r=\"Jerusalem Talmud Maaser Sheni 4:6:8\"", "why": "by the sense"}
+ {"note": 28, "from": "r=\"Jerusalem Talmud Maaser Sheni 4:55\"", "to": "r=\"Jerusalem Talmud Maaser Sheni 4:6:8\"", "why": "by the sense"},
+ {"note": 30, "from": "r=\"Tosefta Bava Metzia 9:19\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 9:19\"", "why": "by the sense"},
+ {"note": 32, "from": "r=\"Tosefta Avodah Zarah 4:8\"", "to": "r=\"Tosefta Avodah Zarah 5:3\"", "why": "by the sense"},
+ {"note": 33, "from": "r=\"Tosefta Tahorot 10:12\"", "to": "r=\"Tosefta Tahorot 10:8\"", "why": "by the sense"},
+ {"note": 7, "from": "<a r=\"Graetz, Geschichte der Juden 214:2\">4³,442</a>", "to": "4³,442", "why": "by the sense"}
 ],
 "179": [
  {"para": 2, "from": "רחיים של זיתים", "to": "רחיים של זתים", "why": "read on the scan"},
@@ -6735,7 +6953,16 @@
  {"note": 28, "from": "r=\"Tosefta Tahorot 1:16\"", "to": "r=\"Tosefta Tahorot 11:10\"", "why": "by the sense"},
  {"note": 39, "from": "ומכנים", "to": "ומכניס", "why": "by the sense"},
  {"note": 39, "from": "הכנים", "to": "הכניס", "why": "by the sense"},
- {"note": 41, "from": "<a r=\"Tosefta Avodah Zarah 8:1\">", "to": "[p. 601] <a r=\"Tosefta Avodah Zarah 8:1\">", "why": "read on the scan"}
+ {"note": 41, "from": "<a r=\"Tosefta Avodah Zarah 8:1\">", "to": "[p. 601] <a r=\"Tosefta Avodah Zarah 8:1\">", "why": "read on the scan"},
+ {"note": 7, "from": "r=\"Tosefta Tahorot 10:10\"", "to": "r=\"Tosefta Tahorot 10:6\"", "why": "by the sense"},
+ {"note": 10, "from": "r=\"Tosefta Sheviit 4:19\"", "to": "r=\"Tosefta Sheviit (Lieberman) 4:19\"", "why": "by the sense"},
+ {"note": 14, "from": "r=\"Tosefta Tahorot 10:11\"", "to": "r=\"Tosefta Tahorot 10:7\"", "why": "by the sense"},
+ {"note": 17, "from": "r=\"Tosefta Tahorot 10:12\"", "to": "r=\"Tosefta Tahorot 10:8\"", "why": "by the sense", "all": true},
+ {"note": 20, "from": "r=\"Tosefta Bava Metzia 8:27\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 8:27\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Tosefta Tahorot 10:12\"", "to": "r=\"Tosefta Tahorot 10:8\"", "why": "by the sense"},
+ {"note": 23, "from": "r=\"Tosefta Bava Kamma 11:7\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 11:7\"", "why": "by the sense"},
+ {"note": 39, "from": "r=\"Tosefta Shabbat 1:21\"", "to": "r=\"Tosefta Shabbat (Lieberman) 1:21\"", "why": "by the sense"},
+ {"note": 39, "from": "r=\"Tosefta Sheviit 6:27\"", "to": "r=\"Tosefta Sheviit (Lieberman) 6:27\"", "why": "by the sense"}
 ],
 "180-181": [
  {"para": 4, "from": "דלווים", "to": "דלוזים", "why": "read on the scan"},
@@ -6842,7 +7069,8 @@
  {"note": 23, "from": "ערים", "to": "עריס", "why": "read on the scan"},
  {"note": 30, "from": "ערים", "to": "עריס", "why": "read on the scan"},
  {"note": 34, "from": "פרם", "to": "פרס", "why": "read on the scan"},
- {"note": 37, "from": "<abbr t=\"I. LÖW, Der biblische ʾēzōb, Sitzungsber. Wien 1909\">LÖW</abbr>", "to": "<abbr t=\"I. LÖW, Aramäische Pflanzennamen, Leipzig 1881\">LÖW</abbr>", "why": "by the sense"}
+ {"note": 37, "from": "<abbr t=\"I. LÖW, Der biblische ʾēzōb, Sitzungsber. Wien 1909\">LÖW</abbr>", "to": "<abbr t=\"I. LÖW, Aramäische Pflanzennamen, Leipzig 1881\">LÖW</abbr>", "why": "by the sense"},
+ {"note": 26, "from": "r=\"Bereshit Rabbah 15:9\"", "to": "r=\"Bereshit Rabbah 15:6\"", "why": "by the sense"}
 ],
 "183-184": [
  {"para": 1, "from": "(פרביל)", "to": "(פרכיל)", "why": "read on the scan"},
@@ -7062,7 +7290,13 @@
  {"note": 29, "from": "<a r=\"Tosefta Chullin 3:7\">", "to": "<a r=\"Tosefta Chullin 3:3\">", "why": "by the sense"},
  {"note": 29, "from": "<a r=\"Ketubot 103a\">", "to": "<a r=\"Ketubot 103b\">", "why": "by the sense"},
  {"note": 44, "from": "<a r=\"Jerusalem Talmud Megillah 4:1\">", "to": "<a r=\"Jerusalem Talmud Megillah 4:1:10\">", "why": "by the sense"},
- {"note": 44, "from": "<a r=\"Tosefta Chullin 3:2\">", "to": "<a r=\"Tosefta Chullin 3:1\">", "why": "by the sense"}
+ {"note": 44, "from": "<a r=\"Tosefta Chullin 3:2\">", "to": "<a r=\"Tosefta Chullin 3:1\">", "why": "by the sense"},
+ {"note": 6, "from": "r=\"Tosefta Kiddushin 5:15\"", "to": "r=\"Tosefta Kiddushin (Lieberman) 5:15\"", "why": "by the sense"},
+ {"note": 6, "from": "r=\"Tosefta Sotah 7:20\"", "to": "r=\"Tosefta Sotah (Lieberman) 7:19\"", "why": "by the sense"},
+ {"note": 12, "from": "r=\"Tosefta Berakhot 7:8\"", "to": "r=\"Tosefta Berakhot (Lieberman) 6:8\"", "why": "by the sense"},
+ {"note": 21, "from": "r=\"Tosefta Berakhot 7:2\"", "to": "r=\"Tosefta Berakhot (Lieberman) 6:2\"", "why": "by the sense"},
+ {"note": 24, "from": "r=\"Tosefta Bava Kamma 10:22\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 10:22\"", "why": "by the sense"},
+ {"note": 25, "from": "r=\"Tosefta Berakhot 7:2\"", "to": "r=\"Tosefta Berakhot (Lieberman) 6:2\"", "why": "by the sense"}
 ],
 "191": [
  {"para": 1, "from": "alleinigen [p. 255] Bewohner eines ganzen Ortes", "to": "alleinigen Bewohner eines [p. 255] ganzen Ortes", "why": "read on the scan"},
@@ -7163,7 +7397,17 @@
  {"note": 22, "from": "r=\"Jerusalem Talmud Bava Metzia 3:7\"", "to": "r=\"Jerusalem Talmud Bava Metzia 3:4:2\"", "why": "by the sense"},
  {"note": 23, "from": "r=\"Jerusalem Talmud Shevuot 8:38\"", "to": "r=\"Jerusalem Talmud Shevuot 8:1:13\"", "why": "by the sense"},
  {"note": 23, "from": "r=\"Jerusalem Talmud Maaser Sheni 4:54\"", "to": "r=\"Jerusalem Talmud Maaser Sheni 4:6:9\"", "why": "by the sense"},
- {"para": 5, "from": "r=\"Book of Judith 10:6\"", "to": "r=\"Book of Judith 10:5\"", "why": "by the sense"}
+ {"para": 5, "from": "r=\"Book of Judith 10:6\"", "to": "r=\"Book of Judith 10:5\"", "why": "by the sense"},
+ {"note": 3, "from": "r=\"Tosefta Kelim Bava Metzia 1:12\"", "to": "r=\"Tosefta Kelim Metzia 1:4\"", "why": "by the sense"},
+ {"note": 3, "from": "r=\"Tosefta Kelim Bava Batra 2:6\"", "to": "r=\"Tosefta Kelim Batra 2:3\"", "why": "by the sense"},
+ {"note": 7, "from": "r=\"Tosefta Kelim Bava Batra 4:14\"", "to": "r=\"Tosefta Kelim Batra 4:4\"", "why": "by the sense"},
+ {"note": 12, "from": "r=\"Tosefta Kelim Bava Batra 4:8\"", "to": "r=\"Tosefta Kelim Batra 4:3\"", "why": "by the sense"},
+ {"note": 13, "from": "r=\"Tosefta Kelim Bava Batra 4:9\"", "to": "r=\"Tosefta Kelim Batra 4:3\"", "why": "by the sense"},
+ {"note": 16, "from": "r=\"Tosefta Kelim Bava Batra 4:11\"", "to": "r=\"Tosefta Kelim Batra 4:4\"", "why": "by the sense"},
+ {"note": 19, "from": "r=\"Tosefta Kelim Bava Batra 4:14\"", "to": "r=\"Tosefta Kelim Batra 4:4\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Tosefta Kelim Bava Kamma 2:9\"", "to": "r=\"Tosefta Kelim Kamma 2:3\"", "why": "by the sense", "all": true},
+ {"note": 23, "from": "r=\"Tosefta Beitzah 3:17\"", "to": "r=\"Tosefta Beitzah (Lieberman) 3:17\"", "why": "by the sense"},
+ {"note": 23, "from": "r=\"Tosefta Bava Metzia 8:17\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 8:17\"", "why": "by the sense"}
 ],
 "195-197": [
  {"para": 2, "from": "[p. 267] Die Nutzhölzer haben wir beim Hausbau", "to": "Die Nutzhölzer haben wir beim [p. 267] Hausbau", "why": "read on the scan"},
@@ -7463,7 +7707,21 @@
  {"note": 42, "from": "<a r=\"Mishnah Yoma 3:9\">MJoma", "to": "[p. 651] <a r=\"Mishnah Yoma 3:9\">MJoma", "why": "read on the scan"},
  {"note": 47, "from": "שהלא דהוצי", "to": "שחלא דהוצי", "why": "by the sense"},
  {"note": 47, "from": "שהרי ענבים", "to": "שחרי ענבים", "why": "by the sense"},
- {"note": 47, "from": "שהרי שבלין", "to": "שחרי שבלין", "why": "by the sense"}
+ {"note": 47, "from": "שהרי שבלין", "to": "שחרי שבלין", "why": "by the sense"},
+ {"note": 1, "from": "r=\"Tosefta Yadayim 1:14\"", "to": "r=\"Tosefta Yadayim 1:8\"", "why": "by the sense"},
+ {"note": 1, "from": "r=\"Tosefta Kelim 2:3\"", "to": "r=\"Tosefta Kelim Kamma 2:1\"", "why": "by the sense"},
+ {"note": 20, "from": "r=\"Tosefta Bava Kamma 3:7\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 3:7\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Tosefta Kelim Bava Kamma 3:11\"", "to": "r=\"Tosefta Kelim Kamma 3:6\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Tosefta Kelim Bava Batra 7:10\"", "to": "r=\"Tosefta Kelim Batra 7:4\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Tosefta Kelim Bava Kamma 2:8\"", "to": "r=\"Tosefta Kelim Kamma 2:3\"", "why": "by the sense"},
+ {"note": 27, "from": "r=\"Tosefta Demai 8:22\"", "to": "r=\"Tosefta Demai (Lieberman) 8:22\"", "why": "by the sense"},
+ {"note": 34, "from": "r=\"Tosefta Eruvin 11:21\"", "to": "r=\"Tosefta Eruvin 8:14\"", "why": "by the sense"},
+ {"note": 40, "from": "r=\"Tosefta Kelim Bava Kamma 3:11\"", "to": "r=\"Tosefta Kelim Kamma 3:6\"", "why": "by the sense"},
+ {"note": 11, "from": "r=\"Jerusalem Talmud Terumot 8:45\"", "to": "r=\"Jerusalem Talmud Terumot 8:3:23\"", "why": "by the sense"},
+ {"note": 28, "from": "r=\"Jerusalem Talmud Nedarim 6:39\"", "to": "r=\"Jerusalem Talmud Nedarim 6:2:3\"", "why": "by the sense"},
+ {"note": 36, "from": "r=\"Jerusalem Talmud Sheviit 9:39\"", "to": "r=\"Jerusalem Talmud Sheviit 9:4:4\"", "why": "by the sense"},
+ {"note": 36, "from": "r=\"Jerusalem Talmud Terumot 8:45\"", "to": "r=\"Jerusalem Talmud Terumot 8:3:11\"", "why": "by the sense"},
+ {"note": 45, "from": "r=\"Jerusalem Talmud Avodah Zarah 3:42\"", "to": "r=\"Jerusalem Talmud Avodah Zarah 3:1:17\"", "why": "by the sense"}
 ],
 "204": [
  {"para": 2, "from": "Nach rabbinischer Auffassung", "to": "[p. 296] Nach rabbinischer Auffassung", "why": "read on the scan"},
@@ -7657,7 +7915,8 @@
  {"note": 65, "from": "r=\"Jerusalem Talmud Bava Metzia 2:2\"", "to": "r=\"Jerusalem Talmud Bava Metzia 2:2:3\"", "why": "by the sense"},
  {"note": 65, "from": "r=\"Tosefta Niddah 5:16\"", "to": "r=\"Tosefta Niddah 5:7\"", "why": "by the sense"},
  {"note": 34, "from": "<a r=\"Book of Tobit 5:56\">Tob 5,56</a>", "to": "Tob 5,56", "why": "by the sense"},
- {"note": 31, "from": "על גבי מפולת", "to": "על גבי מפסלת", "why": "read on the scan"}
+ {"note": 31, "from": "על גבי מפולת", "to": "על גבי מפסלת", "why": "read on the scan"},
+ {"note": 17, "from": "<a r=\"Graetz, Geschichte der Juden 178:13\">4³ 145</a>", "to": "4³ 145", "why": "by the sense"}
 ],
 "209": [
  {"para": 2, "from": "Hebracorum", "to": "Hebraeorum", "why": "by the sense"},
@@ -7672,7 +7931,13 @@
  {"note": 41, "from": "und וגונדו", "to": "und גונדו", "why": "read on the scan"},
  {"note": 18, "from": "<a r=\"Tosefta Bava Metzia 7:13\">TBm 7,13</a> s. A. 18. תייר", "to": "[p. 667] <a r=\"Tosefta Bava Metzia 7:13\">TBm 7,13</a> s. A. 18. תייר", "why": "read on the scan"},
  {"note": 18, "from": "שהשיירות מצויות", "to": "שהשיירות מצוייות", "why": "read on the scan"},
- {"note": 36, "from": "<a r=\"Eruvin 53b\">bʿErub 53ᵇ</a> am Scheidewege", "to": "[p. 668] <a r=\"Eruvin 53b\">bʿErub 53ᵇ</a> am Scheidewege", "why": "read on the scan"}
+ {"note": 36, "from": "<a r=\"Eruvin 53b\">bʿErub 53ᵇ</a> am Scheidewege", "to": "[p. 668] <a r=\"Eruvin 53b\">bʿErub 53ᵇ</a> am Scheidewege", "why": "read on the scan"},
+ {"note": 7, "from": "r=\"Tosefta Avodah Zarah 1:16\"", "to": "r=\"Tosefta Avodah Zarah 1:3\"", "why": "by the sense"},
+ {"note": 7, "from": "r=\"Tosefta Bava Metzia 8:25\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 8:25\"", "why": "by the sense"},
+ {"note": 17, "from": "r=\"Tosefta Bava Metzia 7:13\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 7:13\"", "why": "by the sense"},
+ {"note": 18, "from": "r=\"Tosefta Bava Metzia 7:13\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 7:13\"", "why": "by the sense"},
+ {"note": 19, "from": "r=\"Tosefta Bava Metzia 7:13\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 7:13\"", "why": "by the sense"},
+ {"note": 33, "from": "r=\"Tosefta Shabbat 7:13\"", "to": "r=\"Tosefta Shabbat (Lieberman) 7:13\"", "why": "by the sense"}
 ],
 "210": [
  {"para": 2, "from": "Auf die Römerstraßen nun", "to": "[p. 324] Auf die Römerstraßen nun", "why": "read on the scan"},
@@ -7743,7 +8008,9 @@
  {"note": 51, "from": "r=\"Tosefta Yevamot 14:7\"", "to": "r=\"Tosefta Yevamot (Lieberman) 14:7\"", "why": "by the sense"},
  {"note": 13, "from": "פרשת העִיבור", "to": "פרשת העיבור", "why": "read on the scan"},
  {"note": 13, "from": "wo עִבור לעיר", "to": "wo עבור לעיר", "why": "read on the scan"},
- {"note": 48, "from": "לפי הפונדק, לפי הדרך", "to": "לפי הדרך, לפי הפונדק", "why": "read on the scan"}
+ {"note": 48, "from": "לפי הפונדק, לפי הדרך", "to": "לפי הדרך, לפי הפונדק", "why": "read on the scan"},
+ {"note": 52, "from": "<a r=\"Graetz, Geschichte der Juden 176:6\">4³ 110</a>", "to": "4³ 110", "why": "by the sense"},
+ {"note": 53, "from": "<a r=\"Graetz, Geschichte der Juden 178:3\">4³ 136</a>", "to": "4³ 136", "why": "by the sense"}
 ],
 "211-212": [
  {"para": 2, "from": "ܡܥܒܪܢ", "to": "ܡܥܒܪܐ", "why": "read on the scan"},
@@ -7764,7 +8031,8 @@
  {"note": 19, "from": "r=\"Jerusalem Talmud Beitzah 5:2\"", "to": "r=\"Jerusalem Talmud Beitzah 5:2:9\"", "why": "by the sense"},
  {"note": 21, "from": "r=\"Yoma 87b\"", "to": "r=\"Yoma 87a\"", "why": "by the sense"},
  {"note": 24, "from": "עריכה", "to": "עריסה", "why": "read on the scan"},
- {"note": 29, "from": "ופרים", "to": "ופריס", "why": "by the sense"}
+ {"note": 29, "from": "ופרים", "to": "ופריס", "why": "by the sense"},
+ {"note": 13, "from": "<a r=\"Graetz, Geschichte der Juden 185:5\">4³, 251</a>", "to": "4³, 251", "why": "by the sense"}
 ],
 "213-215": [
  {"para": 3, "from": "רֹכב", "to": "רכב", "why": "read on the scan"},
@@ -7968,7 +8236,12 @@
  {"note": 15, "from": "r=\"Jerusalem Talmud Sanhedrin 6:7:3\"", "to": "r=\"Jerusalem Talmud Sanhedrin 6:10:4\"", "why": "by the sense"},
  {"note": 16, "from": "r=\"Jerusalem Talmud Yevamot 12:2:3\"", "to": "r=\"Jerusalem Talmud Yevamot 12:5:2\"", "why": "by the sense"},
  {"note": 18, "from": "r=\"Jerusalem Talmud Pesachim 4:1:7\"", "to": "r=\"Jerusalem Talmud Pesachim 4:1:9\"", "why": "by the sense"},
- {"note": 11, "from": "<a r=\"Bava Batra 22a\">bBb 22ᵃ</a>", "to": "[p. 691] <a r=\"Bava Batra 22a\">bBb 22ᵃ</a>", "why": "read on the scan"}
+ {"note": 11, "from": "<a r=\"Bava Batra 22a\">bBb 22ᵃ</a>", "to": "[p. 691] <a r=\"Bava Batra 22a\">bBb 22ᵃ</a>", "why": "read on the scan"},
+ {"note": 1, "from": "r=\"Tosefta Avodah Zarah 1:5\"", "to": "r=\"Tosefta Avodah Zarah 1:3\"", "why": "by the sense"},
+ {"note": 4, "from": "r=\"Tosefta Avodah Zarah 1:8\"", "to": "r=\"Tosefta Avodah Zarah 1:3\"", "why": "by the sense"},
+ {"note": 6, "from": "r=\"Tosefta Avodah Zarah 1:5\"", "to": "r=\"Tosefta Avodah Zarah 1:3\"", "why": "by the sense"},
+ {"note": 10, "from": "r=\"Tosefta Bava Metzia 3:20\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 3:20\"", "why": "by the sense"},
+ {"note": 18, "from": "r=\"Tosefta Moed Katan 2:14\"", "to": "r=\"Tosefta Moed Katan (Lieberman) 2:14\"", "why": "by the sense"}
 ],
 "220": [
  {"para": 2, "from": "finden [p. 362] sich in den einzelnen Stadtteilen", "to": "finden sich in den einzelnen [p. 362] Stadtteilen", "why": "read on the scan"},
@@ -8042,7 +8315,17 @@
  {"note": 44, "from": "r=\"Jerusalem Talmud Yevamot 7:2\"", "to": "r=\"Jerusalem Talmud Yevamot 7:3:4\"", "why": "by the sense"},
  {"note": 44, "from": "r=\"Jerusalem Talmud Bava Metzia 5:8\"", "to": "r=\"Jerusalem Talmud Bava Metzia 5:6:2\"", "why": "by the sense"},
  {"para": 3, "from": "בַּטֵּל", "to": "בִּטֵּל", "why": "read on the scan"},
- {"note": 29, "from": "רַמָּה", "to": "רִמָּה", "why": "read on the scan"}
+ {"note": 29, "from": "רַמָּה", "to": "רִמָּה", "why": "read on the scan"},
+ {"note": 10, "from": "r=\"Tosefta Bava Kamma 6:25\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:25\"", "why": "by the sense"},
+ {"note": 10, "from": "r=\"Tosefta Bava Metzia 2:14\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 2:14\"", "why": "by the sense"},
+ {"note": 11, "from": "r=\"Tosefta Bava Kamma 6:28\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:28\"", "why": "by the sense"},
+ {"note": 13, "from": "r=\"Tosefta Bava Kamma 6:28\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:28\"", "why": "by the sense"},
+ {"note": 15, "from": "r=\"Tosefta Bava Kamma 6:28\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:28\"", "why": "by the sense"},
+ {"note": 16, "from": "r=\"Tosefta Bava Batra 2:15\"", "to": "r=\"Tosefta Bava Batra (Lieberman) 2:15\"", "why": "by the sense"},
+ {"note": 17, "from": "r=\"Tosefta Bava Metzia 8:27\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 8:27\"", "why": "by the sense"},
+ {"note": 22, "from": "r=\"Tosefta Bava Kamma 6:25\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 6:25\"", "why": "by the sense"},
+ {"note": 29, "from": "r=\"Tosefta Bava Metzia 3:19\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 3:19\"", "why": "by the sense"},
+ {"note": 38, "from": "r=\"Tosefta Sheviit 6:22\"", "to": "r=\"Tosefta Sheviit (Lieberman) 6:22\"", "why": "by the sense"}
 ],
 "221": [
  {"para": 6, "from": "(גְּלָה)", "to": "(גֻּלָּה)", "why": "read on the scan"},
@@ -8113,7 +8396,8 @@
  {"note": 22, "from": "r=\"Nedarim 28b\"", "to": "r=\"Nedarim 28a\"", "why": "by the sense"},
  {"note": 23, "from": "r=\"Mishnah Kelim 16:17\"", "to": "r=\"Mishnah Kelim 17:16\"", "why": "by the sense"},
  {"note": 24, "from": "r=\"Jerusalem Talmud Bava Batra 8:8\"", "to": "r=\"Jerusalem Talmud Bava Batra 8:7:2\"", "why": "by the sense"},
- {"note": 24, "from": "r=\"Jerusalem Talmud Kiddushin 4:7\"", "to": "r=\"Jerusalem Talmud Kiddushin 4:7:2\"", "why": "by the sense"}
+ {"note": 24, "from": "r=\"Jerusalem Talmud Kiddushin 4:7\"", "to": "r=\"Jerusalem Talmud Kiddushin 4:7:2\"", "why": "by the sense"},
+ {"note": 9, "from": "<a r=\"Graetz, Geschichte der Juden 189:11\">4³ 315</a>", "to": "4³ 315", "why": "by the sense"}
 ],
 "223": [
  {"para": 3, "from": "Es gibt Naturprodukte", "to": "[p. 378] Es gibt Naturprodukte", "why": "read on the scan"},
@@ -8234,7 +8518,11 @@
  {"note": 18, "from": "סחט = שחט", "to": "סחט = שׂחט", "why": "read on the scan"},
  {"note": 7, "from": "מצומצמת, מכוונת", "to": "מכוונת, מצומצמת", "why": "read on the scan"},
  {"note": 21, "from": "r=\"Mishnah Yoma 6:8\"", "to": "r=\"Mishnah Yoma 6:4\"", "why": "by the sense"},
- {"note": 27, "from": "r=\"Mishnah Yoma 6:8\"", "to": "r=\"Mishnah Yoma 6:4\"", "why": "by the sense"}
+ {"note": 27, "from": "r=\"Mishnah Yoma 6:8\"", "to": "r=\"Mishnah Yoma 6:4\"", "why": "by the sense"},
+ {"note": 21, "from": "r=\"Tosefta Bava Metzia 2:25\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 2:25\"", "why": "by the sense"},
+ {"note": 32, "from": "r=\"Tosefta Bava Batra 6:27\"", "to": "r=\"Tosefta Bava Batra (Lieberman) 6:27\"", "why": "by the sense"},
+ {"note": 32, "from": "r=\"Tosefta Bava Batra 6:19\"", "to": "r=\"Tosefta Bava Batra (Lieberman) 6:19\"", "why": "by the sense"},
+ {"note": 28, "from": "<a r=\"Graetz, Geschichte der Juden 173:1\">4³ 41</a>", "to": "4³ 41", "why": "by the sense"}
 ],
 "227": [
  {"para": 1, "from": "(גדיש, גודש)", "to": "(גודש, גדוש)", "why": "read on the scan"},
@@ -8398,7 +8686,8 @@
  {"note": 44, "from": "r=\"Jerusalem Talmud Kiddushin 1:1:20\">j 1,1", "to": "r=\"Jerusalem Talmud Kiddushin 1:1:23\">j 1,1", "why": "by the sense"},
  {"note": 4, "from": "r=\"Mishnah Ketubot 13:8\">MKethub 13,8</a>, T E.", "to": "r=\"Mishnah Ketubot 13:11\">MKethub 13,8</a>, T E.", "why": "by the sense"},
  {"note": 4, "from": "r=\"Mishnah Ketubot 13:8\">MKethub 13,8</a> (T", "to": "r=\"Mishnah Ketubot 13:11\">MKethub 13,8</a> (T", "why": "by the sense"},
- {"note": 8, "from": "r=\"Mishnah Bava Kamma 9:3\">MBḳ", "to": "r=\"Mishnah Bava Kamma 9:2\">MBḳ", "why": "by the sense"}
+ {"note": 8, "from": "r=\"Mishnah Bava Kamma 9:3\">MBḳ", "to": "r=\"Mishnah Bava Kamma 9:2\">MBḳ", "why": "by the sense"},
+ {"note": 5, "from": "<a r=\"Graetz, Geschichte der Juden 178:8\">4³ 141</a>", "to": "4³ 141", "why": "by the sense"}
 ],
 "230-232": [
  {"para": 1, "from": "(חרין)", "to": "(חרץ)", "why": "read on the scan"},
@@ -8462,7 +8751,12 @@
  {"para": 4, "from": "[p. 413] Kleingeld", "to": "Klein[p. 413]geld", "why": "read on the scan"},
  {"para": 7, "from": "[p. 416] Fußbodens", "to": "Fuß[p. 416]bodens", "why": "read on the scan"},
  {"note": 27, "from": "r=\"Jerusalem Talmud Sanhedrin 3:13\"", "to": "r=\"Jerusalem Talmud Sanhedrin 3:12:3\"", "why": "by the sense"},
- {"note": 40, "from": "r=\"Tosefta Maaser Sheni 4:5\"", "to": "r=\"Tosefta Maaser Sheni 5:4\"", "why": "by the sense"}
+ {"note": 40, "from": "r=\"Tosefta Maaser Sheni 4:5\"", "to": "r=\"Tosefta Maaser Sheni 5:4\"", "why": "by the sense"},
+ {"note": 11, "from": "r=\"Tosefta Bava Metzia 3:19\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 3:19\"", "why": "by the sense"},
+ {"note": 14, "from": "r=\"Tosefta Bava Metzia 3:19\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 3:19\"", "why": "by the sense"},
+ {"note": 17, "from": "r=\"Tosefta Bava Kamma 10:22\"", "to": "r=\"Tosefta Bava Kamma (Lieberman) 10:22\"", "why": "by the sense"},
+ {"note": 20, "from": "r=\"Tosefta Bava Metzia 3:20\"", "to": "r=\"Tosefta Bava Metzia (Lieberman) 3:20\"", "why": "by the sense"},
+ {"note": 39, "from": "r=\"Tosefta Kelim Bava Batra 6:6\"", "to": "r=\"Tosefta Kelim Batra 6:2\"", "why": "by the sense"}
 ],
 "233-234": [
  {"para": 2, "from": "ʿAdda ben ʿAhaba", "to": "ʾAdda ben ʾAhaba", "why": "read on the scan"},
@@ -8955,7 +9249,8 @@
  {"note": 33, "from": "r=\"Tosefta Kelim Bava Metzia 5:10\"", "to": "r=\"Tosefta Kelim Metzia 5:8\"", "why": "by the sense"},
  {"note": 34, "from": "r=\"Jerusalem Talmud Avodah Zarah 3:2\"", "to": "r=\"Jerusalem Talmud Avodah Zarah 3:2:3\"", "why": "by the sense"},
  {"note": 34, "from": "r=\"Jerusalem Talmud Taanit 1:4\"", "to": "r=\"Jerusalem Talmud Taanit 1:4:6\"", "why": "by the sense"},
- {"note": 40, "from": "הגרן", "to": "הגֹרן", "why": "read on the scan"}
+ {"note": 40, "from": "הגרן", "to": "הגֹרן", "why": "read on the scan"},
+ {"note": 26, "from": "<a r=\"Graetz, Geschichte der Juden 178:5\">4³ 138</a>", "to": "4³ 138", "why": "by the sense"}
 ],
 "253-254": [
  {"para": 1, "from": "[p. 108] kindlich übermütigen", "to": "kindlich [p. 108] übermütigen", "why": "read on the scan"},
@@ -9088,7 +9383,8 @@
  {"note": 6, "from": "<abbr t=\"A. KOHUT, Über die j. Angelologie und Daemonologie in ihrer Abhängigkeit vom Parsismus, Lpz. 1866\">KOHUT</abbr> a. a. O.", "to": "KOHUT a. a. O.", "why": "by the sense"},
  {"note": 7, "from": "<abbr t=\"A. KOHUT, Über die j. Angelologie und Daemonologie in ihrer Abhängigkeit vom Parsismus, Lpz. 1866\">KOHUT</abbr> S. 266", "to": "KOHUT S. 266", "why": "by the sense"},
  {"note": 6, "from": "der Satz in b ועשר באדר [p. 299] aus", "to": "der Satz [p. 299] in b ועשר באדר aus", "why": "read on the scan"},
- {"note": 15, "from": "r=\"Jerusalem Talmud Avodah Zarah 3:3\"", "to": "r=\"Jerusalem Talmud Avodah Zarah 3:3:4\"", "why": "by the sense"}
+ {"note": 15, "from": "r=\"Jerusalem Talmud Avodah Zarah 3:3\"", "to": "r=\"Jerusalem Talmud Avodah Zarah 3:3:4\"", "why": "by the sense"},
+ {"note": 10, "from": "<a r=\"Graetz, Geschichte der Juden 190:10\">4³ 326</a>", "to": "4³ 326", "why": "by the sense"}
 ],
 "260": [
  {"para": 3, "from": "verrät [p. 133] sich nicht so sehr", "to": "verrät sich nicht so [p. 133] sehr", "why": "read on the scan"},
@@ -9755,6 +10051,7 @@
  {"para": 28, "from": "Vgl. טבול", "to": "Vgl. טִבּוּל", "why": "read on the scan"},
  {"para": 108, "from": "r=\"Jerusalem Talmud Pesachim 4:9\"", "to": "r=\"Jerusalem Talmud Pesachim 4:9:9\"", "why": "by the sense"},
  {"para": 114, "from": "פטם", "to": "פִּטֵּם", "why": "read on the scan"},
+ {"para": 106, "from": "r=\"Mishnah Bava Kamma 6:7\"", "to": "r=\"Mishnah Bava Kamma 6:5\"", "why": "by the sense"},
  {"para": 132, "from": "S. 184.", "to": "[p. 369] S. 184.", "why": "read on the scan"},
  {"para": 157, "from": "S. [p. 371] 288.", "to": "[p. 371] S. 288.", "why": "read on the scan"},
  {"para": 182, "from": "S. 416.", "to": "[p. 373] S. 416.", "why": "read on the scan"},
