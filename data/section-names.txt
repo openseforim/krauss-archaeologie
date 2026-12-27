@@ -293,7 +293,7 @@
 293 The teacher
 294 The pupil
 295 The treatment of teachers and pupils
-296 Reading aloud
+296 Learning aloud
 297 Habituation
 298 The subjects taught
 299 The course of instruction

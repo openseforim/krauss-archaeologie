@@ -474,3 +474,4 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Asheri (Rosh): the § may be counted through the whole tractate (add up the chapters). Abaye's Mutter "mother". Never "perhaps he meant ..." in a translator's note.
 - Before ספרא a strange word can be the name of a teacher (מינקי). Test page references inside volume III too.
 - A worn ת looks like ה: 10x before "[print: ...]". Midrash Zuta: corpora\wikisource (Ecclesiastes 7-9 missing).
+- A kaf, bet or pe in an odd word can be a broken samekh.
