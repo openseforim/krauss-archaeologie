@@ -23,6 +23,19 @@ def test_every_note_has_its_call():
     print(f"   {notes:,} notes, {calls} second calls")
 
 
+def test_links_to_the_dictionary():
+    import lehnwoerter as L
+    pages = {"254": [["טבון", "tet-01.html#u1"], ["טבלא", "tet-01.html#u9"]], "300": [["כרכד", "kaf-08.html#u2"]]}
+    cite = "<i>Lehnwörter</i>, vol. II, p. "
+    a = L.link(f"<bdi>טַבְלָא</bdi>, see {cite}254b.", pages)
+    assert 'href="/krauss-lehnwoerter/tet-01.html#u9"' in a and "entry טבלא" in a, a
+    assert "tet-01.html#u1" in L.link(f"See {cite}254.", pages)                 # no headword near: the first entry of the page
+    assert L.link(f"{cite}999", pages) == f"{cite}999"                          # a page that the dictionary has not
+    inside = f'<a href="x">{cite}254</a>'
+    assert L.link(inside, pages) == inside                                      # never a link in a link
+    assert L.link("<i>Lehnwörter</i>, vol. I, p. 254", pages) == "<i>Lehnwörter</i>, vol. I, p. 254"
+
+
 def test_page_starts_are_found():
     """Every page start stands one time in the pieces, in the right order, in the whole work."""
     want = {"text": [], "notes": []}

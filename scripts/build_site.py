@@ -8,6 +8,7 @@ import re
 import sys
 from pathlib import Path
 
+import lehnwoerter
 from oskit import german
 from oskit.german import plain
 
@@ -72,6 +73,7 @@ German text: {ITKIN}.</p>
 
     def __init__(self, root: Path):
         super().__init__(root)
+        self.dictionary = self.data(lehnwoerter.DATA.name)
         # Krauss's addenda (vol. III, pp. 359-376) at their places: data/addenda-places.json, one object for each addendum (its row in
         # s301, the segment and the English words behind which the mark comes). The numbers begin again on each page.
         self.addenda, self.add_at = {}, {}                                     # (slug, part, k) -> [(words, number)]; row of s301 -> (file, number)
@@ -103,6 +105,11 @@ German text: {ITKIN}.</p>
             for x in (de["main"], en["main"]):
                 x[i:j] = [{**r, "page": page} for r in x[i:j]]
                 x[:] = x[:to] + x[i:j] + x[to:i] + x[j:]
+
+    def convert(self, t: str, lang: str, vol: int, before: str = "", second=None) -> str:
+        """The English also gets a link from each citation of Krauss's dictionary to its entry on this site."""
+        t = super().convert(t, lang, vol, before, second)
+        return lehnwoerter.link(t, self.dictionary) if lang == "en" else t
 
     def own_marks(self, t: str) -> str:
         return re.sub(r"\{ad:(\w+)\}", r'<sup class="tn ad" id="adr-\1"><a href="#ad-\1" title="Krauss’s addendum">+\1</a></sup>', t)
