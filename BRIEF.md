@@ -361,3 +361,9 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - גִּפֵּם "vergipsen" is גִּפֵּס (samekh), "coat with gypsum".
 - Pottery (§§ 198-200): Brennofen "kiln", Töpferton "potter's clay", סדן "block", Glasur "glaze", רמץ "glowing ash". Sefaria: Tosefta Kelim Kamma 3:8 = 3:4, 3:13 = 3:6, 3:14 = 3:7; Bava Metzia 8:27 = 8:10, 6:3 = 6:2.
 - Leather (§§ 192-194): Pergament "parchment", גויל <i>gevil</i>, קלף <i>kelaf</i>, סקורטיא "leather apron", קטבוליא "underlay", תכריך "wrapper", תיק "case", חמת "skin", Riemer "strap maker", "hair side / flesh side".
+- Trades (§§ 189-191): Akkord "by the job", Bader "barber-surgeon", "bath attendant", "wool carder", קרר "carter", "cooper", "groats maker".
+- A wrong number of the print stays in the German; only the link address is corrected. "Sifre Deuteronomy § N", never "Sifrei". Two numbers on one note: the second is taken out of the note text.
+- Tanning (§ 192): Gerber "tanner", Lohe "bark", Beize "bate / steep", Weißgerberei "tawing", Sämischgerberei "chamois (oil) tanning", Abdecker "knacker", Haut and Fell "hide", Saffian "morocco", Korduan "cordovan".
+- When Krauss rejects a reading ("nicht ..."), check dalet and resh at high zoom. "vorher" can be "beforehand".
+- A bare name with "S. N" can be a person named earlier in the same volume. A final nun goes below the line, a vav does not. Open Levy at the cited page before a rare word is glossed.
+- Carpentry (§§ 195-197): גולמין "blank", נסר "board / lath", חמור "trestle", Zapfen "tenon", Dübel "dowel", Hobel "plane", נסורת "carpenters' waste", Reifen "hoop", Bast "bast".
