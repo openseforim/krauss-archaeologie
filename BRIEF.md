@@ -414,3 +414,11 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - "[print: ...]" only for a PROVED slip; for another numbering change only the link; for a probable slip "[perhaps a slip for ...]".
 - Meals (§ 241): Morgenbrot / Abendbrot "morning bread" / "evening bread", אסתניס "delicate person" (samekh), Zukost "relish", <i>ariston</i>, <i>prandium</i>, <i>cena</i> stay.
 - "b" after a Yerushalmi reference can mean another tractate (Bava Batra). Printed numbers stay in the German. Search defective spellings before "not found".
+- Music (§§ 247-249): הכה "strike up", Intonieren "give the opening note", <i>abbub</i>, <i>shofar</i>, Schalmeien "shepherds' pipes", Schlaginstrumente "percussion instruments", Luftlöcher "finger holes", Klageweiber "wailing women", Thorakantillation "cantillation of the Torah".
+- Charity (§§ 244-246): Armenwesen "care of the poor", Armenpflege "poor relief", Wohltätigkeit "charity", Almosen "alms", Armenzehent "poor man's tithe", Feldecke "corner of the field", Nikodemos "Nakdimon", עניי כותים "the Cuthean (Samaritan) poor".
+- Tosefta passage missing at the address: try the "(Lieberman)" text. Krauss's sense against the printed Talmud: look in Levy for the reading of the <i>Arukh</i>.
+- Open the source also for a short statement ("a friendly gesture"). Test a page mark also where it stands at the start of a sentence.
+- "nicht etwa" = "not, as one might expect". "Sukkot", not "Feast of Booths". "Berliner" with a page near 440 is his <i>Raschi</i>. Tosefta Maasrot: test first without "(Lieberman)". Each changed link goes into the doubts too.
+- Order of the meal (§ 242): Vorkost "appetizer", Nachtisch "dessert", Gang "course", Tunke "dip", Gastmahl "banquet", Tischgesellschaft "company at table", Bediener "attendant", Tischgebet "grace", Sangen "parched ears". "j. Agg." = editions of the Yerushalmi. Tosefta Pesachim 10 needs "(Lieberman)".
+- A rule without a source: search its Aramaic key words, also in spelling variants. In a Hebrew line with brackets check the order on the scan.
+- ברשות with an owner or heir "with the permission of". Brotneid "rivalry over bread". "Gentile" beside גוי in the same passage, else "pagan".

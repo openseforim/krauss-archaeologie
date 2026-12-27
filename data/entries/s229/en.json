@@ -1,0 +1,806 @@
+{
+ "main": [
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 404,
+   "para": 1,
+   "text": "<b>229.</b> <b>Coins.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 404,
+   "para": 1,
+   "text": "Ancient Jewish coinage has been studied very thoroughly^{631}), so that we can confine ourselves here to the most important rabbinic data."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 404,
+   "para": 1,
+   "text": "The general terms are: 1. ממון (in the New Testament μαμωνᾶς), not so much money as property, the value of a thing in money; 2. דמים, purchase price, money; 3. above all מעות, money (from מעי, מעה, meaning, like biblical Hebrew גרה, a kernel or bean, with reference to the small round coins in circulation); with sound instinct and from reliable tradition, biblical Hebrew גרה is rendered in Aramaic by מעין and in the Greek of the Septuagint by obol; 4. as already in the Bible, כסף, properly silver, then silver as a means of purchase, that is, money; 5. מטבע, the minted coin (see below)^{632})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 404,
+   "para": 2,
+   "text": "It could be claimed with some justice that <b>all</b> existing coins were current in Jerusalem, for the Jewish pilgrims to the festivals brought coins of the most varied kinds together there^{633})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 404,
+   "para": 2,
+   "text": "Thus the rabbis came to know, besides 1. the money of Palestine (מעות ארץ ישראל), which in a narrower sense was also called “Jerusalem” money and which, as the current money of the country (מעות מדינה, roughly <i>moneta nostras</i>), was contrasted above all with that of Tyrian mintage (see below), 2. Babylonian, 3. Elamite, 4. Median and 5. Cappadocian money^{634}). 6. For a time people also spoke of the revolutionary money (מטבע מרוד) of Bar Kokhba (מעות כוזביות), which naturally soon went out of circulation^{635}). 7. Many kinds of money are named after the emperor of the day as the supreme authority over the mint: Neronian, Trajanic, Hadrianic, Severan and Gordian money, with an exact statement of the denomination that was in circulation from this emperor or that^{636})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 404,
+   "para": 2,
+   "text": "The imperial coins bore the name of the ruler who had them minted (שום מלכים [the name of kings])^{637})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 404,
+   "para": 2,
+   "text": "Coins of this kind changed quickly, since a new ruler used to declare the issues of his predecessor invalid (פִּסֵּל), and the metal of the coins could also suffer damage (see below). One therefore had to take great care that a coin was in fact current (biblical Hebrew כסף עֹבֵר [current silver], 2 Kings 12:5, cf. Genesis 23:16; rabbinic Hebrew יצא = [p. 405] Aramaic סגי; also Aramaic חריף, hence פריטי חריפי, current copper coins)^{638})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "Some antiquarian statements laid down by the rabbis are of great historical value."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "“At first, when the Jews went home from the Babylonian exile, they paid their obligatory shekel in drachmas (דרכונות, see below); then they began to pay it in silver pieces (סלעים); later again in minted pieces (טבעים, that is, in half silver pieces); and finally in denarii.”"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "“Wherever the Bible says ‘silver’ (כסף) without further definition, it means ‘Tyrian silver’ (כסף צורי), whereas the ‘silver’ of the rabbis is the current silver of the country.”"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "“Tyrian,” moreover, is identical with “Jerusalem” silver."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "In particular there is a Tyrian mina, a Tyrian <i>sela</i> and a Tyrian denarius."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "This is not to be taken to mean that “the silver circulating in the East came for the most part from the Tyrian mines” (Movers); it refers to the Tyrian coinage, which alone dominated the market, and this is why the shekel = <i>kesef</i> = ἀργύριον had the value that Tyre gave it."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "A tannaitic text reckons 6 silver <i>ma'ah</i> (מעה) to 1 denarius; but 4 denarii go to 1 <i>sela</i>, so that 24 <i>ma'ah</i> = 1 <i>sela</i>, and that is precisely the Tyrian standard (Boeckh)."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "The Tyrian silver coin weighs 14.34 g; ¹/₂₄ of this is therefore 0.5975 g, and that is the rabbinic <i>ma'ah</i>."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "The marriage settlement due to the wife (p. 44) and the 5 silver pieces for the redemption of the firstborn son (p. 18) had to be paid strictly by the old Tyrian standard^{639})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "A very frequent statement says that every “shekel” of the Pentateuch means silver coins (סלעים), every one in the Prophets <i>litras</i> (pounds), and every one in the Hagiographa hundredweights (p. 403). This shows clearly how well people knew that currency is subject to the changes of time^{640})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "The shekel contained (according to Exodus 30:13) 20 <i>gerah</i> = 11.95 g. But the half-shekel (מחצית השקל), so important for ritual and for history, is on the other hand set at 6 גרמסין (= γραμμάριον = <i>scrupulum</i>), the scruple being ¹/₂₄ of an ounce = 1.137 g (the ounce 24 × 1.137 = 327.45 g){tn:a}."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 405,
+   "para": 3,
+   "text": "By the above, however, ¹/₂ shekel = ¹/₄₈ <i>libra</i>, so that 1 shekel = ¹/₂₄ <i>libra</i> and ought to weigh 13.65 g; this leaves a difference of 1.70 g. It may help to explain this that the didrachm of Josephus, too, can be shown to have fallen in value, and that even the [p. 406] tetradrachm sank to a Phoenician didrachm (to half!)."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 3,
+   "text": "The common shekel had in fact sunk to half of the sacred shekel and was consequently = ¹/₂ <i>sela</i> (see under <i>kikkar</i>)^{641})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 4,
+   "text": "1. The mina (מנה, μνᾶ, μινᾶ) often figures as the unit of weight for figs, spices, wool, meat and the like^{642})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 4,
+   "text": "It is particularly worth noting (because of Daniel 5:25) that פרס = half stands beside it^{643})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 4,
+   "text": "One kind is called the “Italian” mina (מנה איטלקי)^{644})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 4,
+   "text": "The Italian mina contains 100 denarii, while the Roman pound contains only 96."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 4,
+   "text": "The Jewish mina is therefore = 1¹/₂₄ Roman pounds."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 4,
+   "text": "On another reckoning 1 mina = 25 shekels (see above), or again 1 shekel = 12 <i>scrupula</i>, and 1 mina therefore (12 × 25) = 300 <i>scrupula</i>, which again makes the Jewish mina = 1¹/₂₄ Roman pounds, for the Roman pound had only 288 <i>scrupula</i>."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 4,
+   "text": "Besides this there was a mina that contained 40 shekels or <i>selas</i>, and also one of 50 shekels (the sacred mina was, after all, double)^{645})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 4,
+   "text": "Regarded purely as money, the mina is = 200 <i>zuz</i> (see below){tn:b}."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 5,
+   "text": "2. The <i>sela</i> (see p. 399) corresponds to the tetradrachm or the stater."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 5,
+   "text": "As many data show, it contained 4 denarii^{646})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 5,
+   "text": "It was worth twice as much in Judea as in Galilee (cf. the double currency of the sanctuary)."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 5,
+   "text": "The explanation may be that <i>sela</i> was in a way “money” in general; people, as is expressly said, used to call even the half-<i>zuz</i> a <i>sela</i>, and thus 10 <i>zuz</i> in Judea were = 5 <i>selas</i> in Galilee^{647})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 5,
+   "text": "There occur Syrian [perhaps a slip for Tyrian], current, Neronian, Severan and counterfeit (סלעים מהגניות?)"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 5,
+   "text": "silver coins^{648})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 6,
+   "text": "3. The gold denarius (דינר זהב = δηνάριον) is the [<i>denarius</i>] <i>aureus</i> of the Romans and contains 25 silver denarii."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 6,
+   "text": "Rather like our ducats, it was highly prized because it kept its value undiminished, and for that very reason it was not a coin of everyday circulation^{649})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 7,
+   "text": "4. The silver denarius (דינר כסף), often simply called denarius, is identical with the <i>zuz</i> (זוז) and is in very common use^{650})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 406,
+   "para": 7,
+   "text": "As is only to be expected, the denarius of the Tyrian standard also occurs^{651}). We know besides the Trajanic, the Hadrianic and the Gordian denarius^{652}), and also the typical imperial denarius (דינר קיסראנא), that is, the denarius with the inscription Καίσαρος, “Caesar's,” which circulated in Palestine, was minted anew on every special occasion and [p. 407] shown around, and has become famous through the passage in the Gospels: “Render unto Caesar the things that are Caesar's”^{653})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 7,
+   "text": "From abroad we know the Arabian denarius (presumably an issue of the Nabataean kings) and the <i>sianki</i> denarii (presumably named after a people of South Arabia), signs that point to the importance of the Arabian trade in frankincense (p. 359)^{654})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 7,
+   "text": "In דינרין קר[מ]טין we may perhaps recognize the coins of the money changers (= κερματιστής [print: κρεματιστής])^{655})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 7,
+   "text": "The names of two denarii withdrawn from circulation (דינר אניגרא and דינר אנקא) are not clear to us^{656})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 8,
+   "text": "5. זוז, <i>zuz</i> (roughly “the glittering one”), is identical with the silver denarius and is also equated with the quarter-shekel. Yet there seems also to have been a <i>zuz</i> twice as large, that is, = ¹/₂ shekel—unless the statement in question, which refers to the biblical half-shekel, also reckoned its equivalent at double, a practice that we have observed several times^{657})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 8,
+   "text": "The expression “Judean <i>zuz</i>” can also be cited in support of this (Judean, that is, of Jerusalem, that is, sacred)^{658})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 8,
+   "text": "Because the expression <i>zuz</i> was used so very often (in the Middle Ages every kind of money is called <i>zuz</i>), it seems to have the sense of “money” in general in the Talmud too; at least that would be the simplest explanation of זוזי פשיטי = small coins or small change^{659})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 8,
+   "text": "The ordinary <i>zuz</i> amounts to 6 <i>ma'ah</i>, and the <i>ma'ah</i>, worth ¹/₆ of a silver denarius and corresponding also to the obol (p. 404), is expressly described as the smallest silver coin (סוף מטבע כסף)^{660})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 8,
+   "text": "From here on we have to do only with copper coins."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 9,
+   "text": "6. The commonest copper coin is the <i>as</i> (Old Latin <i>assarius</i>, Greek ἀσσάριον = איסר, sometimes expressly called the “Italian” איסר)^{661})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 9,
+   "text": "The rabbis put the <i>as</i> at ¹/₂₄ of the silver denarius; but in Rome the <i>as</i> had been ¹/₁₆ of the silver denarius, so that the rabbis must presumably mean the larger Tyrian denarius^{662})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 407,
+   "para": 9,
+   "text": "There is also mention of the <i>as</i> having become dearer (Aramaic אוקיר), probably a consequence of the financial mismanagement of the later emperors, who constantly debased the more valuable gold and silver money and withdrew it from circulation, so that the copper money was bound to rise in value of itself^{663})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 10,
+   "text": "[p. 408] 7. A piece of two <i>asses</i> was called <i>dupondius</i>, and that is the פונדיון of the Jews (cf. p. 378)."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 10,
+   "text": "The rabbis expressly remark that it contained two <i>asses</i>. They also calculate that 1 <i>sela</i> = 48 <i>pundion</i>; and since 1 <i>sela</i> = 24 <i>ma'ah</i>, 1 <i>pundion</i> = ¹/₂ <i>ma'ah</i>, with which the other calculation agrees: 2 <i>pundion</i> = 1 <i>ma'ah</i>^{664})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 10,
+   "text": "This coin, too, is expressly described as “Italian”^{665})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 11,
+   "text": "8. The smallest copper coin is the <i>perutah</i> (פרוטה, Aramaic plural פריטי), which amounts to only ¹/₈ of an <i>as</i>^{666})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 11,
+   "text": "In the New Testament the λεπτόν = the small one corresponds to it."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 11,
+   "text": "It does not fit into the Roman coinage system, and its name, too, is Semitic; it may therefore be assumed that it was minted in the country itself, and several specimens have in fact survived from Maccabean and Herodian times^{667})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 11,
+   "text": "It was certainly minted with a stamp, whereas a subspecies called פרוטטות bore no stamp^{668})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 11,
+   "text": "Its character as a native coin explains why it comes to the fore in many matters of religious and commercial life (e.g. in the betrothal of a woman, p. 35), and why the phrase “not worth a <i>perutah</i>” (cf. “not worth a penny”) is on everyone's lips^{669})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 11,
+   "text": "<i>Perutah</i> must also have taken on simply the sense of “money” in general, for only then could it be said: “On four kinds of money (פרוטות) no blessing rests,” where the subject is dishonest gain^{670})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 11,
+   "text": "In the Roman coinage system the counterparts would be מסימיס = <i>semis</i> (¹/₂ <i>as</i>) and <i>quadrans</i> (¹/₄ <i>as</i>, found also in the rabbis and in the New Testament: קדריונטס = κοδράντης)^{671})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 12,
+   "text": "9. The טריסית = <i>tressis</i> is equal to 3 <i>asses</i>."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 12,
+   "text": "That it belongs to this system is stated in the Mishnah as follows: If someone says, “You have a claim on me only for a silver denarius, a <i>tressis</i>, a <i>pundion</i> and a <i>perutah</i>,” he is liable to pay, for all these are <b>one</b> kind of coin (מין מטבע אחד)^{672}){tn:c}."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 12,
+   "text": "There was a <i>tressis</i> of Sepphoris and one of Tiberias^{673})."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 13,
+   "text": "Our sources have preserved the following tables of copper coins^{674}):"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 14,
+   "text": "A. The <i>perutah</i> = ¹/₈ <i>as</i>"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 15,
+   "text": "1 <i>as</i> = ¹/₂₄ silver denarius of 6 <i>ma'ah</i>"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 408,
+   "para": 16,
+   "text": "1 silver <i>ma'ah</i> = [2] <i>dupondii</i> (<i>pundion</i>)"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 17,
+   "text": "[p. 409] 1 <i>as</i> = 2 <i>semisses</i> (<i>semissis</i>)"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 18,
+   "text": "1 <i>semis</i> = 2 <i>quadrantes</i>"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 19,
+   "text": "1 <i>quadrans</i> = 2 <i>perutot</i>"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 20,
+   "text": "B. The <i>perutah</i> = ¹/₆ <i>as</i>"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 21,
+   "text": "1 <i>ma'ah</i> = 2 הרדסין (= <i>hordeum</i>){tn:d}"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 22,
+   "text": "1 הרדס = 2 הינצין, read ביצין (= <i>bes</i> = ²/₃ [print: ¹/₃] <i>as</i>)"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 23,
+   "text": "1 <i>bes</i> = [2] שמנין (roughly = an eighth, that is, ¹/₈ <i>ma'ah</i>)"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 24,
+   "text": "1 <i>shamen</i> = 2 <i>perutot</i>"
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 25,
+   "text": "10–15."
+  },
+  {
+   "type": "body",
+   "sec": 229,
+   "page": 409,
+   "para": 25,
+   "text": "The following occur only here and there in the Mishnah: טרפעיק = τροπαϊκά, Latin <i>victoriatus</i> = ¹/₂ denarius or quinarius; אספר = ἄσπρον (= לקן = λευκόν, white, cf. לבן below); דרכון, the Δαρεικός = <i>daricus</i>, the well-known Persian gold coin (biblical Hebrew אדרכן, p. 405). In the Midrash and Talmud there are סיסטרטין, plural of <i>sestertius</i>; פולס and פולר = φόλλις = <i>follis</i> and φολλάριον; and, frequently, אסתיר = στατήρ, stater (p. 292)^{675}). 16. לומא, לומין = νουμμίον = <i>nummus</i>, properly = coin in general, is regarded as a particular small coin^{676}). 17. רגיא, perhaps Persian, is a coin worth 3 <i>zuz</i>^{677})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{631})",
+   "text": "Literature in Schürer, <i>passim</i>; see the index, p. 70. Chief work: Madden, <i>Coins of the Jews</i>, London 1881. Th. Reinach, <i>Les Monnaies Juives</i>, 1887 (in <i>Actes et Conférences SÉJ</i>; also in English, enlarged by G. F. Hill, 1903). The same author, “Numismatics,” in <i>Jewish Encyclopedia</i>, vol. IX, pp. 350–356 (with literature and illustrations); see also <i>REJ</i> 51, pp. 217–244. Speck, <i>Handelsgeschichte</i>, vol. I, p. 130.",
+   "page": 712
+  },
+  {
+   "marker": "^{632})",
+   "text": "For גרה in Exodus 30:13 and Leviticus 27:25 Onkelos has מעין (while שקל is rendered by סלעא); see Bavli Bekhorot 50a. Targum <b>Jonathan</b> has the same for אגורה in 1 Samuel 2:36, and the Septuagint has ὄβολος for גרה and אגורה; גרה itself is no longer in living use.",
+   "page": 712
+  },
+  {
+   "marker": "^{633})",
+   "text": "Yerushalmi Maaser Sheni 1:2, 52d, line 17, כל המטבעות היו יוצאות בירושלים [all coins were current in Jerusalem] (ed. Zhitomir המעות); see Tosefta Shekalim 2:13, Bavli Bava Kamma 97b.",
+   "page": 712
+  },
+  {
+   "marker": "^{634})",
+   "text": "מעות ארץ ישראל [money of the Land of Israel], <a r=\"Mishnah Ketubot 13:11\">Mishnah Ketubot 13:8</a>, <a r=\"Tosefta Ketubot 12:13\">Tosefta Ketubot</a>, end, p. 275, line 16, Tosefta Bava Batra 11:3, p. 413, line 16 (probably the same as מנה מדינה [a mina of the province] as opposed to מנה צורי [a Tyrian mina], Bavli Bava Kamma 90b [print: 90a], and כסף מדינה [silver of the province] as opposed to כסף צורי [Tyrian silver], Bavli Bekhorot 50b, top of the page, where there is also כל כסף קצוב [all silver of a fixed amount]). — מעות ירושלמיות [Jerusalem money], <a r=\"Tosefta Maaser Sheni (Lieberman) 1:6\">Tosefta Maaser Sheni 1:6</a>, p. 86, line 22, Bavli Bava Kamma 97b. — מעות בבל [money of Babylonia], <a r=\"Tosefta Ketubot 12:13\">Tosefta Ketubot</a>, end, Bavli Ketubot 110b, Tosefta Bava Batra 11:3, p. 413, line 16, <a r=\"Tosefta Maaser Sheni (Lieberman) 1:6\">Tosefta Maaser Sheni 1:6</a>, Yerushalmi Maaser Sheni 1:2, 52d, line 15. Cf. <i>Mekhilta de-Rabbi Shimon bar Yoḥai</i> on Exodus 21:32, p. 133, כסף יכול בבליות ועלמיות וקפטקיות . . . בשקל הקדש [silver: one might think Babylonian, Elamite and Cappadocian . . . by the sacred shekel], with a comparison of Leviticus 27:25. — מעות קפוטקיא [money of Cappadocia], <a r=\"Mishnah Ketubot 13:11\">Mishnah Ketubot 13:8</a> (the Tosefta seems to express this by [כסף] כל מקום שירצה [silver, wherever he wishes], so that “Cappadocia” would be merely an example of an <i>ultima Thule</i>); see Scheftel, p. 86, note 180, 7.",
+   "page": 712
+  },
+  {
+   "marker": "^{635})",
+   "text": "[p. 713] מעות כוזביות [Bar Kokhba money], <a r=\"Tosefta Maaser Sheni (Lieberman) 1:6\">Tosefta Maaser Sheni 1:6</a>; just before it, ibid., מטבע מרוד [coin of the revolt]; Schürer, vol. I, 3rd ed., p. 769 (on the technique of overstriking see Forrer, <i>Reallexikon</i>, under <i>Contremarken</i>). It is incomprehensible how Graetz, <a r=\"Graetz, Geschichte der Juden 178:8\">vol. IV, 3rd ed., p. 141</a> (still so in the 3rd edition), can write <i>matbea she-marad</i> (a verb); read ש[ל]מֶּרֶד in one word, as always in old manuscripts. Cf. מעות של סכנה [money of the time of danger], Zuckermann, <i>Münzen</i>, p. 32.",
+   "page": 712
+  },
+  {
+   "marker": "^{636})",
+   "text": "See the subject index in <i>Lehnwörter</i> under “Münzen” (p. 636).",
+   "page": 713
+  },
+  {
+   "marker": "^{637})",
+   "text": "<a r=\"Tosefta Maaser Sheni (Lieberman) 1:6\">Tosefta Maaser Sheni 1:6</a>, מטבע היוצא לשום מלכים הראשונים [a coin that is current in the name of the earlier kings]; cf. Bavli Gittin 79b, לשום מלכות [in the name of the government], Levy, vol. IV, p. 521.",
+   "page": 713
+  },
+  {
+   "marker": "^{638})",
+   "text": "פסל [to invalidate] especially in <a r=\"Mishnah Bava Kamma 9:2\">Mishnah Bava Kamma 9:3</a>, גזל מטבע ונפסל [he robbed someone of a coin and it was invalidated], explained in Bavli 97a: שפסלתה מדינה [that the province invalidated it] as opposed to פסלתה מלכות [the government invalidated it]. Bavli Sanhedrin 104b, נפסלה מטבע זו [this coin was invalidated] (Levy, vol. IV, p. 72); Zuckermann, <i>Münzen</i>, p. 33. יצא [to be current], Bavli Bava Kamma 97a. <a r=\"Tosefta Maaser Sheni (Lieberman) 1:6\">Tosefta Maaser Sheni 1:6</a>, מטבע היוצא [a coin that is current]; just before it, ibid., שאינו יוצא [that is not current]; see also note 633. אינו מהלך [it does not circulate], Yerushalmi Maaser Sheni 1:2, 52d{tn:e}. חריף [current], Bavli Bava Metzia 44b [print: 44a]. סגי [to circulate], ibid. <a r=\"Bava Metzia 46b\">46b</a>, see note 656. Cf. זוזי חריפתי [current <i>zuz</i>], Bavli Ketubot 100b.",
+   "page": 713
+  },
+  {
+   "marker": "^{639})",
+   "text": "דרכונות, Mishnah Shekalim 2:4. — Mishnah Ketubot and Tosefta Ketubot, end; Sifre Deuteronomy § 238, p. 118a; Mishnah Bekhorot 8:7 (<a r=\"Bekhorot 49b\">Bavli 49b</a>), Bavli Bekhorot 50b; Yerushalmi Kiddushin 1:3, 59d. Levy, <i>Geschichte der jüdischen Münzen</i>, p. 155. <a r=\"Tosefta Ketubot 12:14\">Tosefta Ketubot</a>, end, says expressly: איזהו כסף צורי זה ירושלמי [what is Tyrian silver? It is that of Jerusalem]. Bavli Bava Kamma 90b [print: 90a], מנה צורי [a Tyrian mina]; ibid. <a r=\"Bava Kamma 36b\">36b</a>, סלע צורי [a Tyrian <i>sela</i>] as opposed to סלע מדינה [a <i>sela</i> of the province]; Bavli Bekhorot 50b, כסף צורי [Tyrian silver], see note 634. The calculation is in a baraita, Bavli Bekhorot 50a; see Rashi in the name of the Geonim. Boeckh, p. 59. Hultsch, <i>Metrologie</i>, 1st ed., p. 271: “In earlier times the standard of Asia Minor prevailed in Syria, and in the coinage of Tyre, Sidon and Aradus it continued under Seleucid rule as well . . . The Romans, probably by an order of Pompey, put the Tyrian drachma on a par with the denarius, as Josephus (<a r=\"The War of the Jews 2:21:2\"><i>Jewish War</i> 2.21.2</a>) and the Alexandrian attest.” The Maccabean שקל ישראל [shekel of Israel] was modeled on the Tyrian tetradrachm, Josephus, <a r=\"The Antiquities of the Jews 3:8:2\"><i>Antiquities</i> 3.8.2</a> (ibid., p. 273). On Tyrian silver money see Movers, <i>Die Phönizier</i>, vol. III, pp. 57 f.",
+   "page": 713
+  },
+  {
+   "marker": "^{640})",
+   "text": "Yerushalmi Kiddushin 1:3, 59d, line 54; Bavli Bekhorot 50a (there כל שקלים [all shekels], here כסף האמור בתורה סתם [silver mentioned in the Torah without definition]; cf. Scheftel, p. 69b); Bavli Bava Kamma 36b; Exodus Rabbah 31:17; Tanḥuma, <i>Vayera</i> 4, <i>Behar</i> 1, <i>Re'eh</i> 10, and frequently elsewhere; see Zunz, <i>Zur Geschichte und Literatur</i>, pp. 535 f.",
+   "page": 713
+  },
+  {
+   "marker": "^{641})",
+   "text": "גרמסין, <i>Lehnwörter</i>, vol. II, p. 185. The shekel = ½ <i>sela</i> [print: <i>sela</i> = ½ shekel], Mishnah Maaser Sheni 2:8, <a r=\"Mishnah Maaser Sheni 2:9\">9</a>. The common shekel is half of the sacred shekel, Mishnah Nedarim 3:1, Bavli Bava Metzia 52a. For the causes of the phenomenon discussed here see Frankel in <i>MGWJ</i> 1855, vol. 4, pp. 158 f.; Zuckermann, <i>Münzen</i>, p. 13; Hamburger, <i>Real-Encyclopädie</i>, Supplement, vol. I, p. 71; <i>Jewish Encyclopedia</i>, vol. XII, p. 485. It is better explained from the nature of the didrachm; see Madden, <i>Coins</i>, pp. 290 and 292; Schürer, vol. II, 3rd ed., p. 55, note 171.",
+   "page": 713
+  },
+  {
+   "marker": "^{642})",
+   "text": "מנה דבלה [a mina of pressed figs], Mishnah Ketubot 5:8; Mishnah Peah 8:5. Bavli Chullin 137b [print: 37b]. Bavli Keritot 6a. Targum Pseudo-Jonathan gives the spices of Exodus 30:23 f. in מנין [minas], although the text has בשקל הקדש [by the sacred shekel]; see also <a r=\"Jerusalem Talmud Shekalim 6:1:7\">Yerushalmi Shekalim 6:1</a>, 49c, line 53, and Scheftel, p. 84b, who here equates מנין with סלעים.",
+   "page": 713
+  },
+  {
+   "marker": "^{643})",
+   "text": "Mishnah Eduyot 3:3, <a r=\"Tosefta Eduyot 1:12\">Tosefta Eduyot 1:16</a>, p. 456, line 28 (cf. Bavli Chullin 137b, Taanit 21b), מנה מנה ופרס [a mina and a half each] = 75 <i>selas</i>. See Clermont-Ganneau, <i>Recueil</i>, vol. I, pp. 141 ff. <i>Lehnwörter</i>, vol. II, p. 492a.",
+   "page": 713
+  },
+  {
+   "marker": "^{644})",
+   "text": "Mishnah Sheviit 1:2, <a r=\"Mishnah Sheviit 1:3\">3</a>.",
+   "page": 713
+  },
+  {
+   "marker": "^{645})",
+   "text": "שקל simply = סלע: <i>Mekhilta</i> on Exodus 21:32, p. 87b, שאם יפה מאה מנה נותן שלשים סלעים להחמיר עליו שאם לא שוה אלא דינר נותן ל׳ סלעים [if he is worth a hundred minas, he pays thirty <i>selas</i>; and, to be strict with him: if he is worth only a denarius, he pays 30 <i>selas</i>]; see also <i>Mekhilta de-Rabbi Shimon bar Yoḥai</i>, p. 133. A mina of 40 shekels: Bavli Chullin 137b, <a r=\"Chullin 138a\">138a</a>. <a r=\"Tosefta Kelim Metzia 6:2\">Tosefta Kelim Bava Metzia 6:6</a>, p. 585, line 9, מארבע למנה שהוא ארבעים בסלע [of four to the mina, which is forty by the <i>sela</i>]; see the reading of R. Samson of Sens on Mishnah Kelim 17:1, who thinks that these are Galilean <i>selas</i>; see also Scheftel, p. 84b, according to whom סלע צורי [a Tyrian <i>sela</i>] is to be identified with סלע גליל [a <i>sela</i> of Galilee] [p. 714]. 1 mina of 50 shekels: Bavli Bekhorot 5a [print: 50a], where there is also ומנה של קדש כפול היה [and the sacred mina was double]. The mina figures especially in the <i>ketubah</i>, e.g. Mishnah Ketubot 1:2; also as a reward when the wife bears her husband a child, <a r=\"Tosefta Bava Batra (Lieberman) 9:4\">Tosefta Bava Batra 9:4</a>, p. 410, line 27. מנה לבן [a white mina], מנה שחור [a black mina], Bavli Sanhedrin 30b, <a r=\"Sanhedrin 31a\">31a</a>.",
+   "page": 713
+  },
+  {
+   "marker": "^{646})",
+   "text": "<a r=\"Jerusalem Talmud Kiddushin 1:1:23\">Yerushalmi Kiddushin 1:1</a>, 58d, line 44; the same follows from Mishnah Bava Metzia 4:5, כמה תהא הסלע חסרה [by how much may the <i>sela</i> be short], etc. (Bavli Eruvin 82b), and from Mishnah Maaser Sheni 2:9, הפורט סלע . . . בשלשה דינרין כסף ודינר מעות [one who changes a <i>sela</i> . . . for three denarii in silver and a denarius in small coins]. By contrast, <a r=\"Tosefta Maaser Sheni (Lieberman) 4:2\">Tosefta Maaser Sheni 4:2</a>, p. 92, line 31, הפודה בסלע נותן ה׳ דינרים [one who redeems for a <i>sela</i> pays 5 denarii] (old editions שקל instead of סלע); ibid. חומשה של סלע [the fifth of a <i>sela</i>].",
+   "page": 714
+  },
+  {
+   "marker": "^{647})",
+   "text": "Mishnah Terumot 10:8, <a r=\"Tosefta Terumot 9:1\">Tosefta 9:1</a>; Sifre Deuteronomy § 166, p. 106b; Bavli Chullin 137b. Mishnah Ketubot 5:9. The explanation is perhaps given by Bavli Bekhorot 50b, ולא תימא סלע ארבע זוזי אלא פלגא דזוזא [and do not say that a <i>sela</i> is four <i>zuz</i>, but half a <i>zuz</i>], “for people call the half-<i>zuz</i> סלע.”",
+   "page": 714
+  },
+  {
+   "marker": "^{648})",
+   "text": "סלעים מהגניות, <a r=\"Jerusalem Talmud Ketubot 1:2:4\">Yerushalmi Ketubot 1:2</a>, 25b, line 13 (see <i>Lehnwörter</i>, vol. II, p. 323; there is perhaps a further trace of this coin in <a r=\"Tosefta Maaser Sheni (Lieberman) 4:13\">Tosefta Maaser Sheni 4:13</a>, p. 94, line 16, נולגית, variant גולנית, perhaps Gaulan = Decapolis). סלעים סבירינות [Severan <i>selas</i>], Yerushalmi ibid. — נירונית [Neronian], Mishnah Kelim 17:12, <a r=\"Tosefta Bava Metzia (Lieberman) 2:10\">Tosefta Bava Metzia 2:10</a>, p. 374, line 1, Bavli Bekhorot 37b; see Schürer, vol. II, 3rd ed., p. 54.",
+   "page": 714
+  },
+  {
+   "marker": "^{649})",
+   "text": "Mishnah Ketubot 10:4, Mishnah Bava Kamma 4:1, <a r=\"Tosefta Bava Metzia (Lieberman) 3:13\">Tosefta Bava Metzia 3:13</a>, p. 377, line 6; see <i>Lehnwörter</i>, vol. II, p. 208; Zuckermann, <i>Münzen</i>, p. 19; Madden, <i>Coinage</i>, p. 233, <i>Coins</i>, p. 285; Scheftel, p. 37b; Schürer, vol. II, 3rd ed., p. 53; <i>REJ</i> 51, p. 225. The baraita in <a r=\"Jerusalem Talmud Kiddushin 1:1:23\">Yerushalmi Kiddushin 1:1</a>, 58d, and Mishnah Meilah 6:4, where the silver denarius is ¹/₂₄ of the gold denarius, are faulty; for a reconciliation see Scheftel, p. 38. On the relation of gold and silver to each other see Mishnah Bava Metzia 4:1, <a r=\"Tosefta Bava Metzia (Lieberman) 3:13\">Tosefta 3:13</a>, Bavli 44a: Rabbi was of the opinion that gold, being the more esteemed, is coin, whereas silver, being less esteemed, is merchandise (פירא, p. 367), or the reverse: silver, being current, is coin, etc. Ibid., טבע הוה משער מידי דקוץ [it is coin, and he reckons by something fixed] as opposed to דאוקיר וזיל [that becomes dearer and cheaper]; cf. <a r=\"Jerusalem Talmud Kiddushin 1:1:25\">Yerushalmi Kiddushin 1:1</a>, 58d, line 40, נחשא באתריה קיים כספא זליל כספא יקיר [copper stays in its place; silver becomes cheaper, silver becomes dearer]. With קוץ cf. כסף קצוב [silver of a fixed amount], note 634, and שקלים יש להם קצבה [shekels have a fixed amount], Mishnah Shekalim 2:4. <i>REJ</i> 51, pp. 228 f.",
+   "page": 714
+  },
+  {
+   "marker": "^{650})",
+   "text": "דינר [כסף] [a (silver) denarius], <i>Lehnwörter</i>, vol. II, p. 208; Madden, <i>Coins</i>, p. 295; Schürer, vol. II, 3rd ed., p. 54; Scheftel, pp. 37b f. (who discusses among other things some contradictions among the decisors as to whether “denarius” without further definition is one of gold or of silver); <i>REJ</i> 51, pp. 227 f. It is identical with זוז: <a r=\"Tosefta Bava Metzia (Lieberman) 1:20\">Tosefta Bava Metzia 1:20</a>, p. 373, line 10, 800 + 200 <i>zuz</i> = 1000 denarii.",
+   "page": 714
+  },
+  {
+   "marker": "^{651})",
+   "text": "Avot de-Rabbi Natan, version A, ch. 6, ודינר צורי של זהב [and a Tyrian denarius of gold], and then of course a silver denarius too; in Bavli Ketubot 66b, however, there is only דינר. Cf. note 639.",
+   "page": 714
+  },
+  {
+   "marker": "^{652})",
+   "text": "Bavli Avodah Zarah 52b, see <i>Dikdukei Soferim</i>; likewise דינר גורדיון [a Gordian denarius], see <i>Lehnwörter</i>, vol. II, p. 169 (where, however, דינר אגרמא from <a r=\"Jerusalem Talmud Gittin 5:7:7\">Yerushalmi Gittin 47b</a>, line 42, is wrongly emended to Gordianus; see instead ibid., p. 12, אגרמא = γράμμα, scruple). See further <i>Lehnwörter</i>, p. 518, קורדיינא, p. 519, קורדיקיני; but in <a r=\"Jerusalem Talmud Kiddushin 2:4:5\">Yerushalmi Kiddushin 2:5</a>, 62d, line 30, and Bavli Chullin 54b it is perhaps to be explained from <b>Corduene</b>; cf. also note 659. Scheftel, pp. 39, 43, 44. <i>REJ</i> 51, p. 244. In the same way we know the <i>argenteus Aurelianus</i> and <i>Antonianus</i>, Madden, <i>Coins</i>, p. 295.",
+   "page": 714
+  },
+  {
+   "marker": "^{653})",
+   "text": "דינר קיסראנא [an imperial denarius], Bavli Avodah Zarah 6b (not to be explained as “from Caesarea” [in Cappadocia], as in <i>Lehnwörter</i>, vol. II, pp. 208a and 537a, following Zuckermann, but from Matthew 22:20, 21, Mark 12:16, 17, cf. Luke 20:24, 25; see already Rashi and Levy, vol. I, p. 520, under זוז), Scheftel, p. 45a, Madden, <i>Coins</i>, p. 292.",
+   "page": 714
+  },
+  {
+   "marker": "^{654})",
+   "text": "דינרי ערבא [Arabian denarii], Bavli Bekhorot 49b, according to Rashi = ¹/₇ of the ordinary denarius, or the ordinary denarius = 1³/₇ of the Arabian denarius{tn:f}; see Scheftel, p. 43b. Bavli Bekhorot 50a (a geonic piece), כ״ח זוזא ופלגא פלגא דנקא [28 <i>zuz</i> and a half, half a <i>danka</i>] (from <b>Dinak</b>? wife [p. 715] of Yazdegerd II, “queen of queens”; Pahlavi seal in Mordtmann, <i>ZDMG</i> 28, p. 201; 31, p. 582; Nöldeke, <i>Geschichte der Perser und Araber zur Zeit der Sasaniden</i>, p. 118, note 2). Similar in sound is דינרי סיאנקי [<i>sianki</i> denarii], Bavli Ketubot 67b, according to Nathan of Rome זיינקי = good, more probably, with Rashi, a place name; conjectures in Scheftel, p. 43a.",
+   "page": 714
+  },
+  {
+   "marker": "^{655})",
+   "text": "דינרין קרטין, <a r=\"Jerusalem Talmud Shekalim 2:3:4\">Yerushalmi Shekalim 2:4</a>, 46d, line 15 (<i>Lehnwörter</i>, vol. II, p. 566, קרט).",
+   "page": 715
+  },
+  {
+   "marker": "^{656})",
+   "text": "דינר אניגרא and דינר אנקא (cf. דנקא, note 654), Bavli Bava Metzia 46b (see <i>Lehnwörter</i>, vol. II, pp. 63, 358, Scheftel, p. 39). The passage deserves notice: תנן כל המטלטלין קונין זה את זה . . . ואפילו כיס מלא מעות בכיס מלא מעות [we have learned: all movable goods acquire one another . . . even a purse full of money for a purse full of money] (on whole purses of money as a unit of payment in antiquity see Madden, <i>Coins</i>, pp. 7 f.). Ibid., תרגמא ר׳ אחא בדינר אנקא ואניגרא אחד שפסלתו מלכות ואחד שפסלתו מדינה . . . משום דלא סגי כלל . . . ואין מטבע נקנה בחליפין . . . דלא סגי ליה לא בצנעא ולא בפרהסיא [R. Aḥa explained it of the <i>anka</i> and the <i>anigra</i> denarius, one that the government had invalidated and one that the province had invalidated . . . because it does not circulate at all . . . and coin is not acquired by barter . . . because it does not circulate for him, neither in secret nor in public].",
+   "page": 715
+  },
+  {
+   "marker": "^{657})",
+   "text": "Important in the <i>ketubah</i> and in the bill of divorce (<i>get</i>), Mishnah Bava Batra 10:2, <a r=\"Mishnah Bava Batra 10:3\">3</a> (<a r=\"Tosefta Bava Batra (Lieberman) 11:2\">Tosefta 11:2</a>, p. 413, lines 6 f., other kinds of money). <a r=\"Tosefta Maaser Sheni (Lieberman) 5:5\">Tosefta Maaser Sheni 5:5</a> f., p. 95. Bavli Bava Batra 166b, שש מאות וזוז אחד [six hundred and one <i>zuz</i>]. It is equated with ¼ silver shekel in the Targum on 1 Samuel 9:8 [print: 9:10]. Bavli Kiddushin 11b, ולא תימא מאי סלע ארבע זוזי [and do not say: what is a <i>sela</i>? four <i>zuz</i>]. Ibid. <a r=\"Kiddushin 12a\">12a</a>, הא דאוקיר איסר קום עשרים וארבע בזוזא [the one is when the <i>as</i> had become dearer and stood at twenty-four to the <i>zuz</i>]. But see Esther Rabbah 7:19, מאה זוזים . . . דהיינו חמשין שקלים [a hundred <i>zuz</i> . . . that is, fifty shekels] (see Scheftel, p. 51b). זוזא חיורא [a white <i>zuz</i>], Bavli Shabbat 66b, is according to Nathan of Rome a <i>zuz</i> of refined silver, according to Rashi a new <i>zuz</i> of refined silver. Its opposite is perhaps זוזא מכא, Bavli Shabbat 129a, Bava Kamma 37a: a bad denarius, because it is worn down (Rashi) or has no stamp (Nathan of Rome).",
+   "page": 715
+  },
+  {
+   "marker": "^{658})",
+   "text": "This follows from Mishnah Terumot 10:8, משקל י׳ זוז ביהודה [the weight of 10 <i>zuz</i> in Judea]; see note 647.",
+   "page": 715
+  },
+  {
+   "marker": "^{659})",
+   "text": "זוזי פשיטי, Bavli Ketubot 65b, <a r=\"Ketubot 67a\">67a</a>. Zuckermann, <i>Münzen</i>, pp. 6 and 24. Cf. Bavli Chullin 54b on דינר קורדיינא (note 652), והוי כפשיטא זוטרתי [and it is like a small <i>peshita</i>] (one manuscript has פשיטי רברבתי [large <i>peshitas</i>]); ibid. ומשתכחא ביני פשיטי דפומבדיתא [and it is found among the <i>peshitas</i> of Pumbedita]. On פשיטא, Syriac ܦܫܝܛܐ, see Levy, vol. IV, p. 148, e.g. פשיטי דספרא [the <i>peshitas</i> of the scribe], Bavli Bava Metzia 16b. Proverbs with זוז (Bavli Chagigah 5a, Bava Kamma 11a, Bava Metzia 63b, all in Levy, vol. I, p. 521) show best how widespread this coin was.",
+   "page": 715
+  },
+  {
+   "marker": "^{660})",
+   "text": "Bavli Bekhorot 50a (geonic text). <a r=\"Jerusalem Talmud Kiddushin 1:1:19\">Yerushalmi Kiddushin 1:1</a>, 58c, line 60. On this basis E. Lambert, <i>REJ</i> 51, p. 231, establishes three meanings for מעה: 1. a small silver coin (in his view = the sesterce, because otherwise the absence of that coin would be striking; but see perhaps p. 409); 2. small change (Mishnah Maaser Sheni 2:6, <a r=\"Mishnah Maaser Sheni 2:8\">8</a>, <a r=\"Mishnah Maaser Sheni 2:9\">9</a>, Mishnah Eduyot 1:9); 3. מעות, money in general.",
+   "page": 715
+  },
+  {
+   "marker": "^{661})",
+   "text": "Passages in <i>Lehnwörter</i>, vol. II, pp. 38 f. איסר האיטלקי [the Italian <i>as</i>], <a r=\"Jerusalem Talmud Kiddushin 1:1:23\">Yerushalmi Kiddushin 1</a>, 58d, line 30, Sifre Deuteronomy § 295, p. 127a, and often. Scheftel, p. 6. Madden, <i>Coins</i>, pp. 297 f. (with passages from the New Testament); Schürer, vol. II, 3rd ed., p. 54; <i>REJ</i> 51, p. 230.",
+   "page": 715
+  },
+  {
+   "marker": "^{662})",
+   "text": "איסר אחד מעשרים וארבעה לדינר [an <i>as</i> is one twenty-fourth of a denarius], <a r=\"Tosefta Bava Batra (Lieberman) 5:11\">Tosefta Bava Batra 5:11</a>, p. 405, line 20, Yerushalmi Kiddushin loc. cit., Bavli Bava Metzia 44b; from <a r=\"Tosefta Bava Metzia (Lieberman) 3:13\">Tosefta Bava Metzia 3:13</a>, p. 377, line 8, it follows at the same time that the איסר was a copper coin.",
+   "page": 715
+  },
+  {
+   "marker": "^{663})",
+   "text": "Bavli Kiddushin 12a, דאיקור איסורי [when the <i>asses</i> had become dearer], read איסרי.",
+   "page": 715
+  },
+  {
+   "marker": "^{664})",
+   "text": "For פונדיון = 2 <i>asses</i> see Mishnah Bava Batra 5:9, <a r=\"Tosefta Maaser Sheni (Lieberman) 4:13\">Tosefta Maaser Sheni 4:13</a>, p. 94, line 15. According to Bavli Bekhorot 50a the <i>sela</i> = 48 <i>pundion</i>. The calculation is in Yerushalmi Kiddushin loc. cit. and Bavli Kiddushin 12a. For passages see <i>Lehnwörter</i>, vol. II, p. 427. On the subject see Schürer, vol. II, 3rd ed., p. 54 (4th ed., p. 74); Scheftel, pp. 108 f. On distinguishing between an <i>as</i> and a <i>pundion</i> see Bavli Berakhot 53b.",
+   "page": 715
+  },
+  {
+   "marker": "^{665})",
+   "text": "Mishnah Kelim 17:12.",
+   "page": 715
+  },
+  {
+   "marker": "^{666})",
+   "text": "Mishnah Kiddushin 1:1, Mishnah Eduyot 4:7. Madden, <i>Coins</i>, pp. 302 f. Schürer, vol. II, 3rd ed., p. 55; Hultsch, <i>Metrologie</i>, 1st ed., p. 273; <i>REJ</i> 51, p. 239. On the right of minting in the provinces see Seeck, <i>Geschichte des Untergangs der antiken Welt</i>, vol. II, pp. 209 f.",
+   "page": 715
+  },
+  {
+   "marker": "^{667})",
+   "text": "[p. 716] Schürer, loc. cit.; cf. the literature in note 631. I myself brought back freshly excavated copper coins from Jerusalem. Expressly פריטי דכספא לא עבדי אנשי [people do not make <i>perutot</i> of silver], Bavli Bava Batra 166a [print: 166b], Ketubot 110b [print: 110a]{tn:g} (in Bavli Menachot 107a and Bava Batra 165b [print: 45b] פריטי דכספא is money in general).",
+   "page": 716
+  },
+  {
+   "marker": "^{668})",
+   "text": "Minted with a stamp, against Nathan of Rome, in Scheftel, p. 112b. Of פרוטטות, on the other hand, Bavli Bava Metzia 46a says דליכא עלייהו מטבע [that there is no stamp on them].",
+   "page": 716
+  },
+  {
+   "marker": "^{669})",
+   "text": "שוה פרוטה [worth a <i>perutah</i>], often.",
+   "page": 716
+  },
+  {
+   "marker": "^{670})",
+   "text": "Bavli Pesachim 50b [print: 52b]. Cf. עד שתכלה פרוטה מן הכיס [until the <i>perutah</i> is gone from the purse], Bavli Sanhedrin 97a, <a r=\"Sifrei Devarim 326\">Sifre, p. 139a</a>.",
+   "page": 716
+  },
+  {
+   "marker": "^{671})",
+   "text": "מסימיס, <i>Lehnwörter</i>, vol. II, p. 346. קדריונטס, ibid., p. 500.",
+   "page": 716
+  },
+  {
+   "marker": "^{672})",
+   "text": "טריסית, <i>Lehnwörter</i>, vol. II, p. 273. Mishnah Shevuot 6:3.",
+   "page": 716
+  },
+  {
+   "marker": "^{673})",
+   "text": "<a r=\"Tosefta Maaser Sheni (Lieberman) 4:13\">Tosefta Maaser Sheni 4:13</a>, p. 94, line 14.",
+   "page": 716
+  },
+  {
+   "marker": "^{674})",
+   "text": "A is from <a r=\"Tosefta Bava Batra (Lieberman) 5:11\">Tosefta Bava Batra 5:11</a>, <a r=\"Tosefta Bava Batra (Lieberman) 5:12\">12</a>, p. 405, line 20 (cf. Bavli Kiddushin 12a, <a r=\"Jerusalem Talmud Kiddushin 1:1:23\">Yerushalmi 1:1</a>, 58d, line 33), according to the rabbis; B is ibid., Tosefta line 22, Yerushalmi line 47, according to R. Shimon b. Gamliel. הינצין, <i>Lehnwörter</i>, vol. II, p. 228, ἑνάς? also ἐννεάς; more correctly E. Lambert in <i>REJ</i> 51, p. 232, <i>bes</i> = ⅔ <i>as</i>, which is what is expressed here, for if שמן = 2 <i>perutot</i>, then בוצין = 4 <i>perutot</i>, that is (since in the system of R. Shimon b. Gamliel the פרוטה = ⅙ <i>as</i>) = ⅔ <i>as</i>. The other passages, however, that E. Lambert cites on p. 233, note 3, contain no proof, because there ביצה is not = <i>bes</i> but = egg. שמין according to Nathan of Rome = ⅛ מעה, see Scheftel, p. 132b; the word is therefore like biblical Hebrew שמינית [eighth] and תומן [eighth], p. 394.",
+   "page": 716
+  },
+  {
+   "marker": "^{675})",
+   "text": "All are in <i>Lehnwörter</i>, vol. II, under the respective headwords. Although the <i>sela</i> already corresponds to the stater (tetradrachm), the same coin was nevertheless also known as the stater (אסתירא, <i>Lehnwörter</i>, vol. II, p. 98, Scheftel, p. 7b; see also Büchler, <i>REJ</i> 50, pp. 161 f., on the amount of the <i>ketubah</i> as stated by the Geonim, and E. Lambert, <i>REJ</i> 51, p. 235). People are in the habit of calling the half-<i>zuz</i> a stater: Bavli Kiddushin 11b, Bekhorot 50b, Bava Kamma 90a, Ketubot 64a. It is therefore ⅛ of the Phoenician stater, which was no longer minted at this time. In distinction from it, אסתירי פשיטי [plain staters] (סלע מדינה [the <i>sela</i> of the province]) = זוזא פשיטא [a plain <i>zuz</i>], Bavli Ketubot 65b, Bava Metzia 69b = ⅛ denarius. It is mentioned only by Babylonians, and even expressly as אסתירא פרסיא [a Persian stater], Bavli Bekhorot 49b. On the <i>follis</i> see note 460.",
+   "page": 716
+  },
+  {
+   "marker": "^{676})",
+   "text": "לומין, <i>Lehnwörter</i>, vol. II, p. 311, where the literature is also given.",
+   "page": 716
+  },
+  {
+   "marker": "^{677})",
+   "text": "רגיא, Bavli Bekhorot 11a. Zuckermann, <i>Münzen</i>, p. 27. Scheftel, p. 127a.",
+   "page": 716
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "The figures are slips. A scruple of 1.137 g is ¹/₂₄ of an ounce, and 24 of them make an ounce of about 27.3 g; 327.45 g is the weight of the Roman pound of 12 ounces. The print also seems to equate all 6 scruples with ¹/₂₄ of an ounce, but it is a single scruple that has this weight."
+  },
+  {
+   "id": "b",
+   "text": "This does not agree with what Krauss says of the mina of 100 denarii and of the zuz as identical with the silver denarius: the ordinary mina is 100 zuz."
+  },
+  {
+   "id": "c",
+   "text": "In the Mishnah these words are the answer to a claim for a gold denarius. Because the admission is of the same kind as the claim, the defendant has admitted part of it and is liable to an oath about the rest; it is this that “liable” means there."
+  },
+  {
+   "id": "d",
+   "text": "The Tosefta (Bava Batra 5:12) and the Yerushalmi (Kiddushin 1:1) say three, not two, in the name of Rabban Shimon b. Gamliel. Only with three does the ma'ah come to 24 perutot = 4 asses of 6 perutot, as in table A; the shamen is then ¹/₁₂, not ¹/₈, of a ma'ah."
+  },
+  {
+   "id": "e",
+   "text": "These words do not stand in this passage of the Yerushalmi as we have it. It says of a coin that no longer passes by its stamp that it “does not redeem” second tithe (<i>eino meḥallel</i>); the phrase quoted here (<i>eino mehallekh</i>) may be a misreading of that."
+  },
+  {
+   "id": "f",
+   "text": "Rashi on the passage says, from a geonic responsum, that seven ordinary denarii make ten Arabian ones. The Arabian denarius is therefore ⁷/₁₀ of the ordinary one, which agrees with 1³/₇ but not with ¹/₇."
+  },
+  {
+   "id": "g",
+   "text": "The words about silver stand in Ketubot 110b; in Bava Batra 166a the same is said of perutot of gold."
+  }
+ ],
+ "meta": {
+  "sections": "229"
+ }
+}

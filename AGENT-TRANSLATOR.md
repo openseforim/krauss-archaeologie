@@ -30,3 +30,4 @@ at most three points.
 - In the report give your list of English words for the things named, and what is not certain.
 
 - Every script and every temporary file goes into your own folder data\pieces\w\sNNN\, never into the shared scratchpad: other agents use the same short names there and overwrite them.
+- "[print: ...]" only for a proved slip (the right place was read). Another numbering: only the link changes. A probable slip: the printed word stays, with "[perhaps a slip for ...]".
