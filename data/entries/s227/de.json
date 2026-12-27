@@ -1,0 +1,959 @@
+{
+ "main": [
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 392,
+   "para": 1,
+   "text": "<b>227.</b> <b>Hohlmaße.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 392,
+   "para": 1,
+   "text": "Die rabbinische Tradition schreibt den im Heiligtum gebrauchten Flüssigkeitsmaßen größere Heiligkeit zu als den Trockenmaßen^{538})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 392,
+   "para": 1,
+   "text": "Sowohl für trockene als flüssige Gegenstände bildet in der Bibel der Chomer (חמר) die Maßeinheit; nach <a r=\"Ezekiel 45:11\">Ezech. 45,11</a> ist <i>ʾefa</i> (אפה) eine obere Einheit für trockne, <i>bath</i> (בת) eise solche für flüssige Dinge, sonst aber sind sie gleich."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 392,
+   "para": 1,
+   "text": "Die Rabbinen jedoch lassen die beiden Aggregatsformen nicht ohne weiteres ineinander übergehen, sondern stellen den Satz auf: 2000 <i>bath</i> flüssig macht 3000 <i>bath</i> trocken, oder: 40 <i>seaʾ</i> flüssig macht 2 <i>kor</i> trocken."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 392,
+   "para": 1,
+   "text": "Das ist: die Kapazität von Gefäßen für Flüssiges zeigt zu der von Gefäßen für Trocknes ein Verhältnis wie 4 : 6 (2 : 3), nach Raši darum, weil trockne Dinge gehäuft (גודש, גדוש) gemessen werden können und dies ein Dritteil des Inhalts ausmache."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 392,
+   "para": 1,
+   "text": "Auch die Griechen sprechen von gehäuften Maßen (μόδιος γέμων, auch γομός, ὑπέργομος, lat. <i>cumulatus</i>)."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 392,
+   "para": 1,
+   "text": "Der Gegensatz dazu ist „gestrichen sein“ (מחוק); [p. 393] darunter versteht man, daß man mit irgendeinem Stab oder Lineal über das im Gefäße liegende Getreide fährt."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 1,
+   "text": "Man hatte bei dem ausgebreiteten Getreidehandel eigene Abstreicher (מחוק), die man aus gutem Oliven-, Nußbaum-, Sykomoren- und Buchsbaumholz verfertigte; ein Melonenstengel sollte es nicht sein, weil er zu leicht, ein Erzstab auch nicht, weil er zu schwer wäre und einfiele."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 1,
+   "text": "Doch hatte man zu goldnen und silbernen Gemäßen entsprechende goldene und silberne Abstreicher."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 1,
+   "text": "Der Abstreicher sollte ferner gleich dünn oder gleich dick sein, nicht an einem Ende dünn, am andern dick."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 1,
+   "text": "Zahlreiche andre Vorschriften ähnlicher Art suchen den Handel und Wandel zu regulieren^{539})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 1,
+   "text": "Eine Umrechnung geben die Rabbinen ferner in Sachen des Verhältnisses des Wüstenmaßes zum jerusalemischen und sepphorensischen (vgl. S. 383). a) 6 <i>seaʾ</i> der Wüste machen 5 <i>seaʾ</i> jerusalemisch, oder jerusalemisch ist um ¹/₆ größer als das Wüstenmaß, oder auch: jerusalemisch ist 1¹/₅ des Wüstenmaßes. b) Sepphorensisch ist 1¹/₅ jerusalemisch^{540})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 1,
+   "text": "Wir erhalten nun folgende Umrechnungen:"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 2,
+   "text": "5 <i>seaʾ</i> j = 6 <i>seaʾ</i> W oder 1 s. j = 1¹/₅ s. W"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 3,
+   "text": "7,2 Viertelḳab W = 6 Viertelḳab j = 5 Viertelḳab s. (oder)"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 4,
+   "text": "1 „ „ = 6/7,2 = 1/1,2 = 5/6 „ „ = 5/7,2 = 25/36 „ „"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 5,
+   "text": "A. Trockenmaße. 1. ביצה = Ei dient oft als Maßbestimmung, u. z. hat man dabei, wie ausdrücklich mitgeteilt wird, weder ein großes noch ein kleines, sondern lediglich ein mittelgroßes Ei vor Augen (große Eier heißen auch „lachende“, ביצים שוחקות vgl. S. 389), und es wird auch eine Anleitung zur Bestimmung des Eiumfanges gegeben: Man gibt Wasser in ein Gefäß, legt das Ei hinein, und soviel Wasser das Ei verdrängt, beträgt das mit „Ei“ gemeinte Maß^{541})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 5,
+   "text": "Ferner wird das Ei mit ¹/₂₄ Ḳab gleichgesetzt, und dasselbe folgt auch aus der Berechnung, wonach <i>seaʾ</i> der Wüste = 144 Eier; folglich, da 1 <i>seaʾ</i> = 6 Ḳab (w. u.), 1 Ḳab = 144/6 = 24. Da nun ferner 1 Ḳab = 4 Log, so ist ein Log = 6 Eier."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 5,
+   "text": "Umrechnungen finden statt auf „Finger“ (Längenmaß) und auf Gewichte (eigentlich Münzen)^{542})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 393,
+   "para": 6,
+   "text": "2. קב Ḳab (S. 386) mit den Unterabteilen חצי קב Halbḳab, רובע הקב (oder kurz רובע vgl. § 226) Viertelḳab, חצי רובע Halbviertel, also ¹/₈ = תומן (w. unten), dagegen das Vielfache תרקב = [p. 394] τρίκαβος Dreiḳab (und dessen Hälfte und Viertel)^{543})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 6,
+   "text": "Da 1 <i>seaʾ</i> = 24 Log, so ist 1 Ḳab = 4 Log^{544})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 6,
+   "text": "Das מלוגנאה genannte Ḳab (worin irgendein Ortsname steckt, etwa Magdala) war = 5 sepphor. Viertelḳab, oder mit andren Worten: 1,8 mal so groß wie das gewöhnliche Ḳab^{545})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 6,
+   "text": "Von den eben genannten ortsüblichen Ḳabs weicht ab das tiberiensische Ḳab (קב טבריני), und auch die große Stadt Nahardea in Babylonien besaß ihr eigenes Ḳab (קבא דנהרדעא), was wahrscheinlich auf ein eigenes Maßsystem zu deuten ist^{546})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 6,
+   "text": "Ein gewöhnliches palästinisches Ḳab entspricht übrigens nach Josephus 4 ξέστης d. i. 4 Sextarien^{547})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 6,
+   "text": "Jenes Achtel (תומן, תומנתא) erscheint auch als „tiberiensisches Achtel“ (שמינית טברנית), und es knüpfen sich daran folgende antiquarische Notizen: Der biblische Log entspricht dem „alten“ (עתיקתא) Fischlakenachtel in Sepphoris; da will nun ein Rabbi wissen, daß im Hause des R. Jannai (in Sepphoris) Honig darin gemessen wurde, wogegen jedoch eingewendet wird, daß es das tiberiensische „alte“ (ישנה) Achtel war; auch soll die Bezeichnung „alt“ nur auf eine Generation zurückreichen, und man tradiert bei dieser Gelegenheit, daß es früher klein, dann groß und wieder klein war, doch nicht so klein, wie es ehedem war^{548})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 6,
+   "text": "Es sei bemerkt, daß das Ḳab auch ein Flüssigkeitsmaß war, wie nicht minder das ihm verwandte „Ei“^{549}) und das nun folgende <i>kapiza</i>^{550})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 7,
+   "text": "3. קפיזא <i>kapiza</i> (pers. <i>kawiz</i> = gr. καπίθη) war ein in Babylonien (vgl. S. 385) gangbares kleines Hohlmaß."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 7,
+   "text": "Es war, wie aus vielen Daten hervorgeht, kleiner als das Ḳab^{551})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 7,
+   "text": "Die Frauen in Babylonien pflegten zu jedem Backen ein <i>kapiza</i> Mehl zu nehmen, und da dies weniger als „Zehntel“ (עשרון), so war es nicht teighebepflichtig, also war es auch weniger als 43¹/₅ Eier."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 7,
+   "text": "In diesem Belange war es übrigens mehr ein Hausgerät als ein Maß^{552})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 7,
+   "text": "Die genaue Größe steht bei den Auslegern nicht fest; sie vermuten Gleichheit mit ¹/₄, ²/₃ und ³/₄ Ḳab."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 7,
+   "text": "Offenbar fügt sich <i>kapiza</i> in das palästinische Maßsystem nicht ein^{553})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 8,
+   "text": "4. סאה, bh. und nh. gleich stark gebraucht, gr. σάτον, ist der bisher von uns häufig erwähnte Fruchteimer^{554})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 8,
+   "text": "Die Mišna nimmt mit dem <i>seaʾ</i> häufig Berechnungen vor."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 8,
+   "text": "Danach ist ¹/₁₈ s = ¹/₃ Ḳab, d. h. 1 s = 6 Ḳab, oder auch 1 Ḳab = ¹/₆ s, wie auch 5 s = 30 Ḳab^{555})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 394,
+   "para": 8,
+   "text": "Nach Josephus ist 1 s = 1¹/₂ it. <i>modius</i> [p. 395] (מודיא der Rabbinen S. 193); der <i>modius</i> aber enthält 16 <i>sextarii</i>, und 24 <i>sextarii</i> machen ¹/₃ <i>ʾēfā</i> (אפה)."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 8,
+   "text": "Die Septuaginta setzen für <i>seaʾ</i> μέτρον, somit ganz richtig 1 <i>ʾēfā</i> = τρία μέτρα = 3 Maße^{556})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 9,
+   "text": "1 <i>modius</i> = 8,754 l"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 10,
+   "text": "1¹/₂ „ 13,131 l"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 11,
+   "text": "1 Ḳab = 13,131 : 6 = 2,1885 l"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 12,
+   "text": "1 Log = 2,1885 : 4 = 0,547125 = 55 cl^{557})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 13,
+   "text": "Es findet sich auch Umrechnung des <i>seaʾ</i> auf Handbreiten und Ellen, und es kommt <i>seaʾ</i> auch als Gewicht vor, ja, aram. סאתא scheint „Maß“ überhaupt zu bedeuten^{558})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 13,
+   "text": "Häufig findet sich namentlich der Wassergehalt des rituellen Bades auf 40 <i>seaʾ</i> angegeben (Bd. I, S. 219)."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 13,
+   "text": "Schon daraus folgt, daß <i>seaʾ</i> auch Flüssigkeitsmaß ist^{559})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 13,
+   "text": "Es wird auch ein nach der galiläischen Stadt Arbela benanntes <i>seaʾ</i> erwähnt (סאה ארבלית)^{560})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 14,
+   "text": "5. Der מודיא (= <i>modius</i> s. No. 4) wird an einer Stelle ungenau mit dem <i>seaʾ</i> gleichgesetzt."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 14,
+   "text": "An andern Stellen ist „Maß“ überhaupt gemeint^{561})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 15,
+   "text": "6. עוכלא (אוכלא <i>ʾukla</i>, unbekannter Bedeutung)^{562}) erscheint unter den Teilen des Ḳab, und zwar als ¹/₅ des Viertelḳab (רביע = רובע No. 2) = 1 Log, der <i>ʾukla</i> also = ¹/₅ Log oder = ¹/₂₀ Ḳab; nach einer andern Ansetzung jedoch = ¹/₈ Log oder ¹/₃₂ Ḳab^{563})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 16,
+   "text": "7. Ein <i>ʾēfā</i> (s. No. 4) ist nach bestimmter Überlieferung = 3 <i>seaʾ</i>^{564}); nun ist aber nach <a r=\"Ezekiel 45:11\">Ezech. 45,11</a> ein <i>ʾēfā</i> = ¹/₁₀ <i>chōmer</i>, und <a r=\"Ezekiel 45:14\">Ezech. 45,14</a> setzt <i>chōmer</i> = <i>kōr</i>, also 1 <i>ʾēfā</i> = ¹/₁₀ <i>kōr</i>, oder 1 <i>kōr</i> = 10 <i>ʾēfā</i> = 30 <i>seaʾ</i>; nach obiger Berechnung 30 × 13,131 = 39,3930 l, somit <i>ʾēfā</i> das größte Maß für trockne Gegenstände^{565})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 17,
+   "text": "8. לתך bh. und nh. ein Fruchtmaß (eigentlich Eselslast S. 106)."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 17,
+   "text": "Aus Gleichungen geht hervor, daß 1 <i>lethekh</i> = ¹/₂ <i>kōr</i>."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 17,
+   "text": "Es kommt auch der halbe <i>lethekh</i> vor^{566})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 17,
+   "text": "Er wird auch mit der Kapazität des Geräts פסכתר (= ψυκτήρ) gleichgesetzt^{567})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 18,
+   "text": "9. ארדב = ἀρτάβη war auch nach Epiphanius ein „hebräisches“ Maß^{568})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 18,
+   "text": "Raši (zu <a r=\"Bava Metzia 80b\">bBm 80ᵇ</a>) setzt <i>lethekh</i> für ארדב, der Verfasser des ʿArukh jedoch (= 7¹/₂ <i>seaʾ</i>) ¹/₂ <i>lethekh</i>: ein Sinken um die Hälfte!"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 18,
+   "text": "Trotz dieser Schwierigkeit läßt sich die Artabe feststellen, denn <i>chōmer</i> ist = 30 <i>seaʾ</i> und Septuaginta setzen <a r=\"Isaiah 5:10\">Jes. 5,10</a> <i>chōmer</i> mit Artabe gleich (6 Artaben ist ein Fehler), demnach Artabe = 30 <i>seaʾ</i>."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 395,
+   "para": 18,
+   "text": "Offenbar ist weder von der persischen noch [p. 396] von der medischen Artabe die Rede, sondern von der ptolemäisch-ägyptischen, die auf 4¹/₂ <i>modii</i> angesetzt wird^{569})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 19,
+   "text": "1 <i>modius</i> = 8,754 l,"
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 20,
+   "text": "4.5 „ = 39,293 l."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 21,
+   "text": "Das ist nur um weniges geringer als für <i>kōr</i> (No. 7) berechnet wurde, so daß es sich auch von hier aus bestätigt, daß <i>chōmer</i> = Artabe."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 22,
+   "text": "10. גרב und גריו, zwei offenbar identische Maße, hergenommen von dem in bestimmter Größe verfertigten Lederschlauch (גרב S. 266), bedeuten zuweilen das Maß überhaupt, mehr jedoch ein bestimmtes Hohlmaß^{570})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 22,
+   "text": "Wenn z. B. gesagt wird: 30 <i>gareb</i> Wein, so hat Raši das Recht, es mit 30 <i>seaʾ</i> auszulegen, des fernern auch mit <i>chōmer</i> = 30 <i>seaʾ</i>."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 22,
+   "text": "Ausdrücklich wird auch gesagt: Das <i>bath</i> (S. 392) enthält 3 <i>seaʾ</i>, so daß 2000 <i>bath</i> der Bibel = 6000 <i>seaʾ</i> = 6000 <i>gareb</i>."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 22,
+   "text": "Also <i>gareb</i> völlig gleich mit <i>seaʾ</i>^{571})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 22,
+   "text": "Wenn <i>gareb</i> als Feldmaß gebraucht wird, so geschieht es in dem Sinne, daß das Feld soundso viel <i>gareb</i> Aussaat erfordere^{572}), wie wir es bereits aus § 226 kennen."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 23,
+   "text": "B. Flüssigkeitsmaße (מדות של לח opp. של יבש), nach den wichtigsten Dingen auch Wein- und Ölmaße genannt^{573})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 24,
+   "text": "11. לוג Log, ein aus der Bibel wohlbekanntes Flüssigkeitsmaß, wird von der gr. Bibelübersetzung mit κοτύλη, von der lateinischen mit <i>sextarius</i> wiedergegeben."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 24,
+   "text": "Der Log enthielt 6 Eier (No. 1)^{574})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 24,
+   "text": "Unterabteile sind: Halblog, Viertellog (רביעית לוג, oft gekürzt nur רביעית, dasselbe, wie gr. טטרטון = τέταρτον), Achtellog, Halbachtellog = ¹/₁₆, ¹/₆₄ Log (= קורטוב)^{575})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 24,
+   "text": "Das Tetarton war ein attisches Maß, das von den Metrologen auf 0,137 l angesetzt wird und ¹/₄ des ξέστης war^{576})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 24,
+   "text": "Der Log entspricht dem Gewicht von 2 Pfund (ליטרא w. u.)^{577})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 25,
+   "text": "12. Das biblische הין <i>hin</i> (vgl. S. 382) wird mehrfach mit 12 Log gleichgesetzt."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 25,
+   "text": "Im Heiligtum gab es davon gewisse Unterabteile, und dasselbe ist zu vermuten auch für das private Leben, wie nicht minder größere Einheiten, und in beiden Fällen müssen gewisse Einheiten schlechterdings <i>hin</i> geheißen haben, denn nur so erklärt sich die folgende Kontroverse von alten Autoritäten."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 396,
+   "para": 25,
+   "text": "Hillel sagte: Ein <i>hin</i> voll zu 12 Log geschöpften Wassers macht das rituelle Bad untauglich; Šammai sagte: Ein <i>hin</i> voll zu 36 Log usw.; die Weisen sagten: 3 Log (ohne Erwähnung von [p. 397] <i>hin</i>) usw. Jene Lehrer kannten also eine <i>hin</i>-Einheit zu 12 Log, zu 36 Log (das Dreifache) und zu 3 Log (das Viertel)^{578})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 26,
+   "text": "13. קוטית, von den Rabbinen für משורה (<a r=\"Leviticus 19:35\">Lev. 19,35</a>) gesetzt, scheint = κοτύλη zu sein (s. No. 11) = Log im Sinne von Maß überhaupt^{579})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 26,
+   "text": "Tatsächlich wird משורה auch von andrer Seite mit μέτρον = Maß gleichgesetzt, welches freilich auch ein bestimmtes Maß sein kann^{580})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 26,
+   "text": "Mit der ersten Annahme steht im Widerspruch der Umstand, daß dasselbe משורה von den Rabbinen mit ¹/₃₆ Log berechnet wird^{581})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 27,
+   "text": "14. קורטוב = ¹/₆₄ Log (No. 11) hat oft den Sinn: Kleinigkeit^{582})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 28,
+   "text": "15. אנטל, auch נטלא, war ein verbreitetes Hausgerät (S. 295), das, ¹/₄ Log enthaltend, ein bestimmtes Maß geworden ist^{583})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 29,
+   "text": "16. 17. אנפק, אנבג (נבגא) sind desselben Charakters wie das vorige und auch von derselben Größe^{584})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 30,
+   "text": "18. קייסא <i>ḳajsā</i>, wahrscheinlich nur Hausgerät (vgl. קסיא Bd. I, S. 60), das auch in diesem Fall, wie schon oft bemerkt wurde, zum Maß bestimmt wurde."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 30,
+   "text": "Nach Raši war es ein Log, nach dem Verfasser des ʿArukh ein spezieller Löffel (תרווד vgl. S. 295), der aus Holz verfertigt war^{585})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 30,
+   "text": "Der Löffel (כף), so benannt wie die Handhöhle (כף, vgl. מלא פיסת היד eine Handfläche voll, מלא חפן Handgriff S. 386) konnte aber sicherlich nur ein unbestimmtes Maß sein^{586})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 31,
+   "text": "19. Mit dem Löffel (תרווד) nun wird identifiziert ein in Babylonien gebrauchtes, nur einmal erwähntes Maß, das <i>šargeš</i> (שרגש pers.) hieß und nichts als ein Kochlöffel war^{587})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 32,
+   "text": "20. המינא = ἡμίνα <i>hemina</i>, ein Maß, das ¹/₂ sextarius enthielt."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 32,
+   "text": "Ein Becher in der Größe von 4—5 Heminen hieß (pers.) <i>pithḳā</i> (פיתקא)^{588})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 33,
+   "text": "21. מטרתא = μετρητής (wörtlich „Messer“), ein Maß, das 72 attische Xestes enthielt."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 33,
+   "text": "Die Rabbinen erblicken in ihm nicht nur ein Flüssigkeits-, sondern auch ein Trockenmaß; die Ausleger ihrer Worte lassen es einen ledernen Sack sein, der dann von einer bestimmten Größe (vgl. No. 10) sein müßte^{589})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 34,
+   "text": "22. ברזינא (wahrscheinlich verwandt mit ברזא S. 237 Weinfaßspund), etwa ein Becher zum Weinkosten, war ein nur einmal in Babylonien erwähntes kleines Maß, das von den Auslegern auf ¹/₃₂ Log angesetzt wird^{590})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 397,
+   "para": 35,
+   "text": "23. כוזא (S. 290), ein Becher, der ziemlich oft als Maß [p. 398] figuriert."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 398,
+   "para": 35,
+   "text": "Der attische χοῦς enthielt 6 Xestes; aber nach dem Talmud hat R. Aši in Huzal eins eingeführt, welches ¹/₄ Log, d. i. ¹/₄ Xestes enthielt^{591})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 398,
+   "para": 36,
+   "text": "24. Der oft erwähnte Xestes kommt ebenfalls häufig vor (קיסטא = ξέστης <i>sextarius</i>, hebraisiert קסט <i>ḳeset</i>, auch קסיסטבון = ξεστίον)^{592}), der aber ursprünglich wieder nur ein Gerät war und diesen Charakter auch noch später bewahrte."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 398,
+   "para": 36,
+   "text": "Josephus berechnet das biblische <i>bath</i> auf 72 Xesten^{593})."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 398,
+   "para": 37,
+   "text": "25. נזבא <i>nizbā</i>, ein einziges Mal zur Messung einer Lage von Weizen gebraucht, wahrscheinlich so gemeint, daß man den Daumen in die Frucht hineinsteckt."
+  },
+  {
+   "type": "body",
+   "sec": 227,
+   "page": 398,
+   "para": 37,
+   "text": "Es ist darum kein Längenmaß, sondern, in Anbetracht der übrigen mit der hohlen Hand ausgeführten Messungen, sonst wohl ein durch Aufdrücken des Fingers an die Handfläche erreichtes Hohlmaß^{594})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{538})",
+   "text": "<a r=\"Sifrei Bamidbar 44\">Sifre Num 44</a> p. 13ᵇ מדת הלח נמשחו מבפנים ונמשחו מבחוץ opp. מדת היבש.",
+   "page": 706
+  },
+  {
+   "marker": "^{539})",
+   "text": "Verhältnis von Trocknem und Flüßigem s. <a r=\"Mishnah Kelim 15:1\">MKel 15,1</a>, T bm 5,1, <a r=\"Sifrei Bamidbar 42\">Sifre Num 42</a> p. 13ᵇ ארבעים סאה בלח שהם כוריים ביבש. <a r=\"Eruvin 14a\">bʿErub 14ᵃ</a>, <a r=\"Jerusalem Talmud Eruvin 1:5:4\">j 1,5, 19ᵃ</a> u., s. Raši <a r=\"Shabbat 35a\">bSabb 35ᵃ</a>. Zm. S. 3, <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,97. — גדש (<abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 1,305f.) z. B. <a r=\"Yoma 48a\">bJoma 48ᵃ</a> גדושות opp. מחוקות; γέμων s. A. 556. Epiphanius (bei LAGARDE Z. 14) Σάτον ἐστὶν . . . μόδιος κομουλάτος, Z. 15 γομός. Derselbe c. 21 ed. Dindorf p. 27 μόδιος ὑπέργομος. Im Heiligtum wurde alles Trockne gehäuft gemessen (bis auf עשרון des Hohepriesters) <a r=\"Mishnah Menachot 9:5\">MMenach 9,5</a>. מחוק מחק <a r=\"Mishnah Kelim 17:16\">MKel 17,6</a>, <a r=\"Tosefta Kelim Metzia 7:4\">TKel bm 7,9</a>, 586₂₄f. und besonders <a r=\"Bava Batra 89b\">bBb 89ᵇ</a>. Goldene und silberne Abstreicher <a r=\"Jerusalem Talmud Yoma 1:1:19\">jJoma 1,38ᵇ</a> u. (<abbr t=\"J. LEVY, Neuhebräisches und chaldäisches Wörterbuch über die Talmudim und Midraschim, Leipzig 1876—1889\">L</abbr> 3,82f.).",
+   "page": 706
+  },
+  {
+   "marker": "^{540})",
+   "text": "Umrechnungen <a r=\"Mishnah Menachot 7:1\">MMenach 7,1</a>, <a r=\"Tosefta Menachot 8:8\">T 8,16, 524</a>₁₆, bʿErub 83ᵃᵇ; <a r=\"Tosefta Eduyot 1:1\">TʿEduj 1,3</a>, 454₃₀ שיערו חכמים שבעה רבעים ועוד מדברות שהן חמש רבעים בצפורין שהן קב ומחצה ירושלמית. <abbr t=\"L. ZUNZ, Zur Geschichte und Literatur, Berlin 1845\">ZUNZ, Zur Gesch. u. Lit.</abbr> S. 549 meint, das röm. Maß sei dem Jerusalemer gleich (s. dagegen <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,72, skeptisch HERZF. in Hg. 183. 184 A.); dagegen sucht <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2, 57—63 den Beweis zu führen, daß das röm. Maßsystem mit dem sepphor. identisch sei, u. z. sei „römisch“ von „italisch“ verschieden (S. 69).",
+   "page": 706
+  },
+  {
+   "marker": "^{541})",
+   "text": "ביצה <a r=\"Mishnah Kelim 17:6\">MKel 17,6</a> u. z. בינונית (ähnliche Mitteldinge, nicht immer, s. Gaonen bei <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 24); Tur O. Ch. § 456. Weitläufig <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZFELD</abbr>, 2,48f. Unnütze Sorgen macht sich <abbr t=\"G. B. WINER, Biblisches Realwörterbuch, 3. Aufl., Leipzig 1847—1848\">WINER</abbr> 2³, 41.",
+   "page": 706
+  },
+  {
+   "marker": "^{542})",
+   "text": "Umrechnung des <i>Ḳab</i> auf Eier <a r=\"Jerusalem Talmud Terumot 5:1:11\">jTerum 5,5, 43ᶜ</a>; des <i>seʾa</i> s. <a r=\"Eruvin 83a\">bʿErub 83ᵃ</a>. Andres bei <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 23ᵃ.",
+   "page": 706
+  },
+  {
+   "marker": "^{543})",
+   "text": "[p. 707] <a r=\"Mishnah Kelim 17:4\">MKel 17,4</a> רובע und חצי ר׳; ib. 25,4. 5. Mehreres <a r=\"Tosefta Bava Batra 5:4\">TBb 5,9</a>, 405₁₅ b 98ᵇ, s. RŠbM zu <a r=\"Bava Batra 89b\">bBb 89ᵇ</a>. תרקב überaus oft z. B. <a r=\"Mishnah Tamid 5:4\">MTamid 5,4</a>, <a r=\"Tosefta Sotah 3:1\">TSota 3,1</a>, 295₂₂, Sifra 75ᵈ, <a r=\"Sifrei Devarim 294\">Sifre Dt 294</a> p. 126ᵇ (ib. auch ¼ und ½ <i>tarḳab</i>), s. auch <a r=\"Bava Batra 89b\">bBb 98ᵇ</a> und <a r=\"Tosefta Sotah 3:1\">TSota 3,1</a>. Nach Raši = תרי וקב <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,45; nach Zm. 38 jedoch = τρίκαβος.",
+   "page": 707
+  },
+  {
+   "marker": "^{544})",
+   "text": "S. nächstfolgende A.",
+   "page": 707
+  },
+  {
+   "marker": "^{545})",
+   "text": "<a r=\"Pesachim 48a\">bPesach 48ᵃ</a> קבא מלוגנאה (bei dem vorhin berührten engen Verhältnis des <i>Ḳab</i> zu <i>Log</i> ist es nicht ausgeschlossen, daß מל׳ bedeutet: Der auf Log berechnete <i>Ḳab</i>), aber in RN מגלונאה, s. <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,46.",
+   "page": 707
+  },
+  {
+   "marker": "^{546})",
+   "text": "קב טבריני <a r=\"Jerusalem Talmud Challah 2:3:3\">jChalla 2,5, 58ᶜ</a>₇₅. קבא דנהרדעא <a r=\"Ketubot 54a\">bKethub 54ᵃ</a>, s. <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,101; <abbr t=\"JUDELEWITZ, חיי היהודים בזמן התלמוד, 1. Naardea, Wilna 1906\">JUDELEWITZ, Nahardea</abbr> S. 14.",
+   "page": 707
+  },
+  {
+   "marker": "^{547})",
+   "text": "<a r=\"The Antiquities of the Jews 9:4:4\">Ant. 9, 4,4</a> (<abbr t=\"G. B. WINER, Biblisches Realwörterbuch, 3. Aufl., Leipzig 1847—1848\">WINER</abbr> 2³, 42); κάβος s. auch bei <abbr t=\"P. DE LAGARDE, Symmicta, Göttingen 1877—1880\">LAGARDE, Symm.</abbr> 2,190.",
+   "page": 707
+  },
+  {
+   "marker": "^{548})",
+   "text": "תומן, תומנתא (תמונתא, תמנייתא) <a r=\"Bava Batra 89b\">bBb 89ᵇ</a>, <a r=\"Sotah 8b\">bSota 8ᵇ</a>, <a r=\"Jerusalem Talmud Sotah 1:7:2\">j 17ᵇ</a>, T 3,1 p. 295 Var. Antiquarische Notiz <a r=\"Jerusalem Talmud Shabbat 8:1:8\">jSabb 8,1, 11ᵃ</a> (Parallelstellen und Erklärung s. bei Zm. S. 51, <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,80, <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 132ᵇ A. 265).",
+   "page": 707
+  },
+  {
+   "marker": "^{549})",
+   "text": "<a r=\"Mishnah Eduyot 1:3\">MʿEduj 1,3</a> (<abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,47).",
+   "page": 707
+  },
+  {
+   "marker": "^{550})",
+   "text": "<a r=\"Shabbat 110b\">bSabb 110ᵇ</a>, <a r=\"Sanhedrin 29a\">bSanh 29ᵃ</a>.",
+   "page": 707
+  },
+  {
+   "marker": "^{551})",
+   "text": "Kleiner als Ḳab. ergibt sich aus <a r=\"Chullin 25a\">bChull 25ᵃ</a> und <a r=\"Shabbat 103a\">bSabb 103ᵃ</a>; jedenfalls weniger als 3 Ḳab, da es sonst kein neues Maß wäre: <a r=\"Bava Batra 90b\">bBb 90ᵇ</a>.",
+   "page": 707
+  },
+  {
+   "marker": "^{552})",
+   "text": "<a r=\"Pesachim 48b\">bPesach 48ᵇ</a>. An dieser Stelle mehr Gerät als Maß (gegen <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 122ᵃ), denn nur so kann es in Halakhoth Gedol. heißen: קפיזא דהוה בה שיעור חלה.",
+   "page": 707
+  },
+  {
+   "marker": "^{553})",
+   "text": "RG zu <a r=\"Bava Batra 90b\">bBb 90ᵇ</a> ק׳ = 1 Log (s. RSbM 2. Version; RSbM meint; קפיזא = Ḳab weniger 1 Log, also = 3 Log; so auch Raši <a r=\"Shabbat 110b\">bSabb 110ᵇ</a>, <a r=\"Sotah 49b\">bSota 39ᵇ</a>; hingegen in <a r=\"Gittin 70a\">bGitt 70ᵃ</a> drei Viertel d. i. ¾ Ḳab = 3 Log, in <a r=\"Menachot 78a\">bMenach 78ᵃ</a> = ½ Ḳab).",
+   "page": 707
+  },
+  {
+   "marker": "^{554})",
+   "text": "Z. B. σάτον Matt 13,13; Luc 13,21. Κόλλαθον (s. II A. 213. 287) ἐστὶν παρὰ τοῖς Συροῖς τὸ ἥμισυ τοῦ ὑγροῦ σάτου ὅ ἐστι ξεστῶν κε΄ Epiphanius bei <abbr t=\"P. DE LAGARDE, Symmicta, Göttingen 1877—1880\">LAGARDE, Symm.</abbr> 1,93 B 5.",
+   "page": 707
+  },
+  {
+   "marker": "^{555})",
+   "text": "<a r=\"Mishnah Parah 1:1\">MPara 1,1</a>. <a r=\"Mishnah Terumot 4:7\">MTerum 4,7</a> (mehr in <a r=\"Jerusalem Talmud Terumot 10:5:3\">j 10,47ᵇ</a>₂₄f.). <a r=\"Mishnah Menachot 7:1\">MMenach 7,1</a>.",
+   "page": 707
+  },
+  {
+   "marker": "^{556})",
+   "text": "Josephus, <a r=\"The Antiquities of the Jews 9:4:5\">Ant. 9, 4,5</a>. Die Notiz des Hesych, daß סאה ein μόδιος γέμων oder = 1½ it. Modien gewesen, bespricht <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,63. Zu LXX s. <abbr t=\"P. DE LAGARDE, Orientalia, Göttingen 1879—1880\">LAGARDE, Orientalia</abbr> 2,2. אפה übrigens nur biblische Reminiszenz, s. Zm. 42, <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 9ᵇ. Auch עשרון kann hier übergangen werden, s. Zm. 43; allerdings findet sich ἀσάρ = ἀσάριον bei Epiphanius (<abbr t=\"P. DE LAGARDE, Symmicta, Göttingen 1877—1880\">LAGARDE, Symm.</abbr> 2. Fragm. Z. 46).",
+   "page": 707
+  },
+  {
+   "marker": "^{557})",
+   "text": "<abbr t=\"I. BENZINGER, Hebräische Archäologie, Freib. i. Br. und Leipz. 1894, 2. Aufl. Tübingen 1907\">BENZINGER, Arch.</abbr>¹ 184 berechnet den Log = 0,5062 l.",
+   "page": 707
+  },
+  {
+   "marker": "^{558})",
+   "text": "<a r=\"Pesachim 109b\">bPesach 109ᵇ</a> umgerechnet auf Ellen, Tanch <i>Ḳorach</i> 12 auf Tefach; סאה als Gewicht <a r=\"Sotah 34a\">bSota 34ᵃ</a>, Tanch <i>Tazriʿa</i> 8. Siehe ferner <a r=\"Bava Batra 89b\">bBb 89ᵇ</a>. <a r=\"Bamidbar Rabbah 20:7\">Num R 20,7</a> כמי שמנכה usw. <a r=\"Jerusalem Talmud Sanhedrin 10:1:13\">jSanh 10,27ᵈ</a>₄₂ Sprichwort והא סאתא usw.",
+   "page": 707
+  },
+  {
+   "marker": "^{559})",
+   "text": "Z. B. <a r=\"Tosefta Berakhot (Lieberman) 2:12\">TBerakh 2,12</a> p. 4₁₈.",
+   "page": 707
+  },
+  {
+   "marker": "^{560})",
+   "text": "<a r=\"Jerusalem Talmud Peah 7:3:10\">jPeʾa 7,4, 20ᵃ</a>, <a r=\"Jerusalem Talmud Sotah 9:13:6\">jSota 9,13, 17ᵇ</a> (nach Pnē Mōše Weizen).",
+   "page": 707
+  },
+  {
+   "marker": "^{561})",
+   "text": "Stellen s. in <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,324. Verbindung mit <i>seaʾ</i> <a r=\"Eruvin 83a\">bSabb 83ᵃ</a> מודיא דקונרס, u. z. nicht in bezug auf den Inhalt, sondern auf das System (<abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,63 A.); in <a r=\"Jerusalem Talmud Shabbat 12:2:3\">jSabb 12,13ᶜ</a>₅₂ Maß überhaupt. Nach <abbr t=\"F. HULTSCH, Griech. u. römische Metrologie, 2. Aufl., Berlin 1882\">HULTSCH</abbr> ¹ 94 <i>modius</i> Hauptmaß des Trockenen.",
+   "page": 707
+  },
+  {
+   "marker": "^{562})",
+   "text": "[p. 708] עוכלא (in El. Kallirs Gedicht כלא) nach Zm. 42 von כלי oder κοῖλον, nach <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,50 von <i>cochlear</i>, nach <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> 4ᵇ von כיל messen; alles unrichtig.",
+   "page": 707
+  },
+  {
+   "marker": "^{563})",
+   "text": "<a r=\"Bava Batra 89b\">bBb 89ᵇ</a> וכמה היא ע׳ אחד מחמשה (<a r=\"Tosefta Sotah 3:1\">TSota 3,1</a> p. 295 Var. עוכלא neben Teilen des Ḳab, <a r=\"Jerusalem Talmud Sotah 1:7:2\">j 1,7, 17ᵃ</a>₃₂ orthographiert אוכלא), s. noch <a r=\"Eruvin 29a\">bʿErub 29ᵃ</a>, <a r=\"Ketubot 53a\">bKethub 53ᵃ</a>, <a r=\"Bava Batra 85b\">bBb 85ᵇ</a>, RSbM zu <a r=\"Bava Batra 89b\">bBb 89ᵇ</a>. Berechnungen s. Zm. 42, <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,45. 70. Trotz <a r=\"Ketubot 53a\">bKethub 53ᵇ</a> מחי ליה . . . בעוכלא ist mit RN, Raši und andren ע׳ immer nur ein Maß, nicht, wie RSbM will, auch ein Gewicht, s. bei <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 102ᵇ.",
+   "page": 708
+  },
+  {
+   "marker": "^{564})",
+   "text": "אפה = 3 <i>seaʾ</i> <a r=\"Menachot 77a\">bMenach 77ᵃ</a>; darum das Beispiel <a r=\"Bava Batra 86b\">bBb 86ᵇ</a>. <a r=\"Bava Batra 105a\">105ᵃ</a> סאה בסלע und כור בשלשים; vgl. <a r=\"Tosefta Bava Batra 6:8\">TBb 6,25</a>, 407₇ רובע לסאה = 7½ Ḳab, d. i. 30 × ¼ Ḳab = 7½ Ḳab.",
+   "page": 708
+  },
+  {
+   "marker": "^{565})",
+   "text": "¹/₂₀ Ḳab ist = ¹/₁₀ <i>ʾefa</i>, denn Mekh <a r=\"Exodus 16:36\">Exod 16,36</a> p. 51ᵇ bestimmt ¹/₁₀ <i>ʾefa</i> auf 7 Viertelḳab und ¹/₂₀ Ḳab.",
+   "page": 708
+  },
+  {
+   "marker": "^{566})",
+   "text": "<a r=\"Mishnah Shevuot 6:3\">MŠebiʿith 6,3</a>, <a r=\"Mishnah Bava Metzia 6:5\">MBm 6,5</a>, <a r=\"Mishnah Tamid 5:5\">MTamid 5,5</a>; zu 1 <i>lethekh</i> = ½ <i>kōr</i> paßt <i>corus dimidius</i> der Vulgata (<abbr t=\"G. B. WINER, Biblisches Realwörterbuch, 3. Aufl., Leipzig 1847—1848\">WINER</abbr> 2³,42). Siehe noch <a r=\"Shevuot 43a\">bŠebuʿoth 43ᵃ</a>, bBm 80ᵃᵇ. חצי לתך bʿArakh 25ᵃ, <a r=\"Bava Batra 103a\">bBb 103ᵃ</a>.",
+   "page": 708
+  },
+  {
+   "marker": "^{567})",
+   "text": "<a r=\"Mishnah Tamid 5:5\">MTamid 5,5</a>.",
+   "page": 708
+  },
+  {
+   "marker": "^{568})",
+   "text": "Bei <abbr t=\"P. DE LAGARDE, Symmicta, Göttingen 1877—1880\">LAGARDE, Symm.</abbr> 1,90 A. 6. ארדב <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,127. Nach Zm. 46 unbestimmbar. Aber <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 4 verweist mit Recht auf Bar <a r=\"Bava Metzia 80b\">bBm 80ᵇ</a>, <a r=\"Jerusalem Talmud Bava Metzia 6:4:2\">j 6, 11ᵃ</a>₃₄, wonach 3 <i>seaʾ</i> offenbar = ארדב. Übrigens liest RN תרקב לכתף für קב לכתף der Agg., s. <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,96 A. Wie Sch. bezüglich <a r=\"Isaiah 5:10\">Jes 5,10</a> sagen kann, daß dort von Flüßigem die Rede sei, ist unbegreiflich, da doch זרע חמר steht; s. er selbst S. 26ᵃ.",
+   "page": 708
+  },
+  {
+   "marker": "^{569})",
+   "text": "Zu 6 Artaben der LXX vgl. jedenfalls Eupolemos bei <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZFELD</abbr> 2,83. Ähnlicher Fehler in Raši <a r=\"Eruvin 29a\">bʿErub 29ᵃ</a>, ליטרא sei = 1 Log, wo doch dieses = 2 Log ist; s. bereits die Alten bei <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 72ᵃf. Didymos (<abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,56) sagt ausdrücklich, die Artabe seiner Zeit enthalte bloß 4½ Modien, also ein stetiges Fallen anzunehmen; vielleicht auch darum unterschieden, weil hier von trocknen Dingen die Rede.",
+   "page": 708
+  },
+  {
+   "marker": "^{570})",
+   "text": "Was <a r=\"Bava Metzia 15b\">bBm 15ᵃ</a> גרב, ist <a r=\"Bava Kamma 96a\">bBḳ 96ᵃ</a> גריו. Vgl. LAGARDE, Abhandlungen 29,15; Studien § 536; Semitica 1,59. <a r=\"Avodah Zarah 43a\">bAz 53ᵃ</a> vom Sarapis: er nimmt seinen <i>gareb</i> (גריו) und mißt. Das Gerät bildet ein Maß, s. Tosafoth <a r=\"Bava Metzia 23b\">bBm 23ᵇ</a>, <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 30.",
+   "page": 708
+  },
+  {
+   "marker": "^{571})",
+   "text": "Raši <a r=\"Ketubot 111b\">bKethub 111ᵃ</a> und <a r=\"Gittin 69b\">bGitt 69ᵇ</a> (in <a r=\"Pesachim 36b\">bPesach 36ᵇ</a> איפה Maß überhaupt); <i>gareb</i> = <i>seaʿ</i> folgt aus bʿErub 14ᵃᵇ.",
+   "page": 708
+  },
+  {
+   "marker": "^{572})",
+   "text": "<a r=\"Bava Kamma 96a\">bBḳ 96ᵃ</a>, <a r=\"Bava Metzia 110b\">bBm 110ᵇ</a> (ib. 15ᵇ), <a r=\"Bava Batra 106b\">bBb 106ᵇ</a>. <a r=\"Jerusalem Talmud Sotah 5:3:2\">jSota 5,5, 20ᵇ</a>₆₈ ארבע גרבין.",
+   "page": 708
+  },
+  {
+   "marker": "^{573})",
+   "text": "<a r=\"Mishnah Menachot 9:2\">MMenach 9,2</a>, <a r=\"Tosefta Menachot 10:1\">T 10,2, 527</a>₆. מדות היין והשמן <a r=\"Mishnah Kelim 14:1\">MKel 14,1</a>, <a r=\"Tosefta Kelim Metzia 4:1\">TKel bm 4,2</a>.",
+   "page": 708
+  },
+  {
+   "marker": "^{574})",
+   "text": "Septuaginta und Vulgata <a r=\"Leviticus 14:12\">Lev 14,12</a>.",
+   "page": 708
+  },
+  {
+   "marker": "^{575})",
+   "text": "חצי לוג <a r=\"Mishnah Menachot 9:2\">MMenach 9,2</a>, <a r=\"Tosefta Menachot 10:1\">T 10,2, 527</a>₆f. רביעית s. RSbM <a r=\"Bava Batra 89b\">bBb 89ᵇ</a>. טטרטון <a r=\"Jerusalem Talmud Pesachim 10:1:10\">jPesach 10,1, 37ᶜ</a>₂₃ (<a r=\"Jerusalem Talmud Shabbat 8:1:4\">jSabb 8,1, 11ᵃ</a>₃₁ und <a r=\"Jerusalem Talmud Shekalim 3:2:4\">jŠeḳal 3,1, 47ᵇ</a>₆₆ ט׳ ורביע, s. <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,262; nach Zm. 49 zu übersetzen: ein τέταρτον <b>oder</b> ein Viertellog, aber <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,69 glaubt auch das Zusammenrechnen rechtfertigen zu können). רובע רביעית <a r=\"Shabbat 76b\">bSabb 76ᵇ</a>.",
+   "page": 708
+  },
+  {
+   "marker": "^{576})",
+   "text": "[p. 709] Auch ἡ τετάρτη. Vgl. unser Quart.",
+   "page": 709
+  },
+  {
+   "marker": "^{577})",
+   "text": "<abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,72 verweist darauf, daß auch der Armenier Anania den Italern einen ξέστης von 2 Litren zuschreibe.",
+   "page": 709
+  },
+  {
+   "marker": "^{578})",
+   "text": "<a r=\"Exodus 30:24\">Exod 30,24</a> gilt הין in Trg Ps-Jon = „zwölf Log“; so auch <a r=\"Mishnah Menachot 9:3\">MMenach 9,3</a>, vgl. <a r=\"Tosefta Menachot 7:1\">T 7,1, 521</a>₁₄, b 89ᵃ, <a r=\"Horayot 11b\">bHoraj 11ᵃ</a>, <a r=\"Keritot 5b\">bKerith 5ᵇ</a>, <a r=\"Jerusalem Talmud Shekalim 6:1:7\">jŠeḳal 6,1, 49ᶜ</a>₅₉. Darum das Beispiel <a r=\"Bava Batra 86b\">bBb 86ᵇ</a> הין בשנים עשר סלעים und לוג בסלע. Unterabteilungen im Heiligtum <a r=\"Mishnah Menachot 9:2\">MMenach 9,2</a>, <a r=\"Tosefta Menachot 10:1\">T 10,2, 527</a>₇. Siehe aber auch <a r=\"Mishnah Eduyot 1:3\">MʿEduj 1,3</a>, <a r=\"Tosefta Eduyot 1:2\">T 1,2, 454</a>₂ (<abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 48ᵃ zeigt, daß Hal. Gedol. und RCh in Beth-Šammai das Wort מלא הין nicht gelesen haben).",
+   "page": 709
+  },
+  {
+   "marker": "^{579})",
+   "text": "קוטית Sifra <a r=\"Leviticus 19:35\">Lev 19,35</a> p. 91ᵇ (Erklärung s. I. LÖW in <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,503; unrichtig <i>guttus</i> Zm. 52, κύαθος <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 119ᵇ, s. auch <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,47 und 81).",
+   "page": 709
+  },
+  {
+   "marker": "^{580})",
+   "text": "המשרה <a r=\"Isaiah 9:5\">Jes 9,5</a> Akylas μέτρον, vgl. Hieronymos 4,134ᵃᵇ ed. Vallarsi; aber seine Bemerkung (von <abbr t=\"P. DE LAGARDE, Semitica, Göttingen 1878—1879\">LAGARDE, Semitica</abbr> 1,16 merkwürdigerweise aufgegriffen) <i>mensuram . . . quae et hebraice et latine eodem appellatur nomine</i> — ist des H. eignes Wort und nicht A. Grund (der vielmehr מְשׂוּרָה liest oder erklärt).",
+   "page": 709
+  },
+  {
+   "marker": "^{581})",
+   "text": "<a r=\"Bava Batra 89b\">bBb 89ᵇ</a>, <a r=\"Bava Metzia 61b\">bBm 81ᵇ</a>.",
+   "page": 709
+  },
+  {
+   "marker": "^{582})",
+   "text": "קורטוב <a r=\"Bava Batra 90a\">bBb 90ᵃ</a>, <a r=\"Tosefta Bava Batra 5:4\">TBb 5,10</a>, 405₁₉ (ib. Z. 8 = Kleinigkeit). Stellen und Etymologien bei Zm. S. 51, <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> S. 120ᵇ. Vgl. damit טפה und נטופיתא Tropfen (<a r=\"Shabbat 108b\">bSabb 108ᵇ</a>, <a r=\"Taanit 23a\">bTaʿan 23ᵃ</a>, <a r=\"Gittin 69b\">bGitt 69ᵇ</a>) und קרט (sehr oft).",
+   "page": 709
+  },
+  {
+   "marker": "^{583})",
+   "text": "<a r=\"Bava Batra 58b\">bBb 58ᵇ</a>. נטלא <a r=\"Chullin 107a\">bChull 107ᵃ</a>. Vgl. A. 492.",
+   "page": 709
+  },
+  {
+   "marker": "^{584})",
+   "text": "<a r=\"Bava Batra 58b\">bBb 58ᵇ</a>, <a r=\"Kiddushin 70a\">bḲidd 70ᵃ</a>, <a r=\"Shabbat 109b\">bSabb 109ᵇ</a>, <a r=\"Gittin 69b\">bGitt 69ᵇ</a>, <a r=\"Bava Metzia 86a\">bBm 86ᵃ</a>.",
+   "page": 709
+  },
+  {
+   "marker": "^{585})",
+   "text": "שיתא קייסא <a r=\"Berakhot 44b\">bBerakh 44ᵇ</a> nach Raši = Log, nach RN (unter קס) gar kein Maß (unter גלגל liest er אונקי), sondern = תרווד, u. z. aus Holz (wahrsch. wegen קיסא, קיסם, wo doch mit Zm. 52 richtiger an קוס, כוז χοῦς zu denken).",
+   "page": 709
+  },
+  {
+   "marker": "^{586})",
+   "text": "<a r=\"Nazir 50b\">bNazir 50ᵇ</a> (aus <a r=\"Tosefta Kelim Metzia 7:1\">TKel bm 7,1</a>, 585₃₆ <a r=\"Tosefta Oholot 2:2\">TʾOhal 2,2</a>, 598₃₇).",
+   "page": 709
+  },
+  {
+   "marker": "^{587})",
+   "text": "<a r=\"Eruvin 29b\">bʿErub 29ᵇ</a>; RN schreibt es Pumbeditha zu (weil gleich dabei תרי בוני דפומבדיתא, vgl. A. 494).",
+   "page": 709
+  },
+  {
+   "marker": "^{588})",
+   "text": "המינא <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,229. Epiphanius bei <abbr t=\"P. DE LAGARDE, Symmicta, Göttingen 1877—1880\">LAGARDE, Symm.</abbr> 1. Fragm. Z. 59 ὁ δὲ ξέστης διαιρεῖται κοτύλαις δυσίν, ἃς ἡμίνα καλοῦμεν. פתקא Trg Šeni <a r=\"Esther 1:8\">Esth 1,8</a>.",
+   "page": 709
+  },
+  {
+   "marker": "^{589})",
+   "text": "מטרתא <abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,333. In <a r=\"Ketubot 110a\">bMenach 110ᵃ</a> Sprichwort הפוכי מ׳ למה לי; in <a r=\"Avodah Zarah 10b\">bAz 10ᵇ</a> für Trocknes; Raši beidemal „lederne Säcke“ und auch RN שליפין של שק von bestimmtem Maße; s. auch mein „Antoninus und Rabbi“ S. 43 A. 5.",
+   "page": 709
+  },
+  {
+   "marker": "^{590})",
+   "text": "<abbr t=\"M. JASTROW, A Dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic Literature, London und New York 1886—1903\">J</abbr> 191; <abbr t=\"The Jewish Encyclopedia, New York 1901—1906\">JE</abbr> 12,490.",
+   "page": 709
+  },
+  {
+   "marker": "^{591})",
+   "text": "A. 492. <abbr t=\"The Jewish Encyclopedia, New York 1901—1906\">JE</abbr> 12,490.",
+   "page": 709
+  },
+  {
+   "marker": "^{592})",
+   "text": "<abbr t=\"S. KRAUSS, Griechische und lateinische Lehnwörter im Talmud, Midrasch und Targum, 2 Teile, Berlin 1898—1899\">Lwr</abbr> 2,535. 558 sowohl Maß als Gefäß, s. <abbr t=\"M. SACHS, Beiträge zur Sprach- und Alterthumsforschung aus jüdischen Quellen, 2 Hefte, Berlin 1852—1854\">SACHS, Beitr.</abbr> 1,166; Zm. S. 55 (auch S. 6 f.), <abbr t=\"CH. J. SCHEFTEL, ערך מלין (Wörterbuch) der Maße der schriftlichen und mündlichen Lehre, der Münzen, Hohlmaße, Gewichte, Längenmaße und Zeitrechnungen, Berdytschew 1904\">SCHEFTEL</abbr> 119ᵇ und 121ᵇ (aber קסט und קיסט ist dasselbe).",
+   "page": 709
+  },
+  {
+   "marker": "^{593})",
+   "text": "<a r=\"The Antiquities of the Jews 8:2:9\">Ant. 8,2, 9</a>; s. <abbr t=\"L. HERZFELD, Metrologische Voruntersuchungen, II. Lieferung, Lpz. 1865\">HERZF.</abbr> 2,56 f. und 80 A.",
+   "page": 709
+  },
+  {
+   "marker": "^{594})",
+   "text": "Oben A. 524.",
+   "page": 709
+  }
+ ],
+ "meta": {
+  "sections": "227"
+ }
+}

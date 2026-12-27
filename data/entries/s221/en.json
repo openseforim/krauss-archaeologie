@@ -1,0 +1,650 @@
+{
+ "main": [
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "<b>221.</b> <b>Business practice.</b>"
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "A purchase is as a rule concluded by word of mouth alone (even without payment in cash), and to withdraw from it was morally condemned. Legal consequences, however, arose only when the buyer took firm possession: with real estate by actually occupying it (חזקה; cf. on slaves, p. 87), or, in another view, also by means of money (מעות קונות [money effects the purchase]); with movable goods by drawing them to oneself (משיכה); and with both also by a deed of sale (שטר), drawn up by special notaries (see chapter X). The document was usually deposited with a third party or in the official archives (ערכאות = ἀρχεῖον, plural), such as existed in the Hellenistic cities (p. 357)^{388})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "The deed of sale was also called, significantly, “taking away” (אשקלתא), and at least with things that could not be removed at once, such as fields, the seller made a written declaration (מודעא) for the time being^{389})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "But these matters belong to the widely elaborated civil law of the rabbis."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "For a purchase to be binding, the sum of money to be paid had to be named (פסוק דמים, סכום מקח [fixing the price, the amount of the purchase])."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "This in turn requires that the goods have first been measured, weighed or counted, as the case may be (see § 224)."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "Yet some things are also bought in the lump (אכסרא = ἐνσχερῷ), and also by mere estimate (אומדות, עומדות)^{390})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "In contrast to money, the means of purchase, the goods, of whatever kind they may be, are called “fruit” (פרי, Aramaic פירא). We may trace this back to the fact that in ancient times the usual object of purchase really was “fruit” (that is, wheat, orchard fruit and so on)."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "Here we meet with the interesting theoretical discussion whether, in relation to gold, silver is the commodity, or the reverse: silver the money and gold the commodity."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 367,
+   "para": 1,
+   "text": "For gold certainly stands higher in price than silver and can therefore more readily be regarded as the means of purchase; but silver, on the other hand, has the advantage [p. 368] of being current coin, whereas the gold coin (cf. § 229, no. 3) was kept as a treasure."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 1,
+   "text": "Another consideration is that silver is very much subject to fluctuations in price, and this in a certain sense lowers its standing even in relation to copper^{391})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 1,
+   "text": "We also learn with interest that purchases were made on trial (לניסיון)^{392})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 2,
+   "text": "The regulations on commercial matters are very numerous, and all of them amount to the demand for complete honesty in trade."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 2,
+   "text": "Overreaching (אונאה, <i>dolus</i> = דולוס) was held to occur when the price paid for the goods was one-sixth (שתות) too high or too low, no matter whether the person cheated was a layman or a merchant, the buyer (לוקח) or the seller (מוכר). Overreaching entailed the annulment of the sale{tn:a}; with things that are measured, weighed or counted, one could always withdraw, however small the amount^{393})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 2,
+   "text": "It was not permitted to drive prices up artificially (הפקיע); this applies especially to the most necessary foodstuffs."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 2,
+   "text": "Foodstuffs, it was said, are not there to make a profit from at all^{394})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 2,
+   "text": "It was forbidden to contract for deliveries (פסק) of grain whose price (שער) had not yet been settled (יצא) in public trade, which really means by the wholesale merchants. The standard here was the market price of the nearest district town, for example Tiberias for the whole surrounding area^{395})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 2,
+   "text": "It was also forbidden to mix (ערב) different kinds of the same grain with one another, not even new with new, and still less new with old. That grain is named here is due only to the rural conditions of the country, for in reality every kind of adulteration was forbidden."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 2,
+   "text": "On the other hand, strong wine might be mixed with weak, because this only improved it (השביח, p. 241). Wine mixed with water might not be sold in the shop (חנות, p. 364) unless the buyer knew of it; to the reseller (תגר, p. 351) it might not be sold even then, for he would use it to cheat others (רִמָּה, p. 365)."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 368,
+   "para": 2,
+   "text": "The scruples went so far that one teacher would not allow the shopkeeper (חנווני, p. 352) to give the children parched grain and nuts, that is, treats, in order to accustom them to coming to him (הרגיל, cf. p. 364), because this was unfair [p. 369] competition; but he did not prevail."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "When the same teacher held that the price might not be forced down either, the others said: So much the better!"
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "With larger quantities, it was held, the top layer may not be removed so that the attractive part comes to the top, for that would be deceiving the eye (גנב את העין)."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "For the same reason slaves (cf. p. 86), animals and utensils (p. 270) may not be dressed up^{396})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "We also know some of the fraudulent practices (רמאות) meant here, as the rabbis faithfully report them to us; indeed the rabbis were positively required to be well informed about these practices, so that they should not be outdone in cunning by the swindlers (רמאין)."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "The frauds were practiced partly with the measures (see below), partly with the goods."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "Cattle, for example, were given bran water to drink, which bloated them and made them look fat, or their hair was curried to create the same illusion."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "The shopkeeper sprinkled his shop with fragrant oil and wine, so that the buyers would think that it was the wine they were buying that smelled so good."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "Carob seeds served to adulterate <i>foenum graecum</i> [fenugreek]; beans were bulked out with sand, and oil with vinegar (though elsewhere it is also said that adulteration may be possible with all other things, but not with oil), and oil again with glaucium; and in the same way מי מאון [perhaps spignel water], and likewise flour, was mixed into honey, donkey's milk into balsam, gum into myrrh, grape leaves into phyllon (malabathrum), ruddle into fish brine, bitter vetch into pepper, and so on^{397})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "The way in which prices were driven up may be illustrated by the following story."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "In R. Jonathan's town lentils, a favorite food (vol. I, p. 115), were dear (צפצף), and high prices (יוקר) were in any case always felt to be something terrible^{398})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "So he went to a relative in a nearby town, who promised to get him lentils at such and such a price whenever he came."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "One day he came to him again, and the wife told him that the relative was in the field."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "He waited for the relative in vain."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 369,
+   "para": 2,
+   "text": "So the rabbi turned to other people of the town and asked whether lentils were to be had. “No; but you can have wheat.” “But I want lentils!” “Then pay such and such for them.” He had to pay much more [p. 370] than the relative had stated."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 2,
+   "text": "At last the relative came home from the field, and the rabbi told him his trouble. “Yes, no doubt you tried to buy lentils straight away, and so they talked to you of wheat. You should have asked for wheat first; then they would have offered you lentils in plenty, for they are simply deceitful!”^{399})"
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 2,
+   "text": "We also hear that the inhabitants of one and the same place had an understanding to serve one another's interests (גמל זה את זה), so that one would send the buyer of one article to his business friend, and the latter would send the buyer of another article to the first^{400})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 3,
+   "text": "Most goods had a fixed price, at least approximately, so that gross fraud could not be committed at any rate in this respect. In Rome, indeed, the emperor Diocletian even introduced a very detailed tariff of maximum prices for goods, from which, however, the Jews of Palestine are said to have been exempted at the end of the 4th century^{401})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 3,
+   "text": "We often find the expression that goods change hands by purchase or deed of purchase (אוני = ὠνή) at the value due to them (טימי = τιμή). Yet people knew very well that some things, such as a male or female slave or a priceless pearl, also have a sentimental value, and that with them one cannot speak of fraud by overcharging^{402})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 3,
+   "text": "But business life has so many sides, and dealers are at all times so selfish, that attention had to be paid to the most varied kinds of sales agreement."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 3,
+   "text": "One kind of forward trading was called אמנה, that is, trade on trust."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 3,
+   "text": "The goods were sold at a fixed price before they yet existed, or before the seller yet owned them."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 3,
+   "text": "In particular, deals were closed on grain that had not yet been brought in (only the price had to have been fixed already), without fear that the goods might afterwards become dearer and the money given in advance thus bear interest, as it were; for “if this man does not have it, another does,” so that the goods can in fact be procured for the money."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 3,
+   "text": "It also happened that the buyer first made a down payment for the time when the goods could actually be collected^{403})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 3,
+   "text": "Another form of purchase was called (in Persian) טרשא, “delay” (in Palestine קליטו שלים)."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 370,
+   "para": 3,
+   "text": "In this form goods are sold on credit [p. 371] at the high price expected later, although their price is low at present. The seller justifies himself by saying that the goods do not spoil, that he could very well have kept them until the price rose, and that he does not need the money and has not in fact received it; so he is really doing the buyer a favor by letting him have the goods earlier."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 3,
+   "text": "Another seller justifies himself by saying that it must be worth something to the buyer to be able to take over the goods at the present moment, because they are now free of duty (the merchants, בעלי סחורה, were granted temporary exemption from taxes, דרור) and because he can also hold his place in the market^{404})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 3,
+   "text": "There were, incidentally, several kinds of deferred-payment business, which our sources always discuss only from the point of view of whether or not usury is involved in them."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 3,
+   "text": "The donkey drivers used to contract debts in places where grain was dear (מקום היוקר) and undertook to bring grain on their animals from a cheap place (מקום הזול), merely for the sake of the imagined advantage that they would thereby increase their business experience in finding out prices, or that they would gain the appearance of wholesalers and be able to force prices down^{405})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 4,
+   "text": "Producers and wholesalers often had to forgo cash payment and be content with installments or later settlement."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 4,
+   "text": "The shopkeeper (חנווני, p. 352) in particular had to give credit (הקפת החנווני, הקיף) and collect his money (גבה) through messengers of his own^{406})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 4,
+   "text": "In the meantime the debts stood recorded in the account book (פנקס, p. 349)."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 4,
+   "text": "But whereas otherwise in disputes over money the oath had to be taken by the person who was sued for payment (נטען), in certain cases the shopkeeper was entitled to swear to the entry in his account book^{407})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 4,
+   "text": "Next, as has already been indicated several times (p. 363), the dealer had to suffer from the envy (קנאה) of his competitors^{408})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 5,
+   "text": "The merchant had to see to it that he bought more cheaply than he sold."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 5,
+   "text": "We know from Josephus that John of Gischala bought 4 amphorae of oil for 4 Syrian drachmas{tn:b}, in order to take in the same sum for every half amphora^{409})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 5,
+   "text": "The source of supply (מכנס) is either Jews or pagans^{410})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 371,
+   "para": 5,
+   "text": "A man who has [p. 372] bought badly is in distress (החנק){tn:c}, and often “the seller is sad (עצב) and the buyer is glad”^{411})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "On the dealings between shopkeeper and customer the following Mishnah deserves to be quoted."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "A man says to the shopkeeper: “Give me produce for a denarius!”"
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "The shopkeeper gives it to him and says: “Now give me the denarius!” “But I have already given it to you, and you have put it in your purse.”"
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "In this case the farmer swears (בעל הבית [the householder], which is indicative of the circle from which the shopkeeper's customers are drawn)."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "But suppose that he has first given the denarius and says: “Now give me the produce.” “But I have already given it to you, and you have taken it home!” In this case the shopkeeper swears."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "This holds (so it is added) when the tub of grain stands between the two; but if it is just passing from the hand of the one into that of the other, the matter is still in dispute (מחלוקת)^{412})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "We can hear regular haggling (p. 358) in the following Mishnah."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "If a man is selling an article (חפץ) and says: “Truly, I will not let you have it for less than a <i>sela</i> (ducat),” and the other says: “But I, truly, will give you no more than a <i>shekel</i>,” then both agree to three denarii^{413})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "The merchants themselves set the price of their goods."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "It is just the same in the desert: one caravan sells more cheaply, the other at a higher price^{414})."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 5,
+   "text": "That is simply the effect of competition."
+  },
+  {
+   "type": "body",
+   "sec": 221,
+   "page": 372,
+   "para": 6,
+   "text": "As for equipment (מאני חנותא [the implements of the shop]), besides measures and weights (§ 224) and the money desk (תיבה, p. 363) we find in the shopkeeper's hands the wooden or bronze ladle (גֻּלָּה), probably for oil and wine; the siphon (מינקת, אגד) for the same liquids; a measure in the shape of an egg (ביצה), presumably for dry things; and all kinds of utensils, sacks, chains, ropes, thread, rags and paper (for wrapping), and so on^{415})."
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{388})",
+   "text": "<a r=\"Mishnah Bava Metzia 4:2\">Mishnah Bava Metzia 4:2</a>: מי שפרע . . . ממי שאינו עומד בדבורו [he who exacted punishment … from him who does not stand by his word]. <a r=\"Bava Metzia 46b\">Bavli 46b</a>: דבר תורה מעות קונות [by the law of the Torah money effects the purchase]. Mishnah Sheviit 10, end: כל המטלטלין נקנין במשיכה [all movable goods are acquired by drawing them to oneself]. On the <i>tabelliones</i> = νοτάριοι, and on the deposit of the document with a third party, see Mitteis, <i>Reichsrecht und Volksrecht</i>, pp. 175 f.",
+   "page": 695
+  },
+  {
+   "marker": "^{389})",
+   "text": "Bavli Bava Batra 48b: טאבא תלא לפאפי אבינרא וזבין וחתם . . אמודעא ואאשקלתא [Tava hung Papi Avinara up until he sold, and … signed the declaration and the <i>ashkalta</i>]; according to Nathan of Rome, s.v. אשקלתא, vol. I, p. 322, = שטר המקנה [the deed of transfer], whereas Kohut thinks of the expression שקל וטרי [he takes and gives]. See also Nathan of Rome, s.v. דע, vol. III, pp. 106 f.",
+   "page": 695
+  },
+  {
+   "marker": "^{390})",
+   "text": "[p. 696] סכום מקח [the amount of the purchase]: Bavli Shabbat 151a, Beitzah 29b; ibid. also סכום מדה [the amount of the measure] (or סכום מנין [the amount of the number], Rabbenu Ḥananel; see Tosafot); ibid. 27b: אין פוסקין דמים [no price is agreed], etc. אכסרה: Mishnah Maaser Sheni 4:2; <a r=\"Tosefta Maaser Sheni (Lieberman) 3:6\">Tosefta 3:6</a>; see <i>Lehnwörter</i>, vol. II, p. 49. For אומדות the Kaufmann manuscript and ed. Lowe of the Mishnah always have עומדות, which is more correct, for the phrase עמד על means precisely to consider, to determine; the verb אמד too (for example Mishnah Sanhedrin 9:1) has the more correct variant עמד; see Kohut, vol. I, p. 114.",
+   "page": 695
+  },
+  {
+   "marker": "^{391})",
+   "text": "That “fruit” means goods par excellence (κατ᾽ ἐξοχήν) is clear from the stock phrase (for example Bavli Bava Metzia 46b) נשרפו חטיך בעלייה [your wheat has been burned in the upper room]. For the rest see note 649.",
+   "page": 696
+  },
+  {
+   "marker": "^{392})",
+   "text": "<a r=\"Tosefta Avodah Zarah 2:1\">Tosefta Avodah Zarah 2:1</a>; <a r=\"Jerusalem Talmud Pesachim 4:3:4\">Yerushalmi Pesachim 4, 30d</a>, line 67.",
+   "page": 696
+  },
+  {
+   "marker": "^{393})",
+   "text": "Cf. <i>Choshen Mishpat</i> §§ 227–237. Herzfeld, <i>Handelsgeschichte</i>, pp. 162 f. Friedländer, <i>Die Arbeit</i>, chapter IV, pp. 28 f. אונאה (Levy, vol. I, p. 41) is frequent, for example <a r=\"Mishnah Bava Metzia 4:4\">Mishnah Bava Metzia 4:3</a>, namely both for the buyer and for the seller, and further או׳ להדיוט או׳ לתגר [overreaching applies to a layman, overreaching applies to a merchant]. <a r=\"Bava Batra 90a\">Bavli Bava Batra 90a</a> [print: 70a]: כל דבר שבמדה ושבמשקל ושבמנין אפי׳ פחות מכדי או׳ חוזר [with anything sold by measure, weight or number one withdraws even for less than the amount of overreaching]. <a r=\"Jerusalem Talmud Bava Metzia 4:3:2\">Yerushalmi Bava Metzia 4, 9d</a>, top of the page: whoever concludes business on the condition that he will not refrain from overreaching is nevertheless subject to the law of overreaching. שתות [a sixth]: ibid.; <a r=\"Bava Batra 90a\">Bavli Bava Batra 90a</a> [print: Bava Kamma 90a], and often. דולוס = δόλος: <i>Lehnwörter</i>, vol. II, p. 190. <a r=\"Mishnah Bava Metzia 4:12\">Mishnah Bava Metzia 4:10</a>: לא יפחות את השער [he shall not lower the market price]. The seller usually noticed that he had been overreached only when other goods similar to his own came into his hands, <a r=\"Bava Metzia 51a\">Bavli Bava Metzia 51a</a> [print: 59a].",
+   "page": 696
+  },
+  {
+   "marker": "^{394})",
+   "text": "Mishnah Taanit 2:9; Bavli Bava Batra 90b; <a r=\"Tractate Derekh Eretz Rabbah 2:5\">Derekh Eretz Rabbah</a> [print: Zuta], chapter 2; cf. Bavli Megillah 17b. Censure of the תגרי סימטא [alley dealers] (p. 362): Baraita in Bavli Pesachim 50b, נותנים עיניהם בחלק יפה [they set their eyes on the fine portion]. Genesis Rabbah 13:12, an interpretation of אד [mist]: the moisture signifies the downfall of the price speculators (בעלי שערים); cf. a similar midrash in <i>ZATW</i> 27, p. 43. See also Büchler, <i>Der galiläische ʿAm ha-ʾAreṣ</i>, p. 241. Cf. note 307 above. Beside הפקיע there is also העלה = to drive the price up, for example <a r=\"Jerusalem Talmud Kiddushin 3:1:2\">Yerushalmi Kiddushin 3:1, 63c</a>, line 20: R. Zeira cursed the man who, when he sees someone buying a thing, drives the price up for him. The opposite is השווה, Aramaic אשוי (see Levy, vol. IV, p. 518, שוי), to keep to the right price; see Bavli Pesachim 30a: אשוו זביני אבנדיכי [make the price of your pots fair].",
+   "page": 696
+  },
+  {
+   "marker": "^{395})",
+   "text": "Mishnah Bava Metzia 5:7, with examples. The price that establishes itself in the market hall of Sepphoris no longer ceases (פסק), and the places near Tiberias go by the market of Tiberias: <a r=\"Jerusalem Talmud Bava Metzia 5:6:2\">Yerushalmi Bava Metzia 5:8, 10c</a> (see note 385).",
+   "page": 696
+  },
+  {
+   "marker": "^{396})",
+   "text": "<a r=\"Tosefta Bava Kamma (Lieberman) 7:8\">Tosefta Bava Kamma 7:8</a>: המעוול במדות והמשקר במשקלות [he who cheats with measures and he who deceives with weights]; ibid. further והמערב את הגירה בתלתן ואת החומץ בשמן [and he who mixes carob seeds with fenugreek and vinegar with oil]; see the next note. <a r=\"Mishnah Bava Metzia 3:8\">Mishnah Bava Metzia 3:9</a>: שמן מזוקק [refined oil], as opposed to oil with lees (שמרים). <a r=\"Sifrei Devarim 295\">Sifre Deuteronomy § 295</a>, p. 127a: אין מערבין פירות בפירות . . . אפי׳ סאה בדינר [סאה] בדינר וטריסית [produce is not mixed with produce … not even a seah at a denarius with a seah at a denarius and a tressis], etc. (but see <a r=\"Tosefta Terumot (Lieberman) 10:15\">Tosefta Terumot 10:15</a>, p. 43, line 27, and <i>ZNTW</i> 10, p. 84).",
+   "page": 696
+  },
+  {
+   "marker": "^{397})",
+   "text": "רמאות [fraud], for example when someone is commissioned to buy goods and buys them for himself, <a r=\"Tosefta Yevamot (Lieberman) 4:4\">Tosefta Yevamot 4:4</a>, p. 244, line 23. R. Yoḥanan b. Zakkai's knowledge: Bavli Bava Batra 89b, שמא ילמדו הרמאין [lest the swindlers learn], etc.; cf. <a r=\"Tosefta Kelim Metzia 7:4\">Tosefta Kelim Bava Metzia 7:9</a>, p. 586, line 27. נפח [to inflate], of cattle: Bavli Bava Metzia 60b (cf. המנפח את שוקיו [he who puffs up his legs], <a r=\"Jerusalem Talmud Peah 8:8:3\">Yerushalmi Peah 8:9, 21b</a>, line 9); see Levy, vol. III, p. 418a; Lewysohn, <i>Zoologie des Talmuds</i>, p. 132; Bavli Bava Kamma 47a, as opposed to פיטומה [fattening]. <a r=\"Avodah Zarah 34b\">Bavli Avodah Zarah 34b</a> [print: 43b]; <a r=\"Temurah 30b\">Temurah 30b</a> [print: 30a]. שרבט [to stiffen an animal], with other practices: <a r=\"Tosefta Bava Metzia (Lieberman) 3:29\">Tosefta Bava Metzia 3:29</a> [print: Bava Kamma 3:20]. <a r=\"Tosefta Bava Metzia (Lieberman) 3:27\">Ibid. 27</a>: ולא ירביץ [nor may he sprinkle], etc. פרקס [to dress up]: <a r=\"Mishnah Bava Metzia 4:12\">Mishnah Bava Metzia 4:10</a>. Much in Sifra, p. 28a, Ecclesiastes Rabbah (and Zuta) on 6:1, and ibid. 9:13; see <i>Lehnwörter</i>, vol. II, p. 154, בלבק, and p. 320, מאון; I. Löw, <i>Pflanzennamen</i>, p. 317, and on <i>Lehnwörter</i>, loc. cit. According to the <i>Mekhilta de-Rabbi Shimon bar Yoḥai</i>, p. 98, fraud with oil is impossible. The fraudulent horse dealer Δανοοῦλος in Egypt, who was perhaps a Jew, is discussed by Schürer, vol. III, 3rd ed., pp. 23 and 46, and Stähelin, <i>Der Antisemitismus des Altertums</i>, Basel 1905, p. 36.",
+   "page": 696
+  },
+  {
+   "marker": "^{398})",
+   "text": "[p. 697] See note 447.",
+   "page": 697
+  },
+  {
+   "marker": "^{399})",
+   "text": "Midrash Tehillim 12:1, p. 53a.",
+   "page": 697
+  },
+  {
+   "marker": "^{400})",
+   "text": "<a r=\"Mishnah Demai 4:6\">Mishnah Demai 4:5</a>; see the Yerushalmi on the passage.",
+   "page": 697
+  },
+  {
+   "marker": "^{401})",
+   "text": "The founding of the market (יריד) at Tyre by Diocletian is well known: <a r=\"Jerusalem Talmud Avodah Zarah 1:4:4\">Yerushalmi Avodah Zarah 1:4, 39d</a>; see Rapoport, <i>Erekh Millin</i>, pp. 162 and 230; Graetz in <i>MGWJ</i> 28, p. 6; I. Lévi in <i>REJ</i> 43, pp. 196 f. Under him Jews and Christians had their own jurisdiction; see Schiller, <i>Geschichte der römischen Kaiserzeit</i>, vol. II, p. 118. Cf. note 429.",
+   "page": 697
+  },
+  {
+   "marker": "^{402})",
+   "text": "A priceless pearl: <a r=\"Jerusalem Talmud Berakhot 9:1:6\">Yerushalmi Berakhot 9:1, 12d</a>, line 55; ibid. כל שמשבח בה פגמה [whoever praises it detracts from it]. באוני א׳ ובטימי א׳ [with one deed of purchase and at one price]: Genesis Rabbah 2:2.",
+   "page": 697
+  },
+  {
+   "marker": "^{403})",
+   "text": "אמנה: Bavli Bava Metzia 63a; see Levy, vol. I, p. 99. Cf. the concept אשרא, אשרתא, אשראי [credit], Bavli Gittin 14a, Bava Metzia 63b, Bava Batra 22a, Pesachim 113a; Levy, vol. I, p. 181. Something similar in the grain trade in Seipel, <i>Die wirtschaftsethischen Lehren der Kirchenväter</i>, p. 30.",
+   "page": 697
+  },
+  {
+   "marker": "^{404})",
+   "text": "טרשא: Levy, vol. II, p. 200; the Hebrew journal <i>Haḳedem</i> 3, p. 26. קליטו: Levy, vol. IV, p. 309, but he assumes קליטו של ים [קליטו of the sea] in <a r=\"Jerusalem Talmud Bava Metzia 5:6:6\">Yerushalmi Bava Metzia 5:8, 10c</a>, line 71, where the text correctly has שלים. Bavli Megillah 12a: שקרא דרור לכל בעלי סחורה [that he proclaimed exemption for all merchants].",
+   "page": 697
+  },
+  {
+   "marker": "^{405})",
+   "text": "Bavli Bava Metzia 73a: ניחא להו דמגלו להו תרעא [they are content, because the market price is disclosed to them]; ibid. דמוזלי גבייהו [because they are given a cheaper price]; ibid. תגרא חדתי [a new merchant]; see Rashi, Tosafot and <i>Haḳedem</i>, loc. cit., p. 27. Bava Metzia, ibid., has fine distinctions for scrap (גרוטאות), for linen goods and for the orchard.",
+   "page": 697
+  },
+  {
+   "marker": "^{406})",
+   "text": "Cf. Mishnah Avot 3:16. Mishnah Shevuot 7:5: החנוני על פנקסו [the shopkeeper with regard to his account book]; ibid. תן לבני סאתים [give my son two seahs], etc. Yerushalmi on the passage: לא במקיף [not of one who gives credit]; <a r=\"Tosefta Shevuot 6:4\">Tosefta 6:4</a>, p. 453, line 15, expressly: חנוני על פנקסו ולא במוקף [the shopkeeper with regard to his account book, and not for what is given on credit]. Mishnah Sheviit 10:1 [print: ibid.], <a r=\"Tosefta Sheviit (Lieberman) 8:3\">Tosefta 8:3</a>: הקפת החנווני [the shopkeeper's credit]. <a r=\"Tosefta Bava Metzia (Lieberman) 8:27\">Tosefta Bava Metzia 8:27</a>, p. 390, line 7: כדי שיגבה הקיפו [so that he may collect his credit].",
+   "page": 697
+  },
+  {
+   "marker": "^{407})",
+   "text": "Mishnah Avot 3:16; Mishnah Shevuot 7:5, as in the previous note.",
+   "page": 697
+  },
+  {
+   "marker": "^{408})",
+   "text": "See note 341 and chapter VII, note 66 above. Shabtai b. Marinus was begrudged a business (עסק) and even food in Babylonia, Bavli Beitzah 32b; before this עתירי בבל [the rich of Babylonia], probably business people in the sense of note 313. Something similar of the money changer (and presumably of every dealer): <a r=\"Sifrei Devarim 13\">Sifre Deuteronomy § 13</a>, p. 67b.",
+   "page": 697
+  },
+  {
+   "marker": "^{409})",
+   "text": "Mishnah Maaser Sheni 4:2: כמות שהחנוני לוקח ולא כמות שהוא מוכר [at the price at which the shopkeeper buys, and not at which he sells]. Bavli Berakhot 63a, a piece of advice from Bar Kappara: זלת קבוץ (Nathan of Rome: קפוץ) קנה מינה [when goods are cheap, gather (Nathan of Rome: jump) and buy of them]; see Rashi. Josephus, <a r=\"The War of the Jews 2:21:2\"><i>Jewish War</i> 2.21.2</a>. One caravan sells more cheaply than the other: <a r=\"Jerusalem Talmud Moed Katan 2:3:2\">Yerushalmi Moed Katan 2:2, 81b</a>, line 13.",
+   "page": 697
+  },
+  {
+   "marker": "^{410})",
+   "text": "<a r=\"Jerusalem Talmud Demai 2:1:5\">Yerushalmi Demai 2:1, 22c</a>, line 14; on מכנס cf. chapter VI, note 299.",
+   "page": 697
+  },
+  {
+   "marker": "^{411})",
+   "text": "מוכר עצב ולוקח שמח [the seller is sad and the buyer is glad]: Bavli Berakhot 5a. Several times התחיל המוכר ליחנק [the seller began to choke]: <i>Mekhilta</i>, pp. 26b, 27a.",
+   "page": 697
+  },
+  {
+   "marker": "^{412})",
+   "text": "Mishnah Shevuot 7:6; see the Yerushalmi on the passage and <a r=\"Tosefta Shevuot 6:5\">Tosefta 6:4</a>, p. 453, line 22. There is a similar dispute at the market in <a r=\"Jerusalem Talmud Kiddushin 3:4:5\">Yerushalmi Kiddushin 3, 64a</a>, line 27, where one man demands his jug (קיתון) from the other, while the latter wants the denarius that he has lent him.",
+   "page": 697
+  },
+  {
+   "marker": "^{413})",
+   "text": "Mishnah Nedarim 3:1 (the formula of asseveration קונם; ed. Lowe קונס). Haggling also in note 341e.",
+   "page": 697
+  },
+  {
+   "marker": "^{414})",
+   "text": "Note 409 above.",
+   "page": 697
+  },
+  {
+   "marker": "^{415})",
+   "text": "מאני חנותאי [the tools of my shop], used figuratively: Bavli Sanhedrin 7b. גולת חנווני [the shopkeeper's ladle]: <a r=\"Tosefta Kelim Metzia 2:5\">Tosefta Kelim Bava Metzia 2:11</a>, p. 580, line 25. ביצה [egg]: <a r=\"Tosefta Makhshirin 3:6\">Tosefta Makhshirin 3:10</a>, p. 675, line 34; cf. chapter VII, note 305. מינקת and אגד (not אגן): <a r=\"Tosefta Bava Batra (Lieberman) 5:4\">Tosefta Bava Batra 5:4</a>, p. 404, line 32; cf. <a r=\"Tosefta Demai (Lieberman) 3:6\">Tosefta Demai 3:6</a>, p. 50, and see chapter VI, note 665 above. שלשלת של סיטונות [the wholesalers' chain]: Mishnah Kelim 12:1; ibid. קשר חלזון בראשה [he tied a snail to its end]; <a r=\"Tosefta Kelim Metzia 2:2\">Tosefta Kelim Bava Metzia 2:2</a>: שלשלת דוסיקאות [the chain of the double sacks]; ibid. משיחות [cords] and חוט [thread]. The place of sale, אסטווה (note 352), with 12 rags (? מרקען): <a r=\"Jerusalem Talmud Maaser Sheni 4:6:9\">Yerushalmi Maaser Sheni 4, 55b</a>, line 71{tn:d}.",
+   "page": 697
+  }
+ ],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "According to Bavli Bava Metzia 50b, an excess of exactly one-sixth leaves the sale valid and only obliges the return of the difference; the sale is void only when the excess is greater than a sixth."
+  },
+  {
+   "id": "b",
+   "text": "Josephus, in the passage cited in note 409, speaks of Tyrian coin worth four Attic drachmas; “Syrian” is probably a slip."
+  },
+  {
+   "id": "c",
+   "text": "In the <i>Mekhilta</i> passage cited in note 411 it is the seller who begins to choke, when he sees what the buyer has made of land that was sold to him for a trifle."
+  },
+  {
+   "id": "d",
+   "text": "In the Yerushalmi passage these words interpret a man's dream that he was wearing a writing tablet of twelve leaves: his אסטווה has twelve patches. In <i>Lehnwörter</i>, vol. II, Krauss explained the word there as ἱστίον, a cloth or covering, and not as a stall."
+  }
+ ],
+ "meta": {
+  "sections": "221"
+ }
+}
