@@ -292,3 +292,4 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Search an Aramaic phrase also by single words and in other spellings. If a halakhah number is wrong, test the leaf too.
 - "Sifre Deuteronomy § N", not "Sifrei". Read on past a quoted parable: its application can reverse the sense. Descent: ממזרים "bastards [*mamzerim*]"; חללים "profaned [*ḥalalim*]"; שתוקי "silenced ones"; "Beram".
 - `<a r="plain:...">` gives a reference without a link (for a passage that Sefaria does not have). Test "o. S." in volume II: the page can come later.
+- "RN" = Nathan of Rome. "A = B" between two Hebrew words: check the order on the scan (the digital text often reverses it).
