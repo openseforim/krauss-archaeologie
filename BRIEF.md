@@ -376,3 +376,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - A guessed source is never offered in a translator's note.
 - "u." after a leaf can be "und" (and), not "unten". Yerushalmi "6,8c" is chapter 6, leaf 8c.
 - Images (§ 204): Bildsäule, אנדרטין "statue", איקונין "image", פרוטומי "bust", דיוקנא "portrait", Tafelbild "panel picture", סממנים "pigment", כַּסָּף "silversmith". Sefaria: Tosefta Avodah Zarah 5(6):2 = 6:1.
+- Metal (§§ 205-207): צורף "refiner", Tiegel "crucible", Schlacke "slag", läutern "refine", טס "plate", Goldblech "sheet gold", Haue "hoe", Hacke "mattock".
+- Roads (§§ 209-213): Landstraße "road", in towns "street", אטליז "hostelry", Herberge "inn", בורגנין "forts", Eilboten "couriers", "public domain / private domain", "Ladder of Tyre". Tiberias, Acre, Ecdippa.
+- תמחוי המזנון "large dish with compartments"; Metzen beside סאה "seah measure"; אוגן "rim", Ringwall "ring wall".
+- Lines of Zuckermandel are counted from the margin numerals before a line number is corrected. רעפים "tiles", לבנים "bricks". A word is not left untranslated before Levy and R. Samson of Sens are opened.
