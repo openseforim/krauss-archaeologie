@@ -372,3 +372,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Glass (§§ 201-202): Glaser "glassmaker", Glashändler "glass dealer", Prunkglas "showpiece glass", diatreta "openwork", Zange "tongs", קיתון "pitcher", תמחוי "large bowl", Tintenfaß "inkwell". Sefaria: Tosefta Kelim Batra 7:7-8 = 7:3, 7:9-11 = 7:4; Yerushalmi Shabbat 10d, line 22 = 7:2:59.
 - Parts of vessels (§ 199): קרקרת "bottom", אוגן "rim", אוזן "handle", בית קבול "receptacle", גסטרא "half vessel", צרצור "wine flask", קלמרין "inkwell". Sefaria: Tosefta Mikvaot 6:15-24 = 7:2-7:5.
 - Materials (§ 200): חרס "earthenware / potsherd", כלי גללים "dung utensils", כלי אבנים "stone utensils", Rötel "ruddle", צריף "alum", זרניך "arsenic", Bleiglanz "galena", Lack "lacquer", קולן / Leim "glue".
+- "E." in a note can be "Erklärung" (of the Arukh): open the Arukh before the sentence is divided. gebeizt (hides) "steeped".
+- A guessed source is never offered in a translator's note.
+- "u." after a leaf can be "und" (and), not "unten". Yerushalmi "6,8c" is chapter 6, leaf 8c.
+- Images (§ 204): Bildsäule, אנדרטין "statue", איקונין "image", פרוטומי "bust", דיוקנא "portrait", Tafelbild "panel picture", סממנים "pigment", כַּסָּף "silversmith". Sefaria: Tosefta Avodah Zarah 5(6):2 = 6:1.
