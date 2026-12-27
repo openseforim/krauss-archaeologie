@@ -385,7 +385,7 @@ German text: {ITKIN}.</p>
 <main class="prose arch">
 <p class="lede">The short names under which Krauss cites {len(rows)} works and periodicals, with the full titles, and the number of places. In the German text,
 point at a short name to see its title; the English writes it out. Before the name of a tractate, M is the Mishnah, T the Tosefta, j the Yerushalmi and b the Bavli.</p>
-<table class="abbr"><thead><tr><th>Short name</th><th>Title</th><th class="num">Places</th></tr></thead><tbody>
+<table class="abbr" style="overflow-wrap:anywhere"><thead><tr><th>Short name</th><th>Title</th><th class="num" style="overflow-wrap:normal">Places</th></tr></thead><tbody>
 {chr(10).join(rows)}
 </tbody></table>
 </main>
