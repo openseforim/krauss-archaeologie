@@ -83,15 +83,14 @@ def foreign(t: str) -> str:
                    for x in re.split(r'(<span class="nl"[^>]*>.*?</span>|<[^>]+>)', translit.mark_html(t), flags=re.S))
 
 
-ONE_NOTE = {"562": "561"}                                               # a call -> the note that the print gives for both numbers ("561. 562.")
+ONE_NOTE = {("v", "562"): "561", ("vi", "644b"): "644a", ("vi", "742"): "741", ("vii", "52"): "51"}      # (chapter, call) -> the note that the print gives for both numbers ("561. 562.")
 
 
 def convert(t: str, lang: str, vol: int, before: str = "", second=None) -> str:
     """The marks of the pieces -> HTML. `before`: the words that come before in the same paragraph (for a bare "ch. 3:2").
-    `second(note)`: the page with a note that is called a second time ("" for the same page, None: not on the site yet)."""
+    `second(note)`: the page with a note that is called a second time ("" for the same page, None: not on the site yet) and the number of that note."""
     def again(m) -> str:
-        of = ONE_NOTE.get(m[1], m[1])
-        page = second(of) if second else ""
+        page, of = second(m[1]) if second else ("", m[1])
         return f'<sup class="fn2">{m[1]}</sup>' if page is None else f'<a class="fn" href="{page}#{lang}-n{of}">{m[1]}</a>'
     t = re.sub(r"&(?!\w+;|#)", "&amp;", t)
     t = re.sub(r'(<a r="[^"]*">[^<\[]*)(\[p\. \d+\]) ?', r"\2 \1", t)       # a page that ends inside a reference: its mark before the link
@@ -175,8 +174,9 @@ class Reader:
 
     def build(self, p: dict) -> None:
         def second(n):
+            n = ONE_NOTE.get((p["file"].split("-")[0], n), n)
             page = self.note_page.get((p["chapter"]["n"], n))
-            return "" if page == p["file"] else page
+            return "" if page == p["file"] else page, n
 
         def conv(text, lang, volume, before=""):
             return convert(text, lang, volume, before, second)

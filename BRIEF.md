@@ -351,3 +351,13 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - When a Talmud word is "not found", look in Levy: Krauss may cite a variant of the Arukh. Gloss a legal term from the parallel passage, not word for word.
 - Remarks of Löw in brackets are written "[?? Löw]".
 - Vessels (all sections): Faß / חבית "jar" (large clay jar; "large jar" beside Krug), Krug / כד, קנקן "jug", Zuber / חצב "vat", Kübel "tub", Schlauch "wineskin", Spund / מגופה "stopper", Kelter "winepress", verpicht "coated with pitch", Heber "siphon"; "cask" or "barrel" only for wood. Tosefta Avodah Zarah 7:13 = 8:5, 4:10 = 5:4; Kelim Kamma 7:7-8 = 7:6, 7:11 = 7:7 in Sefaria.
+- Winepress (§§ 183-184): "upper vat, lower vat", Preßbalken "press beam", עביט "trough", Hefe "lees", Nachlese "gleanings", פרט "fallen grapes", Kelterer "treaders", Winzer "vintager".
+- Kinds of wine (§ 186): Trester "pomace", Nachwein (תמד) "infusion of pomace", Glühwein "mulled wine", Konditwein "spiced wine", Rosinenwein "raisin wine", Wermutwein "wormwood wine", "oenanthe".
+- Oil press (§§ 177-182): Preßbalken "press beam", קוטבי "weight stone", Haspel "windlass", בדידה "small vat", עקל "wicker enclosure", "bed stone", "rider stone", מעטן "heap", "press house". Yerushalmi Sheviit 8:5 = 8:6 in Sefaria.
+- Beer, honey, figs (§§ 187-188): "mash", "brewery", "zythos", "Median beer", גרוגרות "dried figs", דבלה "fig cake", "date honey", "must", Bottich "vat". The print has "ZDPN" for ZDPV.
+- Vine (§ 182): עריס "trellis", "arbor", "two-pronged fork", "vine trailing on the ground", קרחת הכרם "bald patch", עבודת הכרם "surrounding space", זנב "tail", "watchman's hut". Mishnah Menachot 8:11 and 8:2 in Krauss = 8:6.
+- Crafts (§§ 189-208): Zunft "guild", Innung "corporation", Geselle "journeyman", Lehrling "apprentice", Garkoch "cookshop keeper", Walker "fuller", Leisten "last", Schiffchen "shuttle", Tarsier "Tarsian weavers", בדד "presser". "das." with a page in the next row: "ibid.," then "p. N".
+- "nh." is "rabbinic Hebrew". Dalet has a stub at the upper right, resh has none.
+- גִּפֵּם "vergipsen" is גִּפֵּס (samekh), "coat with gypsum".
+- Pottery (§§ 198-200): Brennofen "kiln", Töpferton "potter's clay", סדן "block", Glasur "glaze", רמץ "glowing ash". Sefaria: Tosefta Kelim Kamma 3:8 = 3:4, 3:13 = 3:6, 3:14 = 3:7; Bava Metzia 8:27 = 8:10, 6:3 = 6:2.
+- Leather (§§ 192-194): Pergament "parchment", גויל <i>gevil</i>, קלף <i>kelaf</i>, סקורטיא "leather apron", קטבוליא "underlay", תכריך "wrapper", תיק "case", חמת "skin", Riemer "strap maker", "hair side / flesh side".
