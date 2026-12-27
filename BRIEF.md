@@ -429,3 +429,10 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Dance (§ 250): Vortänzer "leading dancer", Springhase "jerboa", Mimus "mime", Possenreißer "buffoon", Springstelle "leaping place", necken, סנט "tease", קפז "leap". Samekh: ארכיסטיס, מימוס, הדס.
 - Instruments (§ 249): חליל "flute", עוגב "bagpipe", משרוקיתא "panpipe", <i>magrefah</i>, Windlade "wind chest", hydraulis "water organ", <i>tabla</i>, Pauke "kettledrum", אירוס "bell", קרקש "rattle", צלצל "cymbal", חצוצרה "trumpet", תקע / הריע "plain / quavering blast".
 - Jests (§§ 251-252): Späße "jests", Schwänke "pranks", Spaßmacher "jester", Spötter "scoffers", Gaukler "conjurer", אחיזת עינים "deception of the eyes", Taschenspielerstreiche "sleight of hand", Ketzer "heretic".
+- Krauss cites Mishnah Berakhot 6,4 throughout volume III (another numbering: only the link is 6:5 or 6:6). The number of a printed note is not the count of the row. Before "[print: ...]" look how Krauss cites the place elsewhere.
+- Before "[print: ...]" for a leaf read the next leaf too: a discussion can run over. Zither "zither", Harfe "harp" (§§ 247-249), <i>epikomon</i> in italics.
+- Games (§§ 253-254): Kreisel "top", Steckenpferd "hobbyhorse", Knöchel "knucklebones", Würfelspiel "game of dice", Mühlespiel "game of merels", Taubenflieger "pigeon flyers", פיתקין "slips", <i>nardshir</i>. En Te'enah story: Ecclesiastes Rabbah 3:2.
+- Persian festivals (§ 259): "Guebers [Zoroastrians]", "Sasanian Persian", "fire worshipers", "house of fire", "Rava", "Hai Gaon", "festival of the water-drawing". KOHUT S. 257 ff. = his article in REJ 24.
+- Athletic games and shows (§§ 255-256): אגון "contest", קמפון "playing field", Rennbahn "racecourse", Tierhetze "beast hunt", Pantomime "pantomime dancer", מושב לצים "seat of scoffers". Yerushalmi Avodah Zarah 40a, lines 32-40 = 1:7:2.
+- Festivals (§§ 257-258): "accession", "Secular Games", "Kratesis", "Maiuma". Yerushalmi Avodah Zarah 39c = 1:2:3-1:3:2; Tosefta Avodah Zarah (Zuckermandel) 1:4 = Sefaria 1:2, 2:6 = 2:2.
+- "Sonst" can mean "as a rule", not "otherwise". Compare who acts in Krauss's anecdotes with the source.
