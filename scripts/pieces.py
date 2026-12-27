@@ -94,6 +94,12 @@ def source(key: str) -> dict:
             notes.insert(at, {"marker": "^{292a})", "text": own.split(" [292a] ")[1], "sec": 56})
         if n == 55:
             notes[-1]["text"] = notes[-1]["text"].split(" [292a] ")[0]
+    if a == "166":                                  # the legend a-f belongs to Fig. 39, not to Fig. 38; its last two lines stand before the rest of the sentence that the figures divide
+        at = next(i for i, x in enumerate(main) if x["text"].startswith("<i>a buris</i>"))
+        e, f, rest = re.fullmatch(r"(<i>e fulcrum</i>) (<i>f aures</i>) (.*)", " ".join(main[at + 4 + k]["text"] for k in range(2)) if main[at + 4]["text"] == "<i>e fulcrum</i>" else main[at + 4]["text"]).groups()
+        n39 = next(i for i, x in enumerate(main) if 'alt="Fig. 39"' in x["text"])
+        body = lambda s: {"type": "body", "sec": 166, "text": s}
+        main[at:n39 + 4] = main[n39:n39 + 2] + main[at:at + 4] + [body(e), body(f)] + main[n39 + 2:n39 + 4] + [body(rest)]
     for i in reversed(range(1, len(main))):         # a paragraph that the end of a page cut in two
         if any(s.get("join") and s["sec"] == main[i]["sec"] and main[i]["text"].startswith(s["words"]) for s in starts):
             main[i - 1]["text"] += " " + main.pop(i)["text"]

@@ -342,3 +342,12 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Storage (§ 172): אוצר "storehouse", מגורה "compartment", חדות "grain pit", אפותיקי "depot", יציע "annex", עליה "upper room", מוקצה "storage yard". Chapter VI has a note 275a. "Agg." = editions.
 - Harvest (§ 170): Garbe "sheaf", Schwaden "swath", Garbenbinder "sheaf binder", אומן "strip", שחת "green fodder", חרמש and מגל "sickle".
 - Krauss: שבולת שועל "foxtail millet" (Kolbenhirse) and שיפון "oats" (Hafer) in §§ 167-168; always follow his German. A link must point to the segment with the cited words.
+- Trees and reeds (§§ 174-175): Schilf "reeds", Röhricht "reed bed", Binsen "rushes", Riedgras "sedge", Baumfeld "tree field", Weinfeld "vine field", Baumgarten "tree garden", פרדס "park" (text), Setzling "seedling", Pächter "tenant".
+- A reference that Krauss repeats from an earlier note can repeat its error: test it again.
+- Care of trees (§ 176): Pfropfreis "scion", Ableger "layer", Baumschule "nursery", עוגה "watering basin", Laube "arbor", החליק "thin out", קטם "cut back", פגין "young fruit", בוסר "unripe grapes".
+- Garbenhaufen "shocks" (§§ 170-171). Read the whole Talmud passage before you gloss a shortened quotation.
+- Read the addenda of Fleischer in Levy before you call a form a slip. אפונים הגמלונים "large chickpeas"; שיפה "cattail". A gloss of a quotation with an ellipsis must keep the sense of the words left out.
+- Compare Hebrew pairs that a comma separates with the scan too (they can be reversed). Check page marks to the word. For a missing leaf letter, search the other places where Krauss cites the same leaf.
+- When a Talmud word is "not found", look in Levy: Krauss may cite a variant of the Arukh. Gloss a legal term from the parallel passage, not word for word.
+- Remarks of Löw in brackets are written "[?? Löw]".
+- Vessels (all sections): Faß / חבית "jar" (large clay jar; "large jar" beside Krug), Krug / כד, קנקן "jug", Zuber / חצב "vat", Kübel "tub", Schlauch "wineskin", Spund / מגופה "stopper", Kelter "winepress", verpicht "coated with pitch", Heber "siphon"; "cask" or "barrel" only for wood. Tosefta Avodah Zarah 7:13 = 8:5, 4:10 = 5:4; Kelim Kamma 7:7-8 = 7:6, 7:11 = 7:7 in Sefaria.
