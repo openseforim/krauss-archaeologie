@@ -58,3 +58,6 @@ main.arch figure.fig{margin:1.4rem auto;text-align:center;max-width:30rem}
 main.arch figure.fig img{max-width:100%;height:auto;background:#fff;border-radius:.3rem}
 main.arch figure.fig figcaption{font-size:.9rem;color:var(--os-muted,var(--muted,#6b665d));margin-top:.4rem}
 main.arch sup.fn2{font-size:.72em}
+/* Krauss's addenda: +1 in the text, the addendum under the notes */
+.adsrc,.adto{font-size:.86em;white-space:nowrap}
+.adto{scroll-margin-top:6rem}

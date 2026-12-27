@@ -28,7 +28,7 @@ ITKIN = ('Igor Mendel Itkin (ed.), <i>Samuel Krauss – digital edition</i>, ver
          '<a href="https://doi.org/10.5281/zenodo.24724901">DOI 10.5281/zenodo.24724901</a>, CC BY 4.0')
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Syriac&family=Noto+Naskh+Arabic&display=swap">\n')
-HEB = re.compile(r"[\u0590-\u05ff][\u0590-\u05ff'׳״]*(?:(?: \.)* [\u05d0-\u05ff][\u0590-\u05ff'׳״]*)*")
+HEB = re.compile(r"[\u0590-\u05ff](?:[\u0590-\u05ff'׳״]|\"(?=[\u05d0-\u05ea]))*(?:(?: \.)* [\u05d0-\u05ff](?:[\u0590-\u05ff'׳״]|\"(?=[\u05d0-\u05ea]))*)*")        # a straight " inside a word too: רד"ל
 PAGE = re.compile(r"\[p\. (\d+)\]\s*")
 CALL = re.compile(r"\^\{(\w+)\}\)")
 GREEK = "\u0300-\u03ff\u1f00-\u1fff"
@@ -101,6 +101,7 @@ def convert(t: str, lang: str, vol: int, before: str = "", second=None) -> str:
     t = re.sub(r"<sup>(\w+)</sup>", again, t)
     if lang == "en":
         t = re.sub(r"\{tn:(\w+)\}", r'<sup class="tn" id="tnr-\1"><a href="#tn-\1">\1</a></sup>', cite.link(t, before))
+        t = re.sub(r"\{ad:(\w+)\}", r'<sup class="tn ad" id="adr-\1"><a href="#ad-\1" title="Krauss’s addendum">+\1</a></sup>', t)
         t = foreign(t)
         return PAGE.sub("", t)
     t = foreign(t)
@@ -109,8 +110,30 @@ def convert(t: str, lang: str, vol: int, before: str = "", second=None) -> str:
     return PAGE.sub(lambda m: scan(vol, int(m[1])) + " ", t)
 
 
+MARKS = re.compile(r"<[^>]+>|\^\{\w+\}\)|\{(?:tn|ad):\w+\}|\[p\. \d+\] ?")
+
+
+def put_mark(t: str, after: str, mark: str) -> str:
+    """The mark directly behind the words `after` (which have no tags) in a text with tags; never inside a link."""
+    at, words, i = [], "", 0
+    while i < len(t):
+        if m := MARKS.match(t, i):
+            i = m.end()
+            continue
+        at.append(i)
+        words += t[i]
+        i += 1
+    if words.count(after) != 1:
+        raise SystemExit(f"addendum: {words.count(after)} times {after!r} in {words[:80]!r}")
+    end = at[words.index(after) + len(after) - 1] + 1
+    a, b = t.rfind("<a ", 0, end), t.rfind("</a>", 0, end)
+    if a > b:
+        end = t.index("</a>", end) + 4
+    return t[:end] + mark + t[end:]
+
+
 def plain(t: str) -> str:
-    return re.sub(r"<[^>]+>|\^\{\w+\}\)|\{tn:\w+\}|\[p\. \d+\]", "", t)
+    return re.sub(r"<[^>]+>|\^\{\w+\}\)|\{(?:tn|ad):\w+\}|\[p\. \d+\]", "", t)
 
 
 def plates() -> dict:
@@ -152,7 +175,7 @@ def write(name: str, head: str, body: str) -> None:
     c.feed(page)
     faults = [f"open {c.open}"] * bool(c.open) + c.bad[:5] + [f"id {i} twice" for i in {i for i in c.ids if c.ids.count(i) > 1}]
     faults += [f"no target #{i}" for i in c.to if i not in c.ids]
-    faults += re.findall(r"\^\{\w+\}|\{tn:\w*|\[p\. \d+\]|<a r=|<abbr t=", page)[:5]
+    faults += re.findall(r"\^\{\w+\}|\{(?:tn|ad):\w*|\[p\. \d+\]|<a r=|<abbr t=", page)[:5]
     if faults:
         raise SystemExit(f"{name}: {faults}")
     (DOCS / name).write_text(page, "utf-8", newline="\n")
@@ -175,6 +198,38 @@ class Reader:
             for slug in p["slugs"]:
                 for x in json.loads((ROOT / "data/entries" / slug / "de.json").read_text("utf-8"))["notes"]:
                     self.note_page[p["chapter"]["n"], CALL.fullmatch(x["marker"])[1]] = p["file"]
+
+        # Krauss's addenda (vol. III, pp. 359-376) at their places: data/addenda-places.json, one object for each addendum (its row in
+        # s301, the segment and the English words behind which the mark comes). The numbers begin again on each page.
+        self.addenda, self.add_at = {}, {}                                     # (slug, part, k) -> [(words, number)]; row of s301 -> (file, number)
+        self.add_text = {}                                                     # file -> [(number, row, rows)]
+        f = ROOT / "data" / "addenda-places.json"
+        places = [x for x in json.loads(f.read_text("utf-8")) if "slug" in x] if f.exists() else []
+        for p in self.pages:
+            order = {(part, slug): i for i, (part, slug) in enumerate((q, x) for q in ("main", "notes") for x in p["slugs"])}
+            mine = sorted((x for x in places if (x["part"], x["slug"]) in order), key=lambda x: (order[x["part"], x["slug"]], x["k"], x["i"]))
+            for n, x in enumerate(mine, 1):
+                self.addenda.setdefault((x["slug"], x["part"], x["k"]), []).append((x["after"], n))
+                self.add_at.setdefault(x["i"], (p["file"], n))
+                self.add_text.setdefault(p["file"], []).append((n, x["i"], [x["i"], *x.get("with", [])]))
+
+    def add_marks(self, slug: str, part: str, k: int, t: str) -> str:
+        for after, n in sorted(self.addenda.get((slug, part, k), []), reverse=True):
+            t = put_mark(t, after, "{ad:%d}" % n)
+        return t
+
+    def add_section(self, file: str) -> str:
+        """The addenda to this page, in English, under the notes."""
+        if file not in self.add_text:
+            return ""
+        en = json.loads((ROOT / "data/entries/s301/en.json").read_text("utf-8"))["main"]
+        out = []
+        for n, i, rows in self.add_text[file]:
+            t = " ".join(re.sub(r"\{tn:\w+\}", "", en[j]["text"]) for j in rows)
+            out.append(f'<li id="ad-{n}"><span class="tn-lbl">+{n}.</span> {convert(t, "en", 3)} '
+                       f'<a class="adsrc" href="addenda.html#add{i}">vol. III, p. {en[i]["page"]}</a> '
+                       f'<a class="fnup" href="#adr-{n}" aria-label="Back to the text">↩</a></li>\n')
+        return ('<section class="trans-notes addenda"><h2 class="fnhead">Krauss’s addenda</h2>\n<ol class="tn-list">\n' + "".join(out) + "</ol></section>\n")
 
     def label(self, p: dict) -> str:
         return " ".join(filter(None, [p["chapter"]["n"], p["letter"], str(p["sub"] or "")])) or p["en"]
@@ -201,6 +256,12 @@ class Reader:
                     f'<p class="he src" lang="de" dir="ltr">{left}</p><p class="en" lang="en">{right}</p></div>\n')
         for slug in p["slugs"]:
             de, en = (json.loads((ROOT / "data" / "entries" / slug / f"{x}.json").read_text("utf-8")) for x in ("de", "en"))
+            for part in ("main", "notes"):
+                for k, x in enumerate(en[part]):
+                    x["text"] = self.add_marks(slug, part, k, x["text"])
+                    if slug == "s301" and part == "main" and k in self.add_at:      # the page of the addenda: a link to the passage
+                        to, m = self.add_at[k]
+                        x["text"] += "{to:%s:%d:%d}" % (to[:-5], m, k)
             if slug in MOVED:
                 i, j, to, page = MOVED[slug]
                 for x in (de["main"], en["main"]):
@@ -301,6 +362,7 @@ class Reader:
         where = f"Chapter {c['n']}, {c['en']} · {about}" if c["n"] else "Volume III"
         notes_scan = f" · notes {scan(vol, min(np))} – {scan(vol, max(np))}" if np else ""
         notes_html = f'<h2 class="fnhead" id="notes">Notes</h2>\n<div class="blk notes-blk">\n{"".join(note_rows)}</div>\n' if note_rows else ""
+        rows = [re.sub(r"\{to:([\w-]+):(\d+):(\d+)\}", r' <a class="adto" id="add\3" href="\1.html#adr-\2">→ to the passage</a>', x) for x in rows]
         write(p["file"], f'{p["en"]}{" (" + about + ")" if p["sub"] else ""} — Krauss, {GERMAN}', f"""<header class="chapter">
 <nav class="crumb" aria-label="Chapters"><span><a href="index.html">All chapters</a> · {self.label(p)}</span>{pager}</nav>
 <h1>{p["en"]}</h1>
@@ -312,7 +374,7 @@ class Reader:
 <p class="scans-top">Scan: {scan(vol, min(pp))} – {scan(vol, max(pp))}{notes_scan}</p>
 <div class="blk">
 {"".join(rows)}</div>
-{notes_html}{tn}<p class="source-attrib">German text: {ITKIN}. Scan: <a href="{ITEM.format(vol=vol)}">Internet Archive</a>. English: Open Seforim, CC BY-SA 4.0.</p>
+{notes_html}{self.add_section(p["file"])}{tn}<p class="source-attrib">German text: {ITKIN}. Scan: <a href="{ITEM.format(vol=vol)}">Internet Archive</a>. English: Open Seforim, CC BY-SA 4.0.</p>
 </main>
 <footer><nav class="crumb foot" aria-label="Chapters"><span><a href="index.html">All chapters</a></span>{pager}</nav></footer>
 """)
