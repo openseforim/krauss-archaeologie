@@ -462,3 +462,4 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - סימפון <i>symphon</i> (gloss "agreement", for a supplement to a deed "a supplement to a deed"), קיום "validation". Check the order of Hebrew terms separated by commas or "=" on the scan. A legal term is glossed once, in a few words.
 - "unten" after a leaf is "bottom of the page", never "below". The gloss of a loanword: Lehnwörter, vol. II. Teachers (§§ 288-290): <i>ḥazzan</i>, "compensation for loss of time", "division of the verses", "communal burdens". Yalkut Isaiah § 355 = Yalkut Shimoni on Nach 495:4.
 - Rod of a scroll (עמוד) "roller". מחי ליה על מוחא "refuted it". A page mark goes before the first word of the page.
+- קנאת סופרים "the rivalry of teachers" (§ 282), of scholars § 191 (Schriftgelehrte). Look for a missing [p. N] where a page of notes begins with a new note.
