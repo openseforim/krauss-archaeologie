@@ -313,3 +313,5 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - "corr." before a Hebrew form can mean "corrupted". `corpora\pesikta-buber\buber_page_map.csv` turns Pesikta leaves into sections; test Tosefta words in Zuckermandel at the printed page and line.
 - "16,1" or "17,1" can have lost its last digit: check Zuckermandel's page and line (the PDF shows halakhah numbers that its text file garbles). A page number that does not fit may lack "vol. I": search by subject.
 - Harness (§ 150): קטרב "carriage bar"; אפסר "halter"; טרסקל "nosebag"; מרדעת "coarse blanket"; חבק "girth"; אוכף "packsaddle/saddle"; זוג "bell"; לוגדקוס (λυκαονικός, final samekh).
+- Hebrew items separated by a stop in a German line are read left to right, item by item. Check an unknown כפר as a place name.
+- "Reibwunde" is a chafing sore. ח/ה: check חתול/התול on the scan. A gematria or gloss "in the Talmud" may be in Tosafot.

@@ -83,12 +83,16 @@ def foreign(t: str) -> str:
                    for x in re.split(r'(<span class="nl"[^>]*>.*?</span>|<[^>]+>)', translit.mark_html(t), flags=re.S))
 
 
+ONE_NOTE = {"562": "561"}                                               # a call -> the note that the print gives for both numbers ("561. 562.")
+
+
 def convert(t: str, lang: str, vol: int, before: str = "", second=None) -> str:
     """The marks of the pieces -> HTML. `before`: the words that come before in the same paragraph (for a bare "ch. 3:2").
     `second(note)`: the page with a note that is called a second time ("" for the same page, None: not on the site yet)."""
     def again(m) -> str:
-        page = second(m[1]) if second else ""
-        return f'<sup class="fn2">{m[1]}</sup>' if page is None else f'<a class="fn" href="{page}#{lang}-n{m[1]}">{m[1]}</a>'
+        of = ONE_NOTE.get(m[1], m[1])
+        page = second(of) if second else ""
+        return f'<sup class="fn2">{m[1]}</sup>' if page is None else f'<a class="fn" href="{page}#{lang}-n{of}">{m[1]}</a>'
     t = re.sub(r"&(?!\w+;|#)", "&amp;", t)
     t = re.sub(r'(<a r="[^"]*">[^<\[]*)(\[p\. \d+\]) ?', r"\2 \1", t)       # a page that ends inside a reference: its mark before the link
     t = re.sub(r'<a r="([^"]*)">(.*?)</a>', lambda m: m[2] if m[1].startswith("plain:") else
@@ -202,7 +206,8 @@ class Reader:
                 a, b, before, was, first_mark = [], [], "", shown, ""
                 for k, (x, y) in enumerate(group, 1):
                     mark = ""
-                    if k == 1 and x["page"] > shown:
+                    own = any(f"[p. {x['page']}]" in q["text"] for q, _ in group)      # the text has the mark of this page itself
+                    if k == 1 and x["page"] > shown and not own:
                         mark, shown = scan(vol, x["page"]) + " ", x["page"]
                         first_mark = mark
                     a.append(f'<span class="s" data-s="{k}">{mark}{conv(x["text"], "de", vol)}</span>')
@@ -263,7 +268,7 @@ class Reader:
         for k, page, a, b in notes:
             times[k] += 1
             i = k + (f"x{times[k]}" if times[k] > 1 else "")
-            mark = scan(vol, page) + " " if page > shown else ""
+            mark = scan(vol, page) + " " if page > shown and f"[p. {page}]" not in a else ""
             shown = max([page, shown, *map(int, PAGE.findall(a))])
             back = '<a class="fnback" href="#{0}-r{1}" id="{0}-n{1}" title="Back to the text">{2}</a> '
             up = ' <a class="fnup" href="#{0}-r{1}" title="Back to the text" aria-label="Back to the text at note {2}">↩</a>'
