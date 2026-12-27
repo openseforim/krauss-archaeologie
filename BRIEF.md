@@ -367,3 +367,8 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - When Krauss rejects a reading ("nicht ..."), check dalet and resh at high zoom. "vorher" can be "beforehand".
 - A bare name with "S. N" can be a person named earlier in the same volume. A final nun goes below the line, a vav does not. Open Levy at the cited page before a rare word is glossed.
 - Carpentry (§§ 195-197): גולמין "blank", נסר "board / lath", חמור "trestle", Zapfen "tenon", Dübel "dowel", Hobel "plane", נסורת "carpenters' waste", Reifen "hoop", Bast "bast".
+- Final mem has a square lower right corner, samekh a rounded one. Where Krauss cites a Mishnah and "j" together, "j" goes to the gemara, not to its Mishnah segment.
+- In a German line, Hebrew items separated by commas are read from left to right. Before a translator's note says "the passages do not mention", read every cited passage.
+- Glass (§§ 201-202): Glaser "glassmaker", Glashändler "glass dealer", Prunkglas "showpiece glass", diatreta "openwork", Zange "tongs", קיתון "pitcher", תמחוי "large bowl", Tintenfaß "inkwell". Sefaria: Tosefta Kelim Batra 7:7-8 = 7:3, 7:9-11 = 7:4; Yerushalmi Shabbat 10d, line 22 = 7:2:59.
+- Parts of vessels (§ 199): קרקרת "bottom", אוגן "rim", אוזן "handle", בית קבול "receptacle", גסטרא "half vessel", צרצור "wine flask", קלמרין "inkwell". Sefaria: Tosefta Mikvaot 6:15-24 = 7:2-7:5.
+- Materials (§ 200): חרס "earthenware / potsherd", כלי גללים "dung utensils", כלי אבנים "stone utensils", Rötel "ruddle", צריף "alum", זרניך "arsenic", Bleiglanz "galena", Lack "lacquer", קולן / Leim "glue".

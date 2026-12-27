@@ -83,7 +83,7 @@ def foreign(t: str) -> str:
                    for x in re.split(r'(<span class="nl"[^>]*>.*?</span>|<[^>]+>)', translit.mark_html(t), flags=re.S))
 
 
-ONE_NOTE = {("v", "562"): "561", ("vi", "644b"): "644a", ("vi", "735"): "734", ("vi", "742"): "741", ("vii", "52"): "51"}      # (chapter, call) -> the note that the print gives for both numbers ("561. 562.")
+ONE_NOTE = {("v", "562"): "561", ("vi", "644b"): "644a", ("vi", "735"): "734", ("vi", "742"): "741", ("vii", "52"): "51", ("vii", "162"): "161"}      # (chapter, call) -> the note that the print gives for both numbers ("561. 562.")
 
 
 def convert(t: str, lang: str, vol: int, before: str = "", second=None) -> str:
