@@ -268,3 +268,4 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Compare a doubtful final letter with a sure samekh nearby, at 10x. A Mishnah passage cited by its Bavli leaf can be missing from Sefaria's Bavli: link the Mishnah.
 - "II A. 132" means chapter II, note 132 (of volume I), not volume II. Test forward § numbers by their subject, also into volume II.
 - Classical authors take points (Pliny 12.54). "A." before a surname can be an initial. פטם "spice blender"; Umschlag "poultice"; Mutter-Zimmet "cassia".
+- Illnesses (§ 104): Star "cataract"; Rotlauf "erysipelas"; Schnupfen "head cold"; Seitenstechen "stitch in the side"; Gicht "gout"; Scharbock "scurvy"; בולמוס "ravenous hunger"; Wassersucht "dropsy"; Krätze "itch"; Grind "scab"; Aussatz "leprosy"; חזזית "lichen"; ראתן *raatan*; Schiene "splint"; Sympathiekuren "sympathetic cures". Sefaria: Yerushalmi Shabbat 14d = 14:4:5-6, leaf 8c = 6:5:3 to 6:9:8; Tosefta Terumot 9:12, 9:14 = 9:11.
