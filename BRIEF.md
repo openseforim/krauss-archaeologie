@@ -425,3 +425,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Song (§ 247): Vorbeter "prayer leader", Vorsänger "precentor", Responsorium "responsory", Antiphonem "antiphony", Diskant "treble", Harfe, Zither "harp, lyre", Reigentanz "round dance", Herold "herald". Euagrios = Hygros, Gabinius = Gevini (one gloss).
 - Relief (§§ 245-246): פרנס "provider", קופה "box", תמחוי "dish", Armenkasse "poor fund", לשכת חשאין "chamber of secrecy". Yerushalmi Peah 21a = 8:6:2-8:7:5.
 - Syriac (Serto) in the notes: beth is a tall hook, nun a small tooth.
+- "Gamliel" everywhere (R. Gamliel, Rabban Gamliel), not "Gamaliel".
+- Dance (§ 250): Vortänzer "leading dancer", Springhase "jerboa", Mimus "mime", Possenreißer "buffoon", Springstelle "leaping place", necken, סנט "tease", קפז "leap". Samekh: ארכיסטיס, מימוס, הדס.
+- Instruments (§ 249): חליל "flute", עוגב "bagpipe", משרוקיתא "panpipe", <i>magrefah</i>, Windlade "wind chest", hydraulis "water organ", <i>tabla</i>, Pauke "kettledrum", אירוס "bell", קרקש "rattle", צלצל "cymbal", חצוצרה "trumpet", תקע / הריע "plain / quavering blast".
+- Jests (§§ 251-252): Späße "jests", Schwänke "pranks", Spaßmacher "jester", Spötter "scoffers", Gaukler "conjurer", אחיזת עינים "deception of the eyes", Taschenspielerstreiche "sleight of hand", Ketzer "heretic".
