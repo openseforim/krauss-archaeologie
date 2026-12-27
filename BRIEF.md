@@ -335,3 +335,10 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Crops (§ 168): "emmer", "foxtail millet", "woad", ניר "broken-up land", שלף "stubble land", בור "fallow land", קרחת "bald patch", "two-field system", "crop rotation". Tosefta Avodah Zarah 6:1 = Sefaria 7:1.
 - Plow and tools (§ 166): Sterze "plow handle", Grindel "plow beam", Schar "plowshare", Kolter "coulter", Streichbrett "moldboard", Ochsenstachel "ox goad", Karst (מעדר) "hoe", קרדום "mattock", מרא "spade", דקר "pick", מארופה "shovel", Egge "harrow", Furche "furrow", מענה "plowing strip".
 - "allein" can belong to the object, not to the subject. Read the cited passage before you accept a place name (Naveh, not Nineveh).
+- Harvest, threshing (§§ 170-171): גדיש "stack"; "threshing floor, board, sledge, roller, wagon"; Flegel "flail"; רחת "winnowing shovel"; כברה "riddle"; נפה "sieve"; מוץ "chaff"; תבן "chopped straw"; קש "stubble"; גבבה "raked stubble"; כרי, ערמה "heap"; Rechen "rake".
+- "A = B" pairs of the finished sections up to § 157 were all compared with the scan on 27-Dec-2026 (17 of 226 were reversed).
+- For a hard Mishnah phrase open the code of Maimonides too. An odd "1." can be "l." (read). Test classical references in Vogelstein.
+- Vegetables (§ 173): "bed", Damm "ridge", קנב "trim", "chard", "rocket", "snake cucumber", "safflower", "pulses", "garden seeds". Tosefta Makhshirin 3:8 = 3:4, 3:9-10 = 3:5 in Sefaria.
+- Storage (§ 172): אוצר "storehouse", מגורה "compartment", חדות "grain pit", אפותיקי "depot", יציע "annex", עליה "upper room", מוקצה "storage yard". Chapter VI has a note 275a. "Agg." = editions.
+- Harvest (§ 170): Garbe "sheaf", Schwaden "swath", Garbenbinder "sheaf binder", אומן "strip", שחת "green fodder", חרמש and מגל "sickle".
+- Krauss: שבולת שועל "foxtail millet" (Kolbenhirse) and שיפון "oats" (Hafer) in §§ 167-168; always follow his German. A link must point to the segment with the cited words.

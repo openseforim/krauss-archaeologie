@@ -1001,7 +1001,9 @@
  {"note": 20, "from": "r=\"Jerusalem Talmud Berakhot 2:3:2\">", "to": "r=\"Jerusalem Talmud Berakhot 2:3:11\">", "why": "by the sense"},
  {"note": 23, "from": "r=\"Megillah 11a\">", "to": "r=\"Yoma 11a\">", "why": "by the sense"},
  {"note": 24, "from": "r=\"Eikhah Rabbah 1:1\">", "to": "r=\"Eikhah Rabbah 1:12\">", "why": "by the sense"},
- {"note": 8, "from": "<a r=\"Mishnah Chullin 2:13\">", "to": "<a r=\"Mishnah Chullin 2:9\">", "why": "read on the scan"}
+ {"note": 8, "from": "<a r=\"Mishnah Chullin 2:13\">", "to": "<a r=\"Mishnah Chullin 2:9\">", "why": "read on the scan"},
+ {"note": 2, "from": "נבב = בוב", "to": "בוב = נבב", "why": "read on the scan"},
+ {"note": 8, "from": "חוג = עוג", "to": "עוג = חוג", "why": "read on the scan"}
 ],
 "32-34": [
  {"para": 3, "from": "(טרקלין)", "to": "(טריקלין)", "why": "read on the scan"},
@@ -1880,7 +1882,8 @@
  {"note": 69, "from": "r=\"Jerusalem Talmud Shabbat 2:2\"", "to": "r=\"Jerusalem Talmud Shabbat 2:5:7\"", "why": "by the sense"},
  {"note": 20, "from": "אחוה = Gemeinschaft", "to": "אחווה = Gemeinschaft", "why": "read on the scan"},
  {"note": 70, "from": "הפך בצ׳", "to": "הִפֵּךְ בצ׳", "why": "read on the scan"},
- {"note": 49, "from": "r=\"Mishnah Beitzah 4:4\"", "to": "r=\"Mishnah Beitzah 4:3\"", "why": "by the sense"}
+ {"note": 49, "from": "r=\"Mishnah Beitzah 4:4\"", "to": "r=\"Mishnah Beitzah 4:3\"", "why": "by the sense"},
+ {"note": 14, "from": "כאכא = זאזא", "to": "סאסא = זאזא", "why": "read on the scan"}
 ],
 "52": [
  {"para": 2, "from": "(גרד)", "to": "(גרר)", "why": "read on the scan"},
@@ -1961,7 +1964,8 @@
  {"note": 73, "from": "Hakedem", "to": "Haḳedem", "why": "read on the scan"},
  {"note": 74, "from": "r=\"Tosefta Sotah 15:7\"", "to": "r=\"Tosefta Sotah (Lieberman) 15:7\"", "why": "by the sense"},
  {"note": 76, "from": "r=\"Tosefta Kelim Bava Metzia 2:10\"", "to": "r=\"Tosefta Kelim Metzia 2:5\"", "why": "by the sense"},
- {"note": 78, "from": "r=\"Tosefta Chagigah 2:10\"", "to": "r=\"Tosefta Chagigah (Lieberman) 2:10\"", "why": "by the sense"}
+ {"note": 78, "from": "r=\"Tosefta Chagigah 2:10\"", "to": "r=\"Tosefta Chagigah (Lieberman) 2:10\"", "why": "by the sense"},
+ {"note": 7, "from": "כן = כל", "to": "כל = כן", "why": "read on the scan"}
 ],
 "53": [
  {"note": 1, "from": "r=\"I Samuel 18:24\"", "to": "r=\"I Samuel 28:24\"", "why": "by the sense"},
@@ -2757,7 +2761,8 @@
  {"note": 79, "from": "r=\"Jerusalem Talmud Chagigah 2:1\"", "to": "r=\"Jerusalem Talmud Chagigah 3:1:3\"", "why": "by the sense"},
  {"note": 37, "from": "סָנַן", "to": "סִנֵּן", "why": "read on the scan"},
  {"note": 57, "from": "Bildung קפול", "to": "Bildung קִפּוּל", "why": "read on the scan"},
- {"note": 57, "from": "gleichfalls קפול", "to": "gleichfalls קִפּוּל", "why": "read on the scan"}
+ {"note": 57, "from": "gleichfalls קפול", "to": "gleichfalls קִפּוּל", "why": "read on the scan"},
+ {"note": 83, "from": "מטלניות = בלאי כלים", "to": "בלאי כלים = מטלניות", "why": "read on the scan"}
 ],
 "76": [
  {"para": 5, "from": "ܟܬܳܢܳܐ", "to": "ܟܷܬܳܢܳܐ", "why": "read on the scan"},
@@ -3124,8 +3129,11 @@
  {"note": 204, "from": "ܡܣܥܐ", "to": "ܚܘܡܪܐ", "why": "read on the scan"},
  {"note": 204, "from": "Hägähoth", "to": "Hăgāhoth", "why": "read on the scan"},
  {"note": 204, "from": "(חלק)", "to": "(חִלֵּק)", "why": "read on the scan"},
- {"note": 117, "from": "wo בי נירא = כורתא", "to": "wo כורתא", "why": "read on the scan"},
- {"note": 193, "from": "A. 248", "to": "A. 348", "why": "read on the scan"}
+ {"note": 117, "from": "wo בי נירא = כורתא = כורה = כורא", "to": "wo כורא = כורה = כורתא", "why": "read on the scan"},
+ {"note": 193, "from": "A. 248", "to": "A. 348", "why": "read on the scan"},
+ {"note": 153, "from": "קצרא = קסטרא", "to": "קסטרא = קצרא", "why": "read on the scan"},
+ {"note": 158, "from": "בר גיהא = שפת מחמצן", "to": "שפת מחמצן = בר גיהא", "why": "read on the scan"},
+ {"note": 164, "from": "ספה = ספא", "to": "ספא = ספה", "why": "read on the scan"}
 ],
 "78": [
  {"para": 3, "from": "Die Nadel (מחט)", "to": "[p. 157] Die Nadel (מחט)", "why": "read on the scan"},
@@ -3248,6 +3256,8 @@
  {"para": 5, "from": "institа,", "to": "instita,", "why": "read on the scan"},
  {"para": 5, "from": "durch die Naht [p. 164] aufgesetzter Leisten^{494}), und die", "to": "durch die Naht aufgesetzter Leisten^{494}), [p. 164] und die", "why": "read on the scan"},
  {"para": 6, "from": "אסטכרין=", "to": "אסטכריון=", "why": "read on the scan"},
+ {"para": 5, "from": "חטיבה = ציור", "to": "ציור = חטיבה", "why": "read on the scan"},
+ {"para": 5, "from": "פורפירא = אמרא = חטיבה", "to": "חטיבה = אמרא = פורפירא", "why": "read on the scan"},
  {"note": 1, "from": "ארעיתא", "to": "ארעייה", "why": "read on the scan"},
  {"note": 1, "from": "r=\"Jerusalem Talmud Kilayim 9:5\"", "to": "r=\"Jerusalem Talmud Kilayim 9:4:6\"", "why": "by the sense"},
  {"note": 5, "from": "פינס", "to": "פיגם", "why": "read on the scan"},
@@ -3519,7 +3529,8 @@
  {"note": 20, "from": "קלמוזמסיא", "to": "קלמזמסיא", "why": "read on the scan"},
  {"note": 30, "from": "<i>ś</i>", "to": "<i>ŝ</i>", "why": "read on the scan"},
  {"note": 30, "from": "حزام", "to": "خزام", "why": "read on the scan"},
- {"note": 35, "from": "שבים של סבכה", "to": "שביס של סבכה", "why": "by the sense"}
+ {"note": 35, "from": "שבים של סבכה", "to": "שביס של סבכה", "why": "by the sense"},
+ {"note": 40, "from": "רוקתא = מטלית", "to": "מטלית = רוקתא", "why": "read on the scan"}
 ],
 "84": [
  {"para": 2, "from": "sich [p. 176] denken, waren", "to": "sich denken, [p. 176] waren", "why": "read on the scan"},
@@ -3888,7 +3899,8 @@
  {"note": 110, "from": "r=\"Jerusalem Talmud Shabbat 6:2:10\"", "to": "r=\"Jerusalem Talmud Shabbat 6:3:2\"", "why": "by the sense"},
  {"note": 34, "from": "in החיטום χαίτας", "to": "in החיטוס χαίτας", "why": "by the sense"},
  {"note": 34, "from": "durch תרים ersetzt", "to": "durch תריס ersetzt", "why": "by the sense"},
- {"note": 13, "from": "קֵרַחַת von einer Frau", "to": "קֵרֵחֶת von einer Frau", "why": "read on the scan"}
+ {"note": 13, "from": "קֵרַחַת von einer Frau", "to": "קֵרֵחֶת von einer Frau", "why": "read on the scan"},
+ {"note": 68, "from": "מנוולת = אשה מגלחת", "to": "אשה מגלחת = מנוולת", "why": "read on the scan"}
 ],
 "87": [
  {"para": 6, "from": "ספרגים = σφραγίς", "to": "ספרגיס = σφραγίς", "why": "by the sense"},
@@ -4440,7 +4452,7 @@
  {"note": 12, "from": "r=\"Jerusalem Talmud Berakhot 9:2\"", "to": "r=\"Jerusalem Talmud Berakhot 9:1:30\"", "why": "by the sense"},
  {"note": 16, "from": "T ed. Z. כיפה", "to": "T ed. Z. כיפח", "why": "read on the scan"},
  {"note": 16, "from": "אריך וגחון", "to": "אריוך וגחון", "why": "read on the scan"},
- {"note": 16, "from": "(כנוי = שנוי)", "to": "(סנוי = שנוי)", "why": "read on the scan"},
+ {"note": 16, "from": "(כנוי = שנוי)", "to": "(שנוי = סנוי)", "why": "read on the scan"},
  {"note": 17, "from": "r=\"Leviticus 21:1\"", "to": "r=\"Leviticus 21:20\"", "why": "by the sense"},
  {"note": 19, "from": "9:1:11\"", "to": "9:1:13\"", "why": "by the sense"},
  {"note": 21, "from": "קיטע באחת מידיו [p. 700] <a r=\"Jerusalem Talmud Ketubot 7:10\">", "to": "[p. 700] קיטע באחת מידיו <a r=\"Jerusalem Talmud Ketubot 7:8:2\">", "why": "read on the scan"},
@@ -4697,7 +4709,8 @@
  {"note": 78, "from": "r=\"Tosefta Shabbat 7:21\"", "to": "r=\"Tosefta Shabbat (Lieberman) 7:20\"", "why": "by the sense"},
  {"note": 79, "from": "r=\"Jerusalem Talmud Shabbat 14:4:3\"", "to": "r=\"Jerusalem Talmud Shabbat 14:4:6\"", "why": "by the sense"},
  {"note": 79, "from": "r=\"Jerusalem Talmud Eruvin 10:9:2\"", "to": "r=\"Jerusalem Talmud Eruvin 10:11:6\"", "why": "by the sense"},
- {"note": 81, "from": "r=\"Jerusalem Talmud Shabbat 6:2:10\"", "to": "r=\"Jerusalem Talmud Shabbat 6:2:12\"", "why": "by the sense"}
+ {"note": 81, "from": "r=\"Jerusalem Talmud Shabbat 6:2:10\"", "to": "r=\"Jerusalem Talmud Shabbat 6:2:12\"", "why": "by the sense"},
+ {"note": 41, "from": "בועתא = כוותא", "to": "כוותא = בועתא", "why": "read on the scan"}
 ],
 "109": [
  {"para": 4, "from": "Gesetzen. in", "to": "Gesetzen, in", "why": "read on the scan"},
@@ -5751,7 +5764,8 @@
  {"note": 24, "from": "<a r=\"Jerusalem Talmud Megillah 1:9:10\">j", "to": "<a r=\"Jerusalem Talmud Megillah 1:9:15\">j", "why": "by the sense"},
  {"note": 24, "from": "<a r=\"Jerusalem Talmud Eruvin 10:3:2\">j", "to": "<a r=\"Jerusalem Talmud Eruvin 10:6:2\">j", "why": "by the sense"},
  {"note": 13, "from": "<a r=\"Jerusalem Talmud Kilayim 2:1:6\">", "to": "<a r=\"Jerusalem Talmud Kilayim 2:2:2\">", "why": "by the sense"},
- {"note": 12, "from": "<a r=\"Jerusalem Talmud Bava Kamma 1:1:2\">", "to": "<a r=\"Jerusalem Talmud Bava Kamma 1:1:7\">", "why": "by the sense"}
+ {"note": 12, "from": "<a r=\"Jerusalem Talmud Bava Kamma 1:1:2\">", "to": "<a r=\"Jerusalem Talmud Bava Kamma 1:1:7\">", "why": "by the sense"},
+ {"note": 25, "from": "מרא = ברא", "to": "ברא = מרא", "why": "read on the scan"}
 ],
 "152": [
  {"para": 1, "from": "סֻכָּה", "to": "סֻכֹּת", "why": "read on the scan"},
