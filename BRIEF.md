@@ -436,3 +436,6 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Athletic games and shows (§§ 255-256): אגון "contest", קמפון "playing field", Rennbahn "racecourse", Tierhetze "beast hunt", Pantomime "pantomime dancer", מושב לצים "seat of scoffers". Yerushalmi Avodah Zarah 40a, lines 32-40 = 1:7:2.
 - Festivals (§§ 257-258): "accession", "Secular Games", "Kratesis", "Maiuma". Yerushalmi Avodah Zarah 39c = 1:2:3-1:3:2; Tosefta Avodah Zarah (Zuckermandel) 1:4 = Sefaria 1:2, 2:6 = 2:2.
 - "Sonst" can mean "as a rule", not "otherwise". Compare who acts in Krauss's anecdotes with the source.
+- Script (§ 261): Quadratschrift "square script", althebräisch "Old Hebrew", כתב ליבונאה "brick script", <i>notarikon</i> script, "Cutheans", "phylacteries", "ritual fringes". Tosefta Sanhedrin 4:7 = Sefaria 4:5; Yerushalmi Megillah 1:11 = 1:9:4.
+- Avot 1:13 and 3:9 in Krauss = 1:15 and 3:12. Test Tosefta numbers by the page and line of Zuckermandel.
+- The art of writing (§ 260): "final letters", "little horn" (κεραία), "little thorn" (קוצה), "little crown" (תגא), "calligrapher", "professional scribe", "hired scribe", "court scribe", "stylus" (מכתב); letter names in italics (<i>yod</i>, <i>vav</i>, <i>tsadi</i>). The Ḥagira family.
