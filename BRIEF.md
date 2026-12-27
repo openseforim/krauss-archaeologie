@@ -430,7 +430,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Instruments (§ 249): חליל "flute", עוגב "bagpipe", משרוקיתא "panpipe", <i>magrefah</i>, Windlade "wind chest", hydraulis "water organ", <i>tabla</i>, Pauke "kettledrum", אירוס "bell", קרקש "rattle", צלצל "cymbal", חצוצרה "trumpet", תקע / הריע "plain / quavering blast".
 - Jests (§§ 251-252): Späße "jests", Schwänke "pranks", Spaßmacher "jester", Spötter "scoffers", Gaukler "conjurer", אחיזת עינים "deception of the eyes", Taschenspielerstreiche "sleight of hand", Ketzer "heretic".
 - Krauss cites Mishnah Berakhot 6,4 throughout volume III (another numbering: only the link is 6:5 or 6:6). The number of a printed note is not the count of the row. Before "[print: ...]" look how Krauss cites the place elsewhere.
-- Before "[print: ...]" for a leaf read the next leaf too: a discussion can run over. Zither "zither", Harfe "harp" (§§ 247-249), <i>epikomon</i> in italics.
+- Before "[print: ...]" for a leaf read the next leaf too: a discussion can run over. Zither "lyre", Lyra <i>lyra</i>, Kithara "kithara", Harfe "harp" (§§ 247-249), <i>epikomon</i> in italics.
 - Games (§§ 253-254): Kreisel "top", Steckenpferd "hobbyhorse", Knöchel "knucklebones", Würfelspiel "game of dice", Mühlespiel "game of merels", Taubenflieger "pigeon flyers", פיתקין "slips", <i>nardshir</i>. En Te'enah story: Ecclesiastes Rabbah 3:2.
 - Persian festivals (§ 259): "Guebers [Zoroastrians]", "Sasanian Persian", "fire worshipers", "house of fire", "Rava", "Hai Gaon", "festival of the water-drawing". KOHUT S. 257 ff. = his article in REJ 24.
 - Athletic games and shows (§§ 255-256): אגון "contest", קמפון "playing field", Rennbahn "racecourse", Tierhetze "beast hunt", Pantomime "pantomime dancer", מושב לצים "seat of scoffers". Yerushalmi Avodah Zarah 40a, lines 32-40 = 1:7:2.
@@ -442,3 +442,8 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - When Krauss translates a source, open it: it can prove a slip.
 - Levy's dictionary of the Targums (corpora\levy-itkin\levy-targumim.dsl) also explains words of the Midrash. Read the end of the leaf before, too, before you call a leaf a slip.
 - פיס and פייס: check on the scan which one the print has.
+- A doubtful citation: look in the Lehnwörter, Krauss often repeats it there correctly. Samekh or final mem: the source decides, not the shape.
+- Ink (§ 263): Tusche "India ink", Tinte "ink", Schreibmittel "writing medium", Schreibstoff "writing material", Kommi "gum", Galläpfel "gall", Kupfervitriol "copper vitriol", Operment "orpiment", Mennig "red lead", Rötel "ruddle".
+- Writing materials (§ 262): Schreibtafel "writing tablet", פינקס "wax tablet", דף "board, leaf", <i>neyar</i>, <i>charta</i>, <i>diphthera</i>, סירוגין "abbreviated text", כתב מפרש "distinct writing", Stirnblech "forehead plate". Avot 4:27 = 4:20.
+- Writing tools (§§ 264-265): "stylus", "reed pen", <i>calamus</i>, "inkwell", אולר "penknife", אטבא "clamp", כנה "ruler", פרגול "compasses", Siegelerde "sealing clay".
+- "oben" in a note can mean the main text (the notes stand at the end of the volume): no slip. Compare זיון and זיין on the scan.
