@@ -282,7 +282,7 @@ class Reader:
         for k, page, a, b in notes:
             times[k] += 1
             i = k + (f"x{times[k]}" if times[k] > 1 else "")
-            mark = scan(vol, page) + " " if page > shown and f"[p. {page}]" not in a else ""
+            mark = scan(vol, page) + " " if page > shown and f"[p. {page}]" not in a and not PAGE.match(a) else ""
             shown = max([page, shown, *map(int, PAGE.findall(a))])
             back = '<a class="fnback" href="#{0}-r{1}" id="{0}-n{1}" title="Back to the text">{2}</a> '
             up = ' <a class="fnup" href="#{0}-r{1}" title="Back to the text" aria-label="Back to the text at note {2}">↩</a>'

@@ -455,3 +455,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Sefaria's verse count in 1-2 Maccabees differs from the usual one: read the verse before linking.
 - "Rav" (not "Rab") for the Amora. "Men of the Great Assembly" (not "Great Synagogue").
 - Schools (§§ 282 ff.): סופר, ספרא "schoolteacher", Kinderlehrer "teachers of children", Landgemeinde "rural community", Ortschaft "locality", Gemeindeschule "community school". Offices (§ 274): "crier", "herald", "decree".
+- School (§§ 285-287): Lehrhaus "house of study", ריש דוכנא "head of the bench", Katheder Moses "cathedra of Moses", Obergemach "upper room", ספר מוגה "corrected book". Tosefta Yadayim 2:11 = 2:4.
+- Seals, containers, archives (§§ 277-281): תכריך "wrapper", אגודה "bundle", תיק "case", תיבה "box", נרתיק "casket", קמטרא "chest", גנז "hide away", "folded / plain get". Yerushalmi Berakhot 6d, lines 36-47 = 3:5:12-15; Tosefta Yadayim 2:12 = 2:5.
+- לשד "rich cake", סם "pigment", Schnellschreiber "swift writer". Friedmann's appendix p. 9 = Pirkei Derekh Eretz. Test a "slip" against the other places where Krauss cites the same page.
+- Test a leaf of the Bavli for a parallel in the Yerushalmi. Read a passage to its end: Krauss can omit a prohibition. A gap in a Hebrew word can be a lost letter.
