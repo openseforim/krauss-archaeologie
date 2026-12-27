@@ -422,3 +422,6 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Order of the meal (§ 242): Vorkost "appetizer", Nachtisch "dessert", Gang "course", Tunke "dip", Gastmahl "banquet", Tischgesellschaft "company at table", Bediener "attendant", Tischgebet "grace", Sangen "parched ears". "j. Agg." = editions of the Yerushalmi. Tosefta Pesachim 10 needs "(Lieberman)".
 - A rule without a source: search its Aramaic key words, also in spelling variants. In a Hebrew line with brackets check the order on the scan.
 - ברשות with an owner or heir "with the permission of". Brotneid "rivalry over bread". "Gentile" beside גוי in the same passage, else "pagan".
+- Song (§ 247): Vorbeter "prayer leader", Vorsänger "precentor", Responsorium "responsory", Antiphonem "antiphony", Diskant "treble", Harfe, Zither "harp, lyre", Reigentanz "round dance", Herold "herald". Euagrios = Hygros, Gabinius = Gevini (one gloss).
+- Relief (§§ 245-246): פרנס "provider", קופה "box", תמחוי "dish", Armenkasse "poor fund", לשכת חשאין "chamber of secrecy". Yerushalmi Peah 21a = 8:6:2-8:7:5.
+- Syriac (Serto) in the notes: beth is a tall hook, nun a small tooth.
