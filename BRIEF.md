@@ -329,3 +329,9 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - Before you guess at an impossible leaf, search the other places where Krauss cites it ("bNedar 96b" stands in § 162 and § 182). Vowel points in the digital text can turn a noun into a verb: compare them with the scan.
 - When Sefaria lacks a Tosefta word, search the text of Zuckermandel. חיה beside בהמה is "wild animals".
 - A bare "II A. 59" is "chapter II, note 59".
+- שק as cloth is "haircloth".
+- Test a page mark also where a page begins with a new paragraph. Hebrew pairs joined by "=": read them on the scan, left to right.
+- Sowing (§ 167): "broadcast sowing", "seed drill", משר "strip", גובל "boundary bank", "darnel", "squill" (חצוב in note 20). "Agg." are the older editions: test also the Tosefta file without "(Lieberman)". Vogelstein, from whom Krauss takes many references, is on disk: D:\Claude\judaica\openseforim-scans\scans\loew-references\vogelstein-landwirtschaft-1894_djvu.txt. Rost in the fields is "rust". "Yoke" is a measure of land.
+- Crops (§ 168): "emmer", "foxtail millet", "woad", ניר "broken-up land", שלף "stubble land", בור "fallow land", קרחת "bald patch", "two-field system", "crop rotation". Tosefta Avodah Zarah 6:1 = Sefaria 7:1.
+- Plow and tools (§ 166): Sterze "plow handle", Grindel "plow beam", Schar "plowshare", Kolter "coulter", Streichbrett "moldboard", Ochsenstachel "ox goad", Karst (מעדר) "hoe", קרדום "mattock", מרא "spade", דקר "pick", מארופה "shovel", Egge "harrow", Furche "furrow", מענה "plowing strip".
+- "allein" can belong to the object, not to the subject. Read the cited passage before you accept a place name (Naveh, not Nineveh).

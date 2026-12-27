@@ -75,7 +75,7 @@ def set_pages(group: list[dict], starts: list[dict], first: int) -> None:
         page = max([page, *map(int, re.findall(r"\[p\. (\d+)\]", x["text"]))])
 
 
-SPLIT_NOTES = {"112-113": [("102", "103"), ("114", "115")]}           # section key: (note, the note printed inside it as "[103] ...")
+SPLIT_NOTES = {"112-113": [("102", "103"), ("114", "115")], "154-155": [("973", "973", "973a")]}           # section key: (note, the note printed inside it as "[103] ...")
 NOTE_NUMBERS = {(35, 15): "688", (56, 8): "299", (90, 12): "36", (113, 3): "115a", (120, 1): "289", (129, 11): "451"}  # (section, place of the note in it): the right number (698 stood there twice; 399; 63)
 
 
@@ -106,10 +106,11 @@ def source(key: str) -> dict:
         seen[n] = seen.get(n, 0) + 1
         if (n, seen[n]) in NOTE_NUMBERS:
             x["marker"] = "^{" + NOTE_NUMBERS[n, seen[n]] + "})"
-    for first_n, inner in SPLIT_NOTES.get(key, []):
+    for first_n, inner, *new in SPLIT_NOTES.get(key, []):
         i = next(i for i, x in enumerate(notes) if x["marker"] == "^{" + first_n + "})")
         head, tail = notes[i]["text"].split(f" [{inner}] ")
-        notes[i:i + 1] = [{**notes[i], "text": head}, {**notes[i], "marker": "^{" + inner + "})", "text": tail}]
+        page = ([notes[i]["page"]] + [int(p) for p in re.findall(r"\[p\. (\d+)\]", head)])[-1]      # the page can change inside the first note
+        notes[i:i + 1] = [{**notes[i], "text": head}, {**notes[i], "page": page, "marker": "^{" + (new or [inner])[0] + "})", "text": tail}]
     return {"main": main, "notes": notes, "meta": {"sections": key}}
 
 
