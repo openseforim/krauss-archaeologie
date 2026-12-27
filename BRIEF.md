@@ -469,3 +469,7 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - קפדן "irascible man", ערקתא / רצועה "strap", Synode von Uscha "synod of Usha". Asheri = Rosh.
 - Berurja "Beruriah", REl. Wilna "R. Elijah of Vilna", Oinomaos "Oenomaus of Gadara". Yerushalmi Horayot 3:8, 48b = 3:4:10. Pesikta 121a = Pesikta DeRav Kahana 15:5; 90a = 11:16.
 - One note can have איינים and אייניס (note 96): compare each occurrence on the scan; no "all": true for final mem / samekh.
+- Education (§§ 299-300): תלמיד הגון "worthy pupil", חבר "companion", Armenvater "charity collector", Hagiographen "Writings", עם הארץ "people of the land" / <i>am ha-arets</i>. Avot 6:5 (the 48 things) = Sefaria 6:6.
+- "Pedagogue" for Pädagog (פידגוגו). In a translator's note name the edition (the printed Talmud), never "the text that was compared"; a number alone goes in brackets, not in a note.
+- Asheri (Rosh): the § may be counted through the whole tractate (add up the chapters). Abaye's Mutter "mother". Never "perhaps he meant ..." in a translator's note.
+- Before ספרא a strange word can be the name of a teacher (מינקי). Test page references inside volume III too.
