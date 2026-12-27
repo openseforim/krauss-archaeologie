@@ -293,3 +293,8 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - "Sifre Deuteronomy § N", not "Sifrei". Read on past a quoted parable: its application can reverse the sense. Descent: ממזרים "bastards [*mamzerim*]"; חללים "profaned [*ḥalalim*]"; שתוקי "silenced ones"; "Beram".
 - `<a r="plain:...">` gives a reference without a link (for a passage that Sefaria does not have). Test "o. S." in volume II: the page can come later.
 - "RN" = Nathan of Rome. "A = B" between two Hebrew words: check the order on the scan (the digital text often reverses it).
+- Divorce (§§ 124-125): "bill of divorce (*get*)"; גרש "drive out"; עריות "forbidden unions"; *sotah* "suspected wife"; אפיטרופוס "guardian". "ib." after a wrong tractate name repeats the error.
+- Tosefta Ketubot 5:9 and chapters 12-13 fit only "Tosefta Ketubot (Lieberman)". "L 35" beside the Syro-Roman lawbook is a manuscript, not Levy.
+- "§ N" can be a slip for "S. N": test the page too. Volume III sometimes revises volume II (music: § 249). Journals: *ZDPV*, *MGWJ*, not the full titles.
+- Burial (§§ 126-133): Agonie "death throes"; תכריכין "burial garments"; נוול "disfigurement"; Bahre "bier"; Sarg "coffin"; Totenklage "lament for the dead"; צרדא "coarse garment"; זוודתא "provisions for the journey".
+- גלוסקום / דלוסקום (γλωσσόκομον) end in a true final mem. כליבה "frame"; *dargesh*; מת מצוה "unattended corpse"; שריפה for kings "burning", not cremation; פנקס "account book"; "exilarch".
