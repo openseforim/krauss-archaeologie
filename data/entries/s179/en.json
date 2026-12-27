@@ -685,7 +685,7 @@
   },
   {
    "marker": "^{530})",
-   "text": "Tosefta, ed. Zuckermandel, p. 402, line 2, היצידין; for the old editions' היצירין read, with Rashbam, היצרים, which he rightly emends to הנצרים. The Yerushalmi's האסורין can stand by itself as “press,” but it is advisable to read הנסרין for it. <a r=\"Tosefta Avodah Zarah 9:3\">Tosefta Avodah Zarah 8:3</a>, p. 473, line 8, and <a r=\"Tosefta Tahorot 11:10\">Tosefta Tahorot 11:16</a> [print: 1:16], p. 673, line 7, העקלין של נוצרין ושל בצבץ כו׳ [the wicker enclosures of willow rods and of hemp, etc.]. Vine shoots: לעקל בית הבד [for the wicker enclosure of the press house], Bavli Sanhedrin 26a (this had to be specified because a ship too has an עקל); in Rashi, for דדורתא read דורכתא; <a r=\"Jerusalem Talmud Sheviit 4:1:6\">Yerushalmi Sheviit 4:1</a>, 35a, line 38, from זמר כרם [the prunings of a vineyard]. Rich, p. 636, <i>regulae</i>. פסים: Mishnah Maasrot 1:7. חבלים [ropes]: Exodus Rabbah 36:1, note 495 above. Some sort of sack is אוללא, Bavli Bava Metzia 105a, bottom, but the meaning is uncertain; see Goldmann, p. 38, note 5.",
+   "text": "Tosefta, ed. Zuckermandel, p. 402, line 2, היצידין; for the old editions' היצירין read, with Rashbam, היצרים, which he rightly emends to הנצרים. The Yerushalmi's האסורין can stand by itself as “press,” but it is advisable to read הנסרין for it.{tn:c} <a r=\"Tosefta Avodah Zarah 9:3\">Tosefta Avodah Zarah 8:3</a>, p. 473, line 8, and <a r=\"Tosefta Tahorot 11:10\">Tosefta Tahorot 11:16</a> [print: 1:16], p. 673, line 7, העקלין של נוצרין ושל בצבץ כו׳ [the wicker enclosures of willow rods and of hemp, etc.]. Vine shoots: לעקל בית הבד [for the wicker enclosure of the press house], Bavli Sanhedrin 26a (this had to be specified because a ship too has an עקל); in Rashi, for דדורתא read דורכתא; <a r=\"Jerusalem Talmud Sheviit 4:1:6\">Yerushalmi Sheviit 4:1</a>, 35a, line 38, from זמר כרם [the prunings of a vineyard]. Rich, p. 636, <i>regulae</i>. פסים: Mishnah Maasrot 1:7. חבלים [ropes]: Exodus Rabbah 36:1, note 495 above. Some sort of sack is אוללא, Bavli Bava Metzia 105a, bottom, but the meaning is uncertain; see Goldmann, p. 38, note 5.",
    "page": 599
   },
   {
@@ -772,6 +772,10 @@
   {
    "id": "b",
    "text": "The Mishnah cited (Bava Batra 4:4) speaks of the sale of a courtyard, not of a house."
+  },
+  {
+   "id": "c",
+   "text": "In the addenda (vol. III, p. 374) Krauss adds that a Gaon in L. Ginzberg, <i>Geonica</i>, vol. II, p. 71, has הסירים for האסורין. That would be brushwood and thorns, which served in the winepress as a press or as a strainer."
   }
  ],
  "meta": {

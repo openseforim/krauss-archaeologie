@@ -574,7 +574,7 @@
   },
   {
    "marker": "^{268})",
-   "text": "Saying in Bavli Pesachim 113a.",
+   "text": "Saying in Bavli Pesachim 113a.{tn:f}",
    "page": 452
   },
   {
@@ -685,7 +685,7 @@
   },
   {
    "id": "b",
-   "text": "The page that Krauss cites, Bavli Sanhedrin 100b, contains sayings of Ben Sira about good and bad wives, but nothing about an old scholar and a virgin; the reference is probably mistaken."
+   "text": "The page that Krauss cites, Bavli Sanhedrin 100b, contains sayings of Ben Sira about good and bad wives, but nothing about an old scholar and a virgin; the reference is probably mistaken. Krauss himself corrects this in the addenda (vol. III, p. 364)."
   },
   {
    "id": "c",
@@ -698,6 +698,10 @@
   {
    "id": "e",
    "text": "The passage that Krauss cites in note 266, Bavli Sanhedrin 104a, tells this of Jerusalem before its destruction, in an explanation of Lamentations 1:1 (“the city that was full of people”), not of non-Jews."
+  },
+  {
+   "id": "f",
+   "text": "In the addenda (vol. III, p. 373) Krauss changes this note to “Saying in [Bavli Sanhedrin 100b, cf.] Bavli Pesachim 113a.”"
   }
  ],
  "meta": {

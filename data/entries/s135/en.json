@@ -243,7 +243,7 @@
    "sec": 135,
    "page": 92,
    "para": 4,
-   "text": "Morally, as is said more than once, male and female slaves stand on the lowest level."
+   "text": "Morally, as is said more than once, male and female slaves stand on the lowest level.{tn:b}"
   },
   {
    "type": "body",
@@ -600,7 +600,7 @@
    "sec": 135,
    "page": 97,
    "para": 8,
-   "text": "He lay prostrate, with both hands bound (כפת) around a post (עמוד), his chest bared, for his clothes were ruthlessly torn from him, and weighed down with a stone as well{tn:b}. Then the official beadle stepped up to him, a man who had to be distinguished more by strength than by intelligence, swung the scourge with both hands and struck him (הכה) forty times, so that a third of the strokes fell on the chest and two thirds on the back. At the end the victim might pass urine and excrement from exhaustion, and his death had to be reckoned with. It was a stroke of luck for him if the scourge tore (נפסק), since it was not replaced during the procedure^{667})."
+   "text": "He lay prostrate, with both hands bound (כפת) around a post (עמוד), his chest bared, for his clothes were ruthlessly torn from him, and weighed down with a stone as well{tn:c}. Then the official beadle stepped up to him, a man who had to be distinguished more by strength than by intelligence, swung the scourge with both hands and struck him (הכה) forty times, so that a third of the strokes fell on the chest and two thirds on the back. At the end the victim might pass urine and excrement from exhaustion, and his death had to be reckoned with. It was a stroke of luck for him if the scourge tore (נפסק), since it was not replaced during the procedure^{667})."
   },
   {
    "type": "body",
@@ -743,7 +743,7 @@
   },
   {
    "marker": "^{626})",
-   "text": "Herod as the slave of Hyrcanus II, Bavli Sanhedrin 19a{tn:c}.",
+   "text": "Herod as the slave of Hyrcanus II, Bavli Sanhedrin 19a{tn:d}.",
    "page": 495
   },
   {
@@ -883,7 +883,7 @@
   },
   {
    "marker": "^{653})",
-   "text": "<i>Mekhilta</i> on Exodus 12:48, p. 18a; <i>Mekhilta de-Rabbi Shimon bar Yoḥai</i>, p. 30; Bavli Yevamot 46a; Avadim 2:4. On Tabi see Mishnah Berakhot 2:7; Eleazar b. Parta, <a r=\"Berakhot 47b\">Bavli 47b</a>{tn:d}.",
+   "text": "<i>Mekhilta</i> on Exodus 12:48, p. 18a; <i>Mekhilta de-Rabbi Shimon bar Yoḥai</i>, p. 30; Bavli Yevamot 46a; Avadim 2:4. On Tabi see Mishnah Berakhot 2:7; Eleazar b. Parta, <a r=\"Berakhot 47b\">Bavli 47b</a>{tn:e}.",
    "page": 496
   },
   {
@@ -989,14 +989,18 @@
   },
   {
    "id": "b",
-   "text": "In Mishnah Makkot 3:12 the stone lies behind the man, and the attendant stands on it to strike him."
+   "text": "In the addenda (vol. III, p. 366) Krauss adds a parable of R. Yoḥanan b. Zakkai (Deuteronomy Rabbah 3:17) on the demoralizing influence of slaves: a king's wife flirts with a slave, and her paranymph excuses her because she grew up among slaves."
   },
   {
    "id": "c",
-   "text": "The Talmud tells this of a slave of King Yannai. Krauss takes it for the story of Herod, who had to answer before the Sanhedrin under Hyrcanus II (Josephus, Antiquities 14.9.4)."
+   "text": "In Mishnah Makkot 3:12 the stone lies behind the man, and the attendant stands on it to strike him."
   },
   {
    "id": "d",
+   "text": "The Talmud tells this of a slave of King Yannai. Krauss takes it for the story of Herod, who had to answer before the Sanhedrin under Hyrcanus II (Josephus, Antiquities 14.9.4)."
+  },
+  {
+   "id": "e",
    "text": "Bavli Berakhot 47b tells how R. Eliezer freed his slave to make up the quorum of ten. That Eleazar b. Parta was questioned about freeing his slave is in Bavli Avodah Zarah 17b."
   }
  ],

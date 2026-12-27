@@ -138,7 +138,7 @@
    "sec": 62,
    "page": 110,
    "para": 3,
-   "text": "Favored customers always received a good piece (אומצא מעלייתא) at the butcher's stall^{504b})."
+   "text": "Favored customers always received a good piece (אומצא מעלייתא) at the butcher's stall^{504b}).{tn:a}"
   },
   {
    "type": "body",
@@ -289,7 +289,7 @@
   },
   {
    "marker": "^{498})",
-   "text": "<a r=\"Jerusalem Talmud Terumot 8:3:35\">Yerushalmi Terumot 8</a>, 46a, line 27; Genesis Rabbah 19:1, p. 170, ed. Theodor: “Two men go into an inn (קפילין); one says: Bring roast κοπάδιον, white bread and good wine; the other: Bring bread and chard (תרדין). The latter eats and comes to harm (מתנזק), the former eats and does not come to harm.”{tn:a}",
+   "text": "<a r=\"Jerusalem Talmud Terumot 8:3:35\">Yerushalmi Terumot 8</a>, 46a, line 27; Genesis Rabbah 19:1, p. 170, ed. Theodor: “Two men go into an inn (קפילין); one says: Bring roast κοπάδιον, white bread and good wine; the other: Bring bread and chard (תרדין). The latter eats and comes to harm (מתנזק), the former eats and does not come to harm.”{tn:b}",
    "page": 481
   },
   {
@@ -381,6 +381,10 @@
  "trans_notes": [
   {
    "id": "a",
+   "text": "Krauss corrects the number of this note to 504a in the addenda (vol. III, p. 359)."
+  },
+  {
+   "id": "b",
    "text": "The man who died of disgust at mutton is in the Yerushalmi passage; the quotation is from Genesis Rabbah. There the Aramaic does not make clear which of the two comes to harm. Krauss takes it to be the eater of chard, but in the parallel story in Ecclesiastes Rabbah 1:18 it is the man who ate fine bread and fat meat."
   }
  ],

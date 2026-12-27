@@ -348,7 +348,7 @@
    "sec": 203,
    "page": 294,
    "para": 2,
-   "text": "There is often talk of a “pot used on the same day (i.e. today)” (קדירה בת יומא), which, it is said, undoubtedly taints (פגם) a little the dish that is cooked in it afterward, and a cooking pot used days before and not cleaned does so all the more. And there was a proverb: “Do not cook in the pot in which your fellow has cooked” (do not marry another man's divorced wife)^{333}). קוד, expressly described in the Mishnah as of Babylonian origin, a fairly large cooking utensil. קולתא, a water and milk jug (p. 134). קומקם, קומקמוס = <i>cucuma</i> or <i>cucumis</i>, still in use among the Romans today as <i>cucuma</i>: a vessel for boiling water."
+   "text": "There is often talk of a “pot used on the same day (i.e. today)” (קדירה בת יומא), which, it is said, undoubtedly taints (פגם) a little the dish that is cooked in it afterward, and a cooking pot used days before and not cleaned does so all the more. And there was a proverb: “Do not cook in the pot in which your fellow has cooked” (do not marry another man's divorced wife)^{333}). קוד, expressly described in the Mishnah as of Babylonian origin, a fairly large cooking utensil.{tn:b} קולתא, a water and milk jug (p. 134). קומקם, קומקמוס = <i>cucuma</i> or <i>cucumis</i>, still in use among the Romans today as <i>cucuma</i>: a vessel for boiling water."
   },
   {
    "type": "body",
@@ -390,7 +390,7 @@
    "sec": 203,
    "page": 295,
    "para": 2,
-   "text": "R. Gamliel owned a tube that served him as a telescope for astronomical observations^{344}).{tn:b} תמחוי, an often mentioned large bowl that had several compartments (<i>compotière</i>), as did the אפיקולין = <i>ferculum</i> of the Romans (vol. I, p. 74), in which various foods were served (ת׳ המזנון [the large dish with compartments])."
+   "text": "R. Gamliel owned a tube that served him as a telescope for astronomical observations^{344}).{tn:c} תמחוי, an often mentioned large bowl that had several compartments (<i>compotière</i>), as did the אפיקולין = <i>ferculum</i> of the Romans (vol. I, p. 74), in which various foods were served (ת׳ המזנון [the large dish with compartments])."
   },
   {
    "type": "body",
@@ -671,6 +671,10 @@
   },
   {
    "id": "b",
+   "text": "The print has no call for note 334, which is on the word קוד and is printed as one note with 335. Krauss supplies the missing number in the addenda (vol. III, p. 371)."
+  },
+  {
+   "id": "c",
    "text": "In Bavli Eruvin 43b R. Gamliel uses the tube to sight a distance of two thousand cubits on land and at sea. The Talmud adds how to measure the depth of a valley with such a tube; it says nothing of the stars or of lenses."
   }
  ],

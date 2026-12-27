@@ -480,7 +480,7 @@
   },
   {
    "marker": "^{699})",
-   "text": "Cf. Jahn, vol. I, part 2, p. 193. “Slaughtering, boiling and roasting the meat was the men’s task (Genesis 18:7; 1 Samuel 9:23; <a r=\"I Samuel 2:14\">2:14 f.</a>). It is still so today among the Bedouin and the fellahin”, Benzinger, <i>Archäologie</i>, 2nd ed., p. 70. The latter is truer of roasting than of boiling.",
+   "text": "Cf. Jahn, vol. I, part 2, p. 193. “Slaughtering, boiling and roasting the meat was the men’s task (Genesis 18:7; 1 Samuel 9:23; <a r=\"I Samuel 2:14\">2:14 f.</a>). It is still so today among the Bedouin and the fellahin”, Benzinger, <i>Archäologie</i>, 2nd ed., p. 70. The latter is truer of roasting than of boiling.{tn:d}",
    "page": 506
   }
  ],
@@ -496,6 +496,10 @@
   {
    "id": "c",
    "text": "The Talmud has בר גוזלא, a young pigeon, in the story about Rav; the goose or duck (בר אווזא) belongs to the story about the house of the exilarch."
+  },
+  {
+   "id": "d",
+   "text": "In the addenda (vol. III, p. 363) Krauss quotes against this G. Jacob, <i>Altarabisches Beduinenleben</i>, 2nd ed., p. 92: “Roasting was as a rule the task of the maidservants.”"
   }
  ],
  "meta": {

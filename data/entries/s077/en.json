@@ -1149,7 +1149,7 @@
   },
   {
    "marker": "^{231a})",
-   "text": "In the Middle Ages the manufacture of תכלת was held to have died out among the Jews, see L. Löw, <i>Graphische Requisiten</i>, vol. I, p. 127; see also <i>Beth-Talmud</i> 5, p. 305.",
+   "text": "In the Middle Ages the manufacture of תכלת was held to have died out among the Jews, see L. Löw, <i>Graphische Requisiten</i>, vol. I, p. 127; see also <i>Beth-Talmud</i> 5, p. 305.{tn:b}",
    "page": 554
   },
   {
@@ -1902,6 +1902,10 @@
   {
    "id": "a",
    "text": "The color קלאילן (<i>kala ilan</i>) is now usually identified as indigo, a vegetable blue that looks like the genuine תכלת."
+  },
+  {
+   "id": "b",
+   "text": "In the addenda (vol. III, p. 363) Krauss adds that this article is by A. Epstein. It also cites, and disputes, Gershon Ḥanokh's work קונטריס שפוני טמוני חול [Treatise on the Hidden Treasures of the Sand]."
   }
  ],
  "meta": {

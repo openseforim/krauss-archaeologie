@@ -499,7 +499,7 @@
   },
   {
    "marker": "^{9})",
-   "text": "Bavli Bava Batra 110a, גברא רבא [a great man], etc.; Rashbam has כהנא אנא [I am a priest], as in Bavli Pesachim 113a, which adds וסניא בי מלתא [and the thing is hateful to me]. A real case: אבא שלחא הוה [my father was a hide worker], Bavli Shabbat 49b, top.",
+   "text": "Bavli Bava Batra 110a, גברא רבא [a great man], etc.; Rashbam has כהנא אנא [I am a priest], as in Bavli Pesachim 113a{tn:d}, which adds וסניא בי מלתא [and the thing is hateful to me]. A real case: אבא שלחא הוה [my father was a hide worker], Bavli Shabbat 49b, top.",
    "page": 620
   },
   {
@@ -574,7 +574,7 @@
   },
   {
    "marker": "^{23a})",
-   "text": "This follows from the numerous provisions on the contractor's liability in cases of theft and damage, see Farbstein, <i>Das Recht der freien und unfreien Arbeiten</i>, pp. 46 f. Cf. נתחלפו כליו בבית האומן [if his things were exchanged for others in the craftsman's house], <a r=\"Tosefta Bava Kamma (Lieberman) 10:22\">Tosefta Bava Kamma 10:22</a>, p. 368, line 24; for this very reason the rule לא יוליכם לו [את כליו] ביום אידו [he shall not bring them (his things) to him on the day of his festival], <a r=\"Tosefta Avodah Zarah 1:2\">Tosefta Avodah Zarah 1:3</a>, p. 460, line 23; earlier in the same passage בעיר אחרת [in another town]. People worked for a day's wage or by the job; piecework does not occur. In the Temple work was given out only by the job, with safeguards meant to keep the worker from misusing Temple property, Mishnah Kelim 14:9{tn:d}. On work by the job see also note 77. Craftsmen in Palestine still come to the customer's house today, see <i>Handwerk</i> in <i>Realencyklopädie für protestantische Theologie</i>, 3rd ed., vol. VII, p. 394, line 55.",
+   "text": "This follows from the numerous provisions on the contractor's liability in cases of theft and damage, see Farbstein, <i>Das Recht der freien und unfreien Arbeiten</i>, pp. 46 f. Cf. נתחלפו כליו בבית האומן [if his things were exchanged for others in the craftsman's house], <a r=\"Tosefta Bava Kamma (Lieberman) 10:22\">Tosefta Bava Kamma 10:22</a>, p. 368, line 24; for this very reason the rule לא יוליכם לו [את כליו] ביום אידו [he shall not bring them (his things) to him on the day of his festival], <a r=\"Tosefta Avodah Zarah 1:2\">Tosefta Avodah Zarah 1:3</a>, p. 460, line 23; earlier in the same passage בעיר אחרת [in another town]. People worked for a day's wage or by the job; piecework does not occur. In the Temple work was given out only by the job, with safeguards meant to keep the worker from misusing Temple property, Mishnah Kelim 14:9{tn:e}. On work by the job see also note 77. Craftsmen in Palestine still come to the customer's house today, see <i>Handwerk</i> in <i>Realencyklopädie für protestantische Theologie</i>, 3rd ed., vol. VII, p. 394, line 55.",
    "page": 621
   },
   {
@@ -708,6 +708,10 @@
   },
   {
    "id": "d",
+   "text": "Krauss corrects this in the addenda (vol. III, p. 374), after W. Bacher: in Bavli Pesachim 113a the words mean not “I am a priest” but “I am Kahana,” the speaker's own name."
+  },
+  {
+   "id": "e",
    "text": "The reference is a misprint: chapter 14 of Mishnah Kelim has only eight paragraphs and does not deal with work in the Temple. The passage meant has not been identified."
   }
  ],

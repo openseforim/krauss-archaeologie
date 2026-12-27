@@ -340,8 +340,8 @@ class Reader:
                     sections.append({"label": label, "items": items})
             groups.append({"title": f'{c["n"]}. {c["en"]}' if c["n"] else c["en"], "desc": c["de"],
                            "open": any(p["done"] for p in self.layout if p["chapter"] is c), "sections": sections})
-        note = f"{len(self.pages)} of {len(self.layout)} pages are translated. About {self.percent()}% of the work is done, counted in words."
-        contents = re.sub(r'<a href="">(.*?)</a>', r'<span class="todo">\1</span>', toc.render(groups, note=note))
+        note = "" if len(self.pages) == len(self.layout) else f"{len(self.pages)} of {len(self.layout)} pages are translated. About {self.percent()}% of the work is done, counted in words."
+        contents = re.sub(r'<a href="">(.*?)</a>', r'<span class="todo">\1</span>', toc.render(groups, extras=("Lists", [("abbreviations.html", "Abbreviations and works cited")]), note=note))
         write("index.html", f"Samuel Krauss, {GERMAN}: German and English", f"""<header class="home">
 <h1>Talmudic Archaeology</h1>
 <p class="title-he src" lang="de">{GERMAN}</p>
@@ -356,6 +356,40 @@ English translation.</p>
 <p class="source-attrib">Scans: Internet Archive, <a href="{ITEM.format(vol=1)}">vol. I</a>, <a href="{ITEM.format(vol=2)}">II</a>, <a href="{ITEM.format(vol=3)}">III</a>.
 German text: {ITKIN}.</p>
 </article>
+""")
+
+    def abbreviations(self) -> None:
+        """abbreviations.html: Itkin's explanations of the abbreviations, one row for each work with all its short forms in the finished pages."""
+        forms: dict[str, Counter] = {}
+        for p in self.pages:
+            for slug in p["slugs"]:
+                text = json.loads((ROOT / "data/entries" / slug / "de.json").read_text("utf-8"))
+                for x in (*text["main"], *text["notes"]):
+                    for full, short in re.findall(r'<abbr t="([^"]*)">(.*?)</abbr>', x["text"]):
+                        short = re.sub(r"\[p\. \d+\] ?|<[^>]+>|\^\{\w+\}\)?", "", short).strip(" ,")
+                        if short:
+                            forms.setdefault(full, Counter())[short] += 1
+        def heb(t: str) -> str:
+            return on_text(t, lambda s: HEB.sub(lambda m: f'<bdi class="heb" lang="he" dir="rtl">{m.group(0)}</bdi>', s))
+
+        rows = []
+        for full, c in sorted(forms.items(), key=lambda x: (x[1].most_common(1)[0][0].casefold(), x[0])):
+            names = [a for a, _ in c.most_common()]
+            names = [a for k, a in enumerate(names) if re.sub(r"\W", "", a).casefold() not in [re.sub(r"\W", "", b).casefold() for b in names[:k]]]
+            rows.append(f'<tr><td lang="de">{heb("; ".join(map(html.escape, names)))}</td><td lang="de">{heb(full)}</td><td class="num">{sum(c.values()):,}</td></tr>')
+        write("abbreviations.html", f"Abbreviations and works cited — Krauss, {GERMAN}", f"""<header class="chapter">
+<nav class="crumb" aria-label="Chapters"><span><a href="index.html">All chapters</a></span></nav>
+<h1>Abbreviations and works cited</h1>
+<p class="title-he src" lang="de">Abkürzungen</p>
+</header>
+<main class="prose arch">
+<p class="lede">The short names under which Krauss cites {len(rows)} works and periodicals, with the full titles, and the number of places. In the German text,
+point at a short name to see its title; the English writes it out. Before the name of a tractate, M is the Mishnah, T the Tosefta, j the Yerushalmi and b the Bavli.</p>
+<table class="abbr"><thead><tr><th>Short name</th><th>Title</th><th class="num">Places</th></tr></thead><tbody>
+{chr(10).join(rows)}
+</tbody></table>
+</main>
+<footer><nav class="crumb foot" aria-label="Chapters"><span><a href="index.html">All chapters</a></span></nav></footer>
 """)
 
     def work(self) -> None:
@@ -389,6 +423,7 @@ def main() -> None:
     for p in r.pages:
         r.build(p)
     r.index()
+    r.abbreviations()
     oslib.background_page(ROOT, DOCS, SimpleNamespace(SHORT=f"Krauss, {GERMAN}", SRC_NAME="German", TITLE_HE=GERMAN))
     r.work()
     lost = [f"{v}:{n}" for v, n in sorted(USED) if not (DOCS / "scans" / f"v{v}-p{n:03d}.jpg").exists()]

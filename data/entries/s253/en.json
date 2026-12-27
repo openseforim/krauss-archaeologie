@@ -383,7 +383,7 @@
    "sec": 254,
    "page": 113,
    "para": 3,
-   "text": "But pieces of wood too (Aramaic גואזין) were used for casting lots^{258})."
+   "text": "But pieces of wood too (Aramaic גואזין){tn:d} were used for casting lots^{258})."
   },
   {
    "type": "body",
@@ -654,6 +654,10 @@
   {
    "id": "c",
    "text": "The Mishnah that Krauss cites (Shabbat 23:2) speaks of a festival, not of the Sabbath: lots may be cast for the holy things “on a festival, but not for the portions.”"
+  },
+  {
+   "id": "d",
+   "text": "In the addenda (vol. III, p. 375) Krauss adds here the word עדבא, “lot,” which note 258 touches on."
   }
  ],
  "meta": {

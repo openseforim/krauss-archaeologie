@@ -364,7 +364,7 @@
   },
   {
    "marker": "^{158})",
-   "text": "For example משלשלין את הפסח [the Passover lamb is let down] <a r=\"Mishnah Shabbat 1:11\">Mishnah Shabbat 1:10</a> (<a r=\"Shabbat 19b\">Bavli 19b</a>), where, however, נתן [to put] is used of bread. תנורי פסחים [ovens for the Passover lambs], baraita, Bavli Sanhedrin 11a.",
+   "text": "For example משלשלין את הפסח [the Passover lamb is let down] <a r=\"Mishnah Shabbat 1:11\">Mishnah Shabbat 1:10</a> (<a r=\"Shabbat 19b\">Bavli 19b</a>), where, however, נתן [to put] is used of bread. תנורי פסחים [ovens for the Passover lambs], baraita, Bavli Sanhedrin 11a.{tn:a}",
    "page": 437
   },
   {
@@ -514,7 +514,7 @@
   },
   {
    "marker": "^{186a})",
-   "text": "Mishnah and Bavli Shabbat 36b, <a r=\"Mishnah Shabbat 3:4\">Mishnah 3:4</a>, <a r=\"Shabbat 41a\">Bavli 41a</a>, <a r=\"Shabbat 122b\">122b</a>. <a r=\"Jerusalem Talmud Shabbat 3:1:4\">Yerushalmi 3:1</a>, 5c, line 66, גריף תיפייא [the stove is raked out]. Cf. Sifra on Leviticus 11:35, p. 55d. On מגריפה see § 9. גרוף וקטום [raked out and cleared of ash] and כירה קטומה [a stove cleared of ash], Bavli Shabbat 36b, <a r=\"Shabbat 41a\">41a</a>, <a r=\"Jerusalem Talmud Shabbat 1:10:2\">Yerushalmi 1:5</a>, 4b, line 17.{tn:a} Cf. biblical Hebrew דשן [to clear away the ashes]. G. Löwy, p. 27, is wrong: to pour ash on it in order to put out the coals.",
+   "text": "Mishnah and Bavli Shabbat 36b, <a r=\"Mishnah Shabbat 3:4\">Mishnah 3:4</a>, <a r=\"Shabbat 41a\">Bavli 41a</a>, <a r=\"Shabbat 122b\">122b</a>. <a r=\"Jerusalem Talmud Shabbat 3:1:4\">Yerushalmi 3:1</a>, 5c, line 66, גריף תיפייא [the stove is raked out]. Cf. Sifra on Leviticus 11:35, p. 55d. On מגריפה see § 9. גרוף וקטום [raked out and cleared of ash] and כירה קטומה [a stove cleared of ash], Bavli Shabbat 36b, <a r=\"Shabbat 41a\">41a</a>, <a r=\"Jerusalem Talmud Shabbat 1:10:2\">Yerushalmi 1:5</a>, 4b, line 17.{tn:b} Cf. biblical Hebrew דשן [to clear away the ashes]. G. Löwy, p. 27, is wrong: to pour ash on it in order to put out the coals.",
    "page": 439
   },
   {
@@ -711,6 +711,10 @@
  "trans_notes": [
   {
    "id": "a",
+   "text": "In the addenda (vol. III, p. 362) Krauss notes that Tosefta Sanhedrin 2:12 has only תנורים [ovens], which means the same as תנורי פסחים."
+  },
+  {
+   "id": "b",
    "text": "Both phrases describe a stove made ready before the Sabbath. Krauss takes קטם as “to take the ash away”; but Mishnah Shabbat 3:1 speaks of raking out the coals or putting ash on them (עד שיתן את האפר), which supports Löwy's explanation."
   }
  ],

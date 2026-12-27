@@ -89,7 +89,7 @@
    "sec": 194,
    "page": 264,
    "para": 3,
-   "text": "From the sources themselves three headings can be drawn up for the uses of hides: they served a) for spreading out (שטיח), b) for wrapping and covering articles (מכריך), c) for straps (רצועות) and sandals (סנדלים); to these must be added d) the making of leather containers."
+   "text": "From the sources themselves three headings can be drawn up for the uses of hides: they served a) for spreading out (שטיח), b) for wrapping and covering articles (מכריך){tn:b}, c) for straps (רצועות) and sandals (סנדלים); to these must be added d) the making of leather containers."
   },
   {
    "type": "body",
@@ -257,7 +257,7 @@
    "sec": 194,
    "page": 266,
    "para": 7,
-   "text": "Ties (ציצית) of the same material hang down from it, which are passed, when it is tied up, through loops or eyelets (טבעות) of the same material;{tn:b} leather laces (שנצות) are drawn through its opening^{125})."
+   "text": "Ties (ציצית) of the same material hang down from it, which are passed, when it is tied up, through loops or eyelets (טבעות) of the same material;{tn:c} leather laces (שנצות) are drawn through its opening^{125})."
   },
   {
    "type": "body",
@@ -358,7 +358,7 @@
   },
   {
    "marker": "^{115})",
-   "text": "Mishnah Kelim 26:6: עב כסות [cover of a garment], according to Maimonides a box or boxes for keeping clothes; according to Nathan of Rome, vol. VI, p. 153, a felt (לבד) of which the garment is made, in which case עב ארגמן would be dyed felt. But R. Samson of Sens already notes that according to <a r=\"Tosefta Kelim Batra 4:3\">Tosefta Kelim Bava Batra 4:9</a>, p. 594, line 16, עור שעשאו לתכריך [leather that one made into a wrapper], only a cover can be meant (עב = עובא = חובא). The controversy between the Shammaites and the Hillelites can in any case be understood only from the Tosefta: the first Tanna holds that all leather packing material, however small, is to be regarded as important and valuable; to this R. Elazar b. R. Yose says that this holds only for the cover (עב) and the wrapper (תכריך) of costly purple, and so too the Hillelites: tiny covers and wrappers for clothing (כסות) have no importance. Mishnah Kelim 28:8, העבים הרכים [the soft covers];{tn:c} cf. <a r=\"Jerusalem Talmud Shabbat 2:3:2\">Yerushalmi Shabbat 2:3</a>, 4d, bottom of the page.",
+   "text": "Mishnah Kelim 26:6: עב כסות [cover of a garment], according to Maimonides a box or boxes for keeping clothes; according to Nathan of Rome, vol. VI, p. 153, a felt (לבד) of which the garment is made, in which case עב ארגמן would be dyed felt. But R. Samson of Sens already notes that according to <a r=\"Tosefta Kelim Batra 4:3\">Tosefta Kelim Bava Batra 4:9</a>, p. 594, line 16, עור שעשאו לתכריך [leather that one made into a wrapper], only a cover can be meant (עב = עובא = חובא). The controversy between the Shammaites and the Hillelites can in any case be understood only from the Tosefta: the first Tanna holds that all leather packing material, however small, is to be regarded as important and valuable; to this R. Elazar b. R. Yose says that this holds only for the cover (עב) and the wrapper (תכריך) of costly purple, and so too the Hillelites: tiny covers and wrappers for clothing (כסות) have no importance. Mishnah Kelim 28:8, העבים הרכים [the soft covers];{tn:d} cf. <a r=\"Jerusalem Talmud Shabbat 2:3:2\">Yerushalmi Shabbat 2:3</a>, 4d, bottom of the page.",
    "page": 630
   },
   {
@@ -444,10 +444,14 @@
   },
   {
    "id": "b",
-   "text": "In Mishnah Kelim 16:4 the ties (ציצית) and the rings (טבעות) belong to the סקורטיא, not to the shepherd’s bag. The bag has only the small pockets and, according to R. Judah, the handles."
+   "text": "Krauss corrects this in the addenda (vol. III, p. 370): the word is תכריך, “wrapping.”"
   },
   {
    "id": "c",
+   "text": "In Mishnah Kelim 16:4 the ties (ציצית) and the rings (טבעות) belong to the סקורטיא, not to the shepherd’s bag. The bag has only the small pockets and, according to R. Judah, the handles."
+  },
+  {
+   "id": "d",
    "text": "The usual text of this mishnah has העבים והרכים, “the thick and the soft”. The quotation in the Yerushalmi has the reading that Krauss gives."
   }
  ],

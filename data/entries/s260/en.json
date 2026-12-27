@@ -298,7 +298,7 @@
  "notes": [
   {
    "marker": "^{1})",
-   "text": "[p. 300] כתָב [writing, Scripture] is contained in כתבי קדש [holy scriptures], whereas כתוב [what is written, a verse] and כתובים refer more to the individual passage. Cf. also תורה שבכתב [the written Torah] as opposed to תורה שבעל פה [the oral Torah]. In the undoubted sense of “Bible,” כתב occurs only in Aramaic: אמר כתבא [Scripture says], <a r=\"Esther Rabbah 10:4\">Esther Rabbah on 6:10</a>; אמר כתבכון [your Scripture says], <a r=\"Vayikra Rabbah 28:6\">Leviticus Rabbah 28</a>, end; on this see Bacher, <i>Die exegetische Terminologie</i>, vol. I, p. 90, note 1; ibid., vol. II, p. 94. Greek ἡ γραφή, however, is = כתוב (not כתָב).",
+   "text": "[p. 300] כתָב [writing, Scripture] is contained in כתבי קדש [holy scriptures], whereas כתוב [what is written, a verse] and כתובים refer more to the individual passage. Cf. also תורה שבכתב [the written Torah] as opposed to תורה שבעל פה [the oral Torah]. In the undoubted sense of “Bible,” כתב occurs only in Aramaic: אמר כתבא [Scripture says], <a r=\"Esther Rabbah 10:4\">Esther Rabbah on 6:10</a>; אמר כתבכון [your Scripture says], <a r=\"Vayikra Rabbah 28:6\">Leviticus Rabbah 28</a>, end; on this see Bacher, <i>Die exegetische Terminologie</i>, vol. I, p. 90, note 1; ibid., vol. II, p. 94. Greek ἡ γραφή, however, is = כתוב (not כתָב).{tn:b}",
    "page": 299
   },
   {
@@ -403,7 +403,7 @@
   },
   {
    "marker": "^{22})",
-   "text": "Bavli Menachot 29b שלשה זיונין [three strokes]; [Pseudo-]Rashi on the passage requires the same “ornament” for the letters ץ (final צ) and straight נ as well{tn:b}. For explanations and illustrations see Tosafot on the passage. Bavli Shabbat 105a, top of the page, דבעי זיוני [where strokes are needed] etc. Levy, vol. I, p. 529, derives the word זיון from the name of the letter, זי\"ן: provided with strokes that resemble a <i>zayin</i>; but he also thinks of Arabic زان <i>ornare</i> [to adorn]. Yet זיון = armament is sufficient here too. And since the notion of “thorn” (cf. קוץ) predominates, just as in <a r=\"Vayikra Rabbah 28:4\">Leviticus Rabbah 28:4</a>, for example, ואל מצנים [and out of the thorns], Job 5:5, is rendered by זיין [weapon], we should think of something like a spear, and three such “spears” or strokes make up the required ornament of the letter. Cf. also the obelus of the Greeks and in the Masoretic Text (<i>ZATW</i> 22, pp. 57–64).",
+   "text": "Bavli Menachot 29b שלשה זיונין [three strokes]; [Pseudo-]Rashi on the passage requires the same “ornament” for the letters ץ (final צ) and straight נ as well{tn:c}. For explanations and illustrations see Tosafot on the passage. Bavli Shabbat 105a, top of the page, דבעי זיוני [where strokes are needed] etc. Levy, vol. I, p. 529, derives the word זיון from the name of the letter, זי\"ן: provided with strokes that resemble a <i>zayin</i>; but he also thinks of Arabic زان <i>ornare</i> [to adorn]. Yet זיון = armament is sufficient here too. And since the notion of “thorn” (cf. קוץ) predominates, just as in <a r=\"Vayikra Rabbah 28:4\">Leviticus Rabbah 28:4</a>, for example, ואל מצנים [and out of the thorns], Job 5:5, is rendered by זיין [weapon], we should think of something like a spear, and three such “spears” or strokes make up the required ornament of the letter. Cf. also the obelus of the Greeks and in the Masoretic Text (<i>ZATW</i> 22, pp. 57–64).",
    "page": 301
   },
   {
@@ -413,7 +413,7 @@
   },
   {
    "marker": "^{24})",
-   "text": "Bavli Bava Metzia 20b משחק [as one who amuses himself]{tn:c}. Cf. המקרע על העור כתבנית כתב [one who tears the pattern of writing into a hide], <a r=\"Tosefta Gittin 2:6\">Tosefta Gittin 2:5</a>, p. 325, line 5; <a r=\"Tosefta Shabbat (Lieberman) 11:8\">Tosefta Shabbat 11:8</a>, p. 125, line 19. Sifre Numbers § 115, p. 35b, וכתב לה שמו ושם עירו ושם רבו ושם מדרשו [and he wrote down for her his name, the name of his city, the name of his teacher and the name of his house of study]; see the parallel passages. Exactly so Luke 1:63 (see note 81).",
+   "text": "Bavli Bava Metzia 20b משחק [as one who amuses himself]{tn:d}. Cf. המקרע על העור כתבנית כתב [one who tears the pattern of writing into a hide], <a r=\"Tosefta Gittin 2:6\">Tosefta Gittin 2:5</a>, p. 325, line 5; <a r=\"Tosefta Shabbat (Lieberman) 11:8\">Tosefta Shabbat 11:8</a>, p. 125, line 19. Sifre Numbers § 115, p. 35b, וכתב לה שמו ושם עירו ושם רבו ושם מדרשו [and he wrote down for her his name, the name of his city, the name of his teacher and the name of his house of study]; see the parallel passages. Exactly so Luke 1:63 (see note 81).",
    "page": 301
   },
   {
@@ -464,10 +464,14 @@
   },
   {
    "id": "b",
-   "text": "Rashi on Menachot 29b names the bent <i>tsadi</i> (צ) and the straight, i.e. final, <i>nun</i> (ן). The final <i>tsadi</i> is already one of the seven letters שעטנ\"ז ג\"ץ."
+   "text": "In the addenda (vol. III, p. 375) Krauss adds that, according to R. Jonah, כְּתָב in Mishnah Avot 5:7 means the Torah and מכתב there means the character of the letters."
   },
   {
    "id": "c",
+   "text": "Rashi on Menachot 29b names the bent <i>tsadi</i> (צ) and the straight, i.e. final, <i>nun</i> (ן). The final <i>tsadi</i> is already one of the seven letters שעטנ\"ז ג\"ץ."
+  },
+  {
+   "id": "d",
    "text": "The Talmud speaks of a receipt found in the creditor's own possession: even in his own handwriting it is void, and counts only as something he wrote to amuse himself."
   }
  ],

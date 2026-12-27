@@ -439,7 +439,7 @@
   },
   {
    "marker": "^{397})",
-   "text": "Mishnah Gittin 8:9, ולנה עמו בפונדקי [and she spent the night with him at an inn]; <a r=\"Mishnah Gittin 8:1\">8:1</a>, עמה במטה [with her in the bed]! Bavli Pesachim 113b: אף המגרש אשתו ומחזירה … [also he who divorces his wife and takes her back …]{tn:d}. Mishnah Moed Katan 1:7 does say אין נושאים נשים במועד לא בתולות ולא אלמנות [no women may be married during the festival week, neither virgins nor widows], but also מחזיר הוא את גרושתו [he may take back his divorced wife]. In the Aggadah, Amram and Jochebed. רוב נשים בתולות נשאות [most women are virgins when they marry], Bavli Ketubot 16a, <a r=\"Ketubot 28a\">28a</a>, Bava Batra 92b. הכונס את הבתולה פטור (מק״ש) ואת האלמנה חייב [a man who marries a virgin is exempt (from reciting the Shema), and if he marries a widow he is obliged], Bavli Berakhot 11a.",
+   "text": "Mishnah Gittin 8:9, ולנה עמו בפונדקי [and she spent the night with him at an inn]; <a r=\"Mishnah Gittin 8:1\">8:1</a>, עמה במטה [with her in the bed]!{tn:d} Bavli Pesachim 113b: אף המגרש אשתו ומחזירה … [also he who divorces his wife and takes her back …]{tn:e}. Mishnah Moed Katan 1:7 does say אין נושאים נשים במועד לא בתולות ולא אלמנות [no women may be married during the festival week, neither virgins nor widows], but also מחזיר הוא את גרושתו [he may take back his divorced wife]. In the Aggadah, Amram and Jochebed. רוב נשים בתולות נשאות [most women are virgins when they marry], Bavli Ketubot 16a, <a r=\"Ketubot 28a\">28a</a>, Bava Batra 92b. הכונס את הבתולה פטור (מק״ש) ואת האלמנה חייב [a man who marries a virgin is exempt (from reciting the Shema), and if he marries a widow he is obliged], Bavli Berakhot 11a.",
    "page": 472
   },
   {
@@ -489,10 +489,14 @@
   },
   {
    "id": "c",
-   "text": "The phrase probably means “she is too familiar with her servants and her neighbors”, not “haughty”: in Bavli Ketubot 12a the same idiom (לבו גס בה) is used of a groom who is to become at ease with his bride. The passage of the Tosefta lists immodest conduct."
+   "text": "The phrase probably means “she is too familiar with her servants and her neighbors”, not “haughty”: in Bavli Ketubot 12a the same idiom (לבו גס בה) is used of a groom who is to become at ease with his bride. The passage of the Tosefta lists immodest conduct. In the addenda (vol. III, p. 366) Krauss mentions L. Blau's view that the phrase means familiarity, but does not accept it."
   },
   {
    "id": "d",
+   "text": "Krauss corrects this in the addenda (vol. III, p. 365): the words refer not to the husband but to the <i>get</i>, the bill of divorce. He holds that the passage still proves contact of other kinds."
+  },
+  {
+   "id": "e",
    "text": "This passage does not praise the step. It counts the man who divorces his wife a first and a second time and takes her back among those whom “the mind cannot bear.”"
   }
  ],

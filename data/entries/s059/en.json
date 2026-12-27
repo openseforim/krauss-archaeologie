@@ -244,7 +244,7 @@
   },
   {
    "marker": "^{387})",
-   "text": "ככר בשמי קורה [a loaf on the top of a beam] Bavli Pesachim 10b (taken from life; cf. also רקיק ··· בחלון [a flat loaf … in a window], Bavli Bava Batra 19b; unlike the further questions raised there). In that passage it is taken down with a ladder, in Genesis Rabbah 20:4 and <a r=\"Bereshit Rabbah 70:5\">70:5</a> with a reed (קנה), which Bacher, <i>Tannaiten</i>, vol. I, 2nd ed., p. 166, note 4, leaves unexplained. Cf. note 381. That expression [“to hold it out to him on a reed”], however, evidently arose in the way described here. The word used in it, הושיט [reach out], also occurs in Bavli Sotah 4a כדי שתושיט ידה לסל ליטול ככר [long enough for her to reach her hand into the basket and take a loaf], where the time that a woman needs for infidelity is measured by this truly domestic act.",
+   "text": "ככר בשמי קורה [a loaf on the top of a beam] Bavli Pesachim 10b (taken from life; cf. also רקיק ··· בחלון [a flat loaf … in a window], Bavli Bava Batra 19b; unlike the further questions raised there). In that passage it is taken down with a ladder, in Genesis Rabbah 20:4 and <a r=\"Bereshit Rabbah 70:5\">70:5</a> with a reed (קנה), which Bacher, <i>Tannaiten</i>, vol. I, 2nd ed., p. 166, note 4, leaves unexplained. Cf. note 381. That expression [“to hold it out to him on a reed”], however, evidently arose in the way described here.{tn:a} The word used in it, הושיט [reach out], also occurs in Bavli Sotah 4a כדי שתושיט ידה לסל ליטול ככר [long enough for her to reach her hand into the basket and take a loaf], where the time that a woman needs for infidelity is measured by this truly domestic act.",
    "page": 466
   },
   {
@@ -503,7 +503,12 @@
    "page": 472
   }
  ],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In the addenda (vol. III, p. 363) Krauss says that a parable in Deuteronomy Rabbah 8:3 makes the matter entirely clear: a loaf hangs in the air, and while the fool asks who could fetch it, the clever man brings a ladder or a reed (קנה) and takes it down."
+  }
+ ],
  "meta": {
   "sections": "59"
  }

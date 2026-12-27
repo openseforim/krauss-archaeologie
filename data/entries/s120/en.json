@@ -276,7 +276,7 @@
   },
   {
    "marker": "^{307})",
-   "text": "This seems to follow from <a r=\"Jerusalem Talmud Bikkurim 3:3:16\">Yerushalmi Bikkurim 3, 65d, line 5</a>: חתן ··· שנמחלו לו על כל עונותיו [a bridegroom … for all his sins were forgiven him] (not quoted exactly by Perles, p. 4). There was no need to say ביום חתינתו [on the day of his wedding] or בשעת נשואיו [at the time of his marriage] and the like, because חתן by itself means the bridegroom who is celebrating his wedding. The same follows from בית חתנות [the wedding house], see below. The man’s importance is expressed in the saying that a one-day-old child who has died has, for his father and mother, the standing of a complete bridegroom (חתן שלם) as regards mourning customs (<a r=\"Jerusalem Talmud Kiddushin 4:11:2\">Yerushalmi Kiddushin 4, near the end, 66c, line 4</a>; Bavli Niddah 44a; <a r=\"Tractate Semachot 3:1\">Semachot 3:1</a>), words that speak plainly about family life (completely misunderstood by Levy, vol. II, p. 130). Once more in <a r=\"Tractate Semachot 3:6\">Semachot 3:6</a>: מבן שלש ועד שלשים יוצא כחתן [from the age of three to thirty he is carried out to burial like a bridegroom]. On כלה νύμφη [bride] see Perles, p. 7, note 5; <i>Lehnwörter</i>, vol. II, p. 362. <a r=\"Devarim Rabbah 2:37\">Deuteronomy Rabbah 2, near the end</a>; <a r=\"Shabbat 119a\">Bavli Shabbat 119a</a> [print: 109a], באי כלה [come, O bride]. Cf. the allegory of the Song of Songs and the usage of the Church.",
+   "text": "This seems to follow from <a r=\"Jerusalem Talmud Bikkurim 3:3:16\">Yerushalmi Bikkurim 3, 65d, line 5</a>: חתן ··· שנמחלו לו על כל עונותיו [a bridegroom … for all his sins were forgiven him] (not quoted exactly by Perles, p. 4). There was no need to say ביום חתינתו [on the day of his wedding] or בשעת נשואיו [at the time of his marriage] and the like, because חתן by itself means the bridegroom who is celebrating his wedding. The same follows from בית חתנות [the wedding house], see below. The man’s importance is expressed in the saying that a one-day-old child who has died has, for his father and mother, the standing of a complete bridegroom (חתן שלם) as regards mourning customs (<a r=\"Jerusalem Talmud Kiddushin 4:11:2\">Yerushalmi Kiddushin 4, near the end, 66c, line 4</a>; Bavli Niddah 44a{tn:b}; <a r=\"Tractate Semachot 3:1\">Semachot 3:1</a>), words that speak plainly about family life (completely misunderstood by Levy, vol. II, p. 130). Once more in <a r=\"Tractate Semachot 3:6\">Semachot 3:6</a>: מבן שלש ועד שלשים יוצא כחתן [from the age of three to thirty he is carried out to burial like a bridegroom]. On כלה νύμφη [bride] see Perles, p. 7, note 5; <i>Lehnwörter</i>, vol. II, p. 362. <a r=\"Devarim Rabbah 2:37\">Deuteronomy Rabbah 2, near the end</a>; <a r=\"Shabbat 119a\">Bavli Shabbat 119a</a> [print: 109a], באי כלה [come, O bride]. Cf. the allegory of the Song of Songs and the usage of the Church.",
    "page": 456
   },
   {
@@ -289,6 +289,10 @@
   {
    "id": "a",
    "text": "In Exodus Rabbah 20:8 it is the groomsman who will not reach the bridal chamber: he sees in the stars that he will lead the princess out of her father's house but will not go in with her. He stands for Moses, who leads Israel out of Egypt."
+  },
+  {
+   "id": "b",
+   "text": "In the addenda (vol. III, p. 373) Krauss replaces this reference with Mishnah Niddah 5:4 (5:3 in the usual numbering)."
   }
  ],
  "meta": {

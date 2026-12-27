@@ -166,7 +166,7 @@
    "sec": 286,
    "page": 206,
    "para": 5,
-   "text": "All the same, there were also benches (ספסלין, see vol. I, p. 61) in the schools, and here it is expressly schools for children that are meant, not higher institutions. The peculiarity of these benches was that their base had holes in it to take the children's feet^{52}); in this way the [p. 207] little ones may have been trained to sit more quietly, or it may also have ensured that each had his own place and that they could not sit crowded together."
+   "text": "All the same, there were also benches (ספסלין, see vol. I, p. 61) in the schools, and here it is expressly schools for children that are meant, not higher institutions. The peculiarity of these benches was that their base had holes in it to take the children's feet^{52}){tn:b}; in this way the [p. 207] little ones may have been trained to sit more quietly, or it may also have ensured that each had his own place and that they could not sit crowded together."
   },
   {
    "type": "body",
@@ -369,7 +369,7 @@
    "sec": 287,
    "page": 210,
    "para": 10,
-   "text": "Teachers of Bible and Mishnah, it was said, cannot be meant, for they eat, drink and sleep, and so are not engaged in doing charity “at all times”; the same is true of writers of <i>tefillin</i> and <i>mezuzot</i>; but the word fits well those who have books written for them and lend them to others.{tn:b}"
+   "text": "Teachers of Bible and Mishnah, it was said, cannot be meant, for they eat, drink and sleep, and so are not engaged in doing charity “at all times”; the same is true of writers of <i>tefillin</i> and <i>mezuzot</i>; but the word fits well those who have books written for them and lend them to others.{tn:c}"
   },
   {
    "type": "body",
@@ -524,7 +524,7 @@
   },
   {
    "marker": "^{63})",
-   "text": "<a r=\"Tosefta Yadayim 2:4\">Tosefta Yadayim 2:11</a>, p. 683, line 6, הכותב הלל ושמע לתינוק להתלמד בו אעפ״י שאינו רשאי לעשות [one who writes <i>hallel</i> and <i>shema</i> for a child to learn from, although he is not permitted to do so], etc. A schoolteacher improperly cut pieces out of the ritual Torah scroll for use in teaching: <a r=\"Jerusalem Talmud Megillah 4:5:3\">Yerushalmi Megillah 4:5, 75b</a>, line 46, קטע בדיבירייא דיקרונון בנינן [cut up the <i>dibberaya</i>, so that our children may read them]{tn:c}; see the commentaries, according to which דביר (among the Persians) means the same as ספר [book]; more correct is probably דיבורייא = Ten Commandments.",
+   "text": "<a r=\"Tosefta Yadayim 2:4\">Tosefta Yadayim 2:11</a>, p. 683, line 6, הכותב הלל ושמע לתינוק להתלמד בו אעפ״י שאינו רשאי לעשות [one who writes <i>hallel</i> and <i>shema</i> for a child to learn from, although he is not permitted to do so], etc. A schoolteacher improperly cut pieces out of the ritual Torah scroll for use in teaching: <a r=\"Jerusalem Talmud Megillah 4:5:3\">Yerushalmi Megillah 4:5, 75b</a>, line 46, קטע בדיבירייא דיקרונון בנינן [cut up the <i>dibberaya</i>, so that our children may read them]{tn:d}; see the commentaries, according to which דביר (among the Persians) means the same as ספר [book]; more correct is probably דיבורייא = Ten Commandments.",
    "page": 341
   },
   {
@@ -585,10 +585,14 @@
   },
   {
    "id": "b",
-   "text": "The sources end otherwise. In Esther Rabbah 6:1 the answer accepted is the man who brings up an orphan, and lenders of books are not mentioned; in Midrash Tehillim 106:3 the man who writes books and lends them is proposed and rejected, and the man who brings up an orphan is accepted."
+   "text": "Krauss corrects this in the addenda (vol. III, p. 376): the Tosefta passage in note 52 speaks not of the children's feet but of the feet of the benches, which were fitted into holes at the two ends of a board and could be taken out again."
   },
   {
    "id": "c",
+   "text": "The sources end otherwise. In Esther Rabbah 6:1 the answer accepted is the man who brings up an orphan, and lenders of books are not mentioned; in Midrash Tehillim 106:3 the man who writes books and lends them is proposed and rejected, and the man who brings up an orphan is accepted."
+  },
+  {
+   "id": "d",
    "text": "In the Yerushalmi the townspeople ask the teacher Shimon to do this; on R. Ḥanina's advice he refuses, and they dismiss him. Levy (under דבירא) takes the words to mean “pause in reading the passages, so that our children may read on”, not that a scroll was cut up."
   }
  ],
