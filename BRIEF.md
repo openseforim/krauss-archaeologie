@@ -392,7 +392,13 @@ denied, do not do the same thing another way: leave it, go on, and report it. Ze
 - A leaf that is impossible for its chapter is a slip of the print: test it (Levy often has the right leaf). Krauss can count Esther Rabbah by the verse: keep his number, link to Sefaria's. מקור "borer", קורנס "hammer".
 - Trade (§§ 217-223): Messe, יריד "fair", Hausierer "peddler", Händler "trader", Agoranom "agoranomos", Königsgebirge "King's Mountain", Stand "stand", Styrax "storax", Harzpech "resin pitch". אוכלוס, אלסוס: samekh. Tosefta Avodah Zarah 1:5-8 = 1:3 in Sefaria.
 - A missing page mark often stands where a page begins with a new note. A page mark inside an abbr: divide the tag. קפיצת הדרך "shortening of the way", כלי גולה "baggage".
-- Großhändler "wholesaler", סוחר "small trader", חנווני "shopkeeper", Makler "broker", Tauschhandel "barter", Wucherer "usurer". Merchants of Lod: Mishnah Bava Metzia 4:3.
+- Großhändler "wholesaler", סוחר "small trader", חנווני "shopkeeper", Makler "broker", Tauschhandel "barter", Wucherer "usurer". Merchants of Lydda (always "Lydda", not "Lod"): Mishnah Bava Metzia 4:3.
 - מיחם "water heater"; "[print: ...]" also for a wrong tractate; Konjunktiv = reported speech.
 - Ships (§ 216): Schiffer, ספן "boatman", Ruderer, מלח "oarsman", Rahe "yard", Mast "mast", Einbaum, עריבה "dugout", Floß "raft", Schleuse, סכר "sluice", Werft "shipyard". Joppe "Joppa". Tosefta Shabbat numbers in Krauss mostly follow "(Lieberman)" in Sefaria.
 - Places of business (§ 220): Laden "shop", Garkoch "cookshop keeper", Markthalle "market hall", Ladentisch "counter", תריס, אוכלוס, אנטיפטריס: samekh. When a cited paragraph does not exist, try a similar abbreviation (MSabb / MSebiith).
+- "Furcht vor X" is fear of X. A damaged digit is read on the scan before "[print: ...]" is written. Weihrauch "frankincense".
+- Before "not found on this leaf": search spelling variants and the first line of the leaf. "2 Samuel" and <i>Jewish Encyclopedia</i> in full. [p. N] stands at the exact word, also inside a divided word.
+- Taxes (§ 222): Zoll "toll", Zollhaus "toll house", Zöllner "tax collector / toll collector", Steuerpächter "tax farmer", Kopfsteuer "poll tax", Grundsteuer "land tax", אנגריא "haulage service".
+- Goods and prices (§ 223): מחרוזת "string", Strähne (silk) "skein", Taglohn "day wage", <i>pundion</i>, <i>perutah</i>, <i>folles</i>, <i>as</i>. "TMš" can be misprinted "MMš". Tosefta Avodah Zarah 4 = 5 in Sefaria.
+- A leaf is read to its end before "[print: ...]" is written.
+- Measures (§ 224): Hohlmaß "measure of capacity", Längenmaß "measure of length", Flächenmaß "measure of area", <i>seah</i>, <i>kav</i>, <i>hin</i>, רובע "quarter", שנתות "notches", Feldmesser "surveyor". "Zm" = Zuckermann, Talmudische Maße und Gewichte.

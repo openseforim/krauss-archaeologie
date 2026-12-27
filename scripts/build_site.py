@@ -83,7 +83,7 @@ def foreign(t: str) -> str:
                    for x in re.split(r'(<span class="nl"[^>]*>.*?</span>|<[^>]+>)', translit.mark_html(t), flags=re.S))
 
 
-ONE_NOTE = {("v", "562"): "561", ("vi", "644b"): "644a", ("vi", "735"): "734", ("vi", "742"): "741", ("vii", "52"): "51", ("vii", "162"): "161", ("vii", "327"): "326", ("vii", "328"): "326", ("vii", "330"): "329", ("viii", "8"): "7", ("viii", "143"): "142"}      # (chapter, call) -> the note that the print gives for both numbers ("561. 562.")
+ONE_NOTE = {("v", "562"): "561", ("vi", "644b"): "644a", ("vi", "735"): "734", ("vi", "742"): "741", ("vii", "52"): "51", ("vii", "162"): "161", ("vii", "327"): "326", ("vii", "328"): "326", ("vii", "330"): "329", ("viii", "8"): "7", ("viii", "143"): "142", ("viii", "186"): "185"}      # (chapter, call) -> the note that the print gives for both numbers ("561. 562.")
 
 
 def convert(t: str, lang: str, vol: int, before: str = "", second=None) -> str:
@@ -111,6 +111,18 @@ def convert(t: str, lang: str, vol: int, before: str = "", second=None) -> str:
 
 def plain(t: str) -> str:
     return re.sub(r"<[^>]+>|\^\{\w+\}\)|\{tn:\w+\}|\[p\. \d+\]", "", t)
+
+
+def plates() -> dict:
+    """{the first picture of a page that has only pictures: that page}: no text begins there, so the picture carries the page number."""
+    text = {(x["vol"], x["page"]) for x in data("page-starts.json")}
+    out, seen = {}, set()
+    for f in sorted(data("figures.json"), key=lambda f: (f["volume"], f["found_page"], f["index"])):
+        k = (f["volume"], f["found_page"])
+        if k not in text and k not in seen and k[1] > min(q for v, q in text if v == k[0]):
+            seen.add(k)
+            out[f["hash"]] = k
+    return out
 
 
 class Check(HTMLParser):
@@ -150,7 +162,7 @@ class Reader:
     def __init__(self):
         self.plan = data("plan.json")
         self.parts = {p["key"]: {**p, "chapter": c} for c in self.plan for p in c["parts"]}
-        self.layout, self.no_figure = data("layout.json"), []
+        self.layout, self.no_figure, self.plates = data("layout.json"), [], plates()
         for p in self.layout:
             p |= {k: v for k, v in self.parts[p["key"]].items() if k not in p}
             p["name"], p["file"], p["slugs"] = p["file"], p["file"] + ".html", [s[0] for s in p["sections"]]
@@ -224,6 +236,8 @@ class Reader:
                         if (DOCS / "figures" / name).exists():
                             line = first_mark + ("" if alt in captions or name[:12] in ALT else alt)      # the printed caption is the next row; a page can begin with a picture
                             first_mark = ""
+                            if name[:12] in self.plates:
+                                line = scan(*self.plates[name[:12]]) + " " + line
                             rows.append(f'<figure class="fig"><img src="figures/{name}" alt="{alt}" loading="lazy">' + (f"<figcaption>{line}</figcaption>" if line else "") + "</figure>\n")
                         else:
                             self.no_figure.append(f"{alt} (§ {first['sec']}, p. {first['page']}, {name})")

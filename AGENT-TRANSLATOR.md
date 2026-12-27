@@ -28,3 +28,5 @@ at most three points.
 - Python only from a script file with `</dev/null` and `timeout`; never `py -`, `py -c`, `python3`, a heredoc into python, or `--version` (they hang).
 - Use a folder of your own for temporary files and delete it at the end by its literal path. Touch only the files of your piece; no git, no merge, no build; leave nothing running (also no search in the background). A denied call is not to be done another way: report it.
 - In the report give your list of English words for the things named, and what is not certain.
+
+- Every script and every temporary file goes into your own folder data\pieces\w\sNNN\, never into the shared scratchpad: other agents use the same short names there and overwrite them.
